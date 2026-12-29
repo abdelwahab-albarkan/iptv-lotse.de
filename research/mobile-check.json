@@ -1,0 +1,7 @@
+{"captured":"2026-12-25","method":"Browser pane, emulated 375x812 mobile viewport, one load per page, cookie dialog not accepted. Timings are single indicative values.","pages":[
+{"url":"https://iptv-kompass.de/vergleich/iptv-anbieter/","viewport_width":375,"scroll_width":375,"page_height":8968,"dom_ready_ms":546,"links":58,"links_lower_than_24px":14},
+{"url":"https://www.netzwelt.de/live-tv-anbieter/iptv-anbieter-vergleich-telekom-vodafone-1und1.html","viewport_width":375,"scroll_width":375,"page_height":45501,"dom_ready_ms":12168,"links":1235,"links_lower_than_24px":982,"note":"consent-or-pay dialog fills the first screen"},
+{"url":"https://www.dslweb.de/zattoo.php","viewport_width":375,"scroll_width":375,"page_height":19327,"dom_ready_ms":6969,"links":377,"links_lower_than_24px":34},
+{"url":"https://ott-genuss.de/iptv-buffering-beheben/","viewport_width":375,"scroll_width":375,"page_height":13467,"dom_ready_ms":939,"load_ms":2133,"links":64,"links_lower_than_24px":33},
+{"url":"https://www.inside-digital.de/ratgeber/vergleich-zattoo-waipu-sky-magenta-tv-streaming-fernsehen","viewport_width":375,"scroll_width":375,"page_height":29892,"dom_ready_ms":10707,"load_ms":13671,"links":332,"links_lower_than_24px":46,"note":"one fixed overlay covering a large part of the screen"},
+{"url":"https://www.paytvguru.de/magazin/zattoo-oder-waipu-tv","note":"not measured: page had not rendered after 2 s"}]}

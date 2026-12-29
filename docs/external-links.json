@@ -1,0 +1,2644 @@
+{
+ "checkedAt": "2026-12-27T19:56:52.285Z",
+ "results": [
+  {
+   "url": "https://sport.sky.de/formel-1",
+   "status": 404,
+   "final": "",
+   "ms": 6067,
+   "pages": [
+    "/ratgeber/formel-1-streamen/"
+   ]
+  },
+  {
+   "url": "https://apps.apple.com/de/app/iptvx/id1451470024",
+   "status": 200,
+   "final": "",
+   "ms": 776,
+   "pages": [
+    "/geraete/iptv-app-apple-tv/",
+    "/geraete/iptv-player/"
+   ]
+  },
+  {
+   "url": "https://apps.apple.com/de/app/vlc-media-player/id650377962",
+   "status": 200,
+   "final": "",
+   "ms": 488,
+   "pages": [
+    "/geraete/iptv-app-apple-tv/",
+    "/technik/iptv-vlc/"
+   ]
+  },
+  {
+   "url": "https://astra.de/tv-radio-mehr/senderuebersicht",
+   "status": 200,
+   "final": "",
+   "ms": 6154,
+   "pages": [
+    "/sender/3sat-live/",
+    "/sender/anixe-live/",
+    "/sender/ard-alpha-live/",
+    "/sender/arte-live/",
+    "/sender/bibel-tv-live/",
+    "/sender/br-live/",
+    "/sender/comedy-central-live/",
+    "/sender/das-erste-live/",
+    "/sender/deluxe-music-live/",
+    "/sender/df1-live/",
+    "/sender/disney-channel-live/",
+    "/sender/dmax-live/",
+    "/sender/dokusat-live/",
+    "/sender/euronews-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hgtv-live/",
+    "/sender/hr-live/",
+    "/sender/hse-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/kika-live/",
+    "/sender/mdr-live/",
+    "/sender/motorvision-live/",
+    "/sender/mtv-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/nickelodeon-live/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/one-live/",
+    "/sender/phoenix-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/qvc-live/",
+    "/sender/radio-bremen-live/",
+    "/sender/rbb-live/",
+    "/sender/ric-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/servus-tv-live/",
+    "/sender/sixx-live/",
+    "/sender/sport1-live/",
+    "/sender/sr-live/",
+    "/sender/super-rtl-live/",
+    "/sender/swr-live/",
+    "/sender/tagesschau24-live/",
+    "/sender/tele-5-live/",
+    "/sender/tlc-live/",
+    "/sender/toggo-plus-live/",
+    "/sender/vox-live/",
+    "/sender/voxup-live/",
+    "/sender/wdr-live/",
+    "/sender/welt-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfinfo-live/",
+    "/sender/zdfneo-live/"
+   ]
+  },
+  {
+   "url": "https://bobplayer.com/",
+   "status": 200,
+   "final": "",
+   "ms": 646,
+   "pages": [
+    "/geraete/bob-player/"
+   ]
+  },
+  {
+   "url": "https://cuii.info/ueber-uns/",
+   "status": 200,
+   "final": "",
+   "ms": 3425,
+   "pages": [
+    "/hilfe/iptv-funktioniert-nicht/",
+    "/recht/illegales-iptv-risiken/"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc8216",
+   "status": 200,
+   "final": "",
+   "ms": 987,
+   "pages": [
+    "/hilfe/iptv-funktioniert-nicht/",
+    "/hilfe/iptv-ruckelt/",
+    "/ratgeber/iptv-untertitel/",
+    "/ratgeber/was-ist-iptv/",
+    "/technik/iptv-datenverbrauch/",
+    "/technik/iptv-verzoegerung/",
+    "/technik/iptv-vlc/",
+    "/technik/m3u-playlist-erstellen/"
+   ]
+  },
+  {
+   "url": "https://docs.tvheadend.org/documentation",
+   "status": 200,
+   "final": "",
+   "ms": 1583,
+   "pages": [
+    "/technik/iptv-aufnehmen-pc/",
+    "/technik/sat-ip-server/"
+   ]
+  },
+  {
+   "url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/advanced/streaming/stream_over_http.html",
+   "status": 200,
+   "final": "",
+   "ms": 970,
+   "pages": [
+    "/geraete/iptv-app-android/",
+    "/geraete/iptv-player/",
+    "/technik/iptv-vlc/"
+   ]
+  },
+  {
+   "url": "https://epgshare01.online/epgshare01/",
+   "status": 200,
+   "final": "",
+   "ms": 1088,
+   "pages": [
+    "/technik/iptv-epg/"
+   ]
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32017R1128",
+   "status": 200,
+   "final": "",
+   "ms": 1146,
+   "pages": [
+    "/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/",
+    "/recht/iptv-vpn/",
+    "/recht/streaming-eu-ausland-recht/"
+   ]
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62015CJ0527",
+   "status": 200,
+   "final": "",
+   "ms": 818,
+   "pages": [
+    "/geraete/iptv-box/",
+    "/recht/iptv-strafe/",
+    "/recht/ist-iptv-legal/"
+   ]
+  },
+  {
+   "url": "https://free-epg.de/",
+   "status": 200,
+   "final": "",
+   "ms": 3177,
+   "pages": [
+    "/geraete/iptv-receiver/",
+    "/technik/iptv-epg/"
+   ]
+  },
+  {
+   "url": "https://fritz.com/apps/knowledge-base/FRITZ-Box-5690-Pro/228_Internetzugang-fur-wichtige-Netzwerkgerate-und-anwendungen-in-FRITZ-Box-priorisieren?market=de-de",
+   "status": 200,
+   "final": "",
+   "ms": 1920,
+   "pages": [
+    "/hilfe/iptv-fritzbox-einstellungen/"
+   ]
+  },
+  {
+   "url": "https://fritz.com/apps/knowledge-base/FRITZ-Box-7590/592_Empfangsstorungen-beim-Fernsehen-uber-IPTV-Verbindung",
+   "status": 200,
+   "final": "",
+   "ms": 1909,
+   "pages": [
+    "/hilfe/magentatv-stoerung/"
+   ]
+  },
+  {
+   "url": "https://fritz.com/blogs/fritz-entdecken/entertainment-tv-signale-kabellos-im-heimnetz-streamen",
+   "status": 200,
+   "final": "",
+   "ms": 1413,
+   "pages": [
+    "/technik/fritzbox-cable-tv-streaming/",
+    "/technik/sat-ip-server/"
+   ]
+  },
+  {
+   "url": "https://fritz.com/products/fritz-box-6690-cable-20002965",
+   "status": 200,
+   "final": "",
+   "ms": 914,
+   "pages": [
+    "/technik/fritzbox-cable-tv-streaming/"
+   ]
+  },
+  {
+   "url": "https://github.com/4gray/iptvnator",
+   "status": 200,
+   "final": "",
+   "ms": 666,
+   "pages": [
+    "/geraete/iptv-app-lg-tv/",
+    "/geraete/iptv-app-samsung-tv/",
+    "/geraete/iptv-player/",
+    "/geraete/iptv-player-windows/",
+    "/geraete/iptv-smarters-pro/",
+    "/technik/m3u-oder-xtream-codes/"
+   ]
+  },
+  {
+   "url": "https://github.com/jnk22/kodinerds-iptv",
+   "status": 200,
+   "final": "",
+   "ms": 568,
+   "pages": [
+    "/technik/iptv-kodi-einrichten/",
+    "/technik/m3u-playlist-legal/"
+   ]
+  },
+  {
+   "url": "https://github.com/kodi-pvr/pvr.iptvsimple",
+   "status": 200,
+   "final": "",
+   "ms": 1230,
+   "pages": [
+    "/technik/iptv-kodi-einrichten/",
+    "/technik/iptv-zurueckspulen/",
+    "/technik/m3u-playlist-erstellen/"
+   ]
+  },
+  {
+   "url": "https://help.disneyplus.com/de",
+   "status": 200,
+   "final": "",
+   "ms": 5350,
+   "pages": [
+    "/hilfe/disney-plus-stoerung/"
+   ]
+  },
+  {
+   "url": "https://help.netflix.com/de",
+   "status": 200,
+   "final": "",
+   "ms": 5924,
+   "pages": [
+    "/hilfe/netflix-stoerung/"
+   ]
+  },
+  {
+   "url": "https://hifi.de/ratgeber/fernsehen-ueber-die-fritzbox-so-gehts-158374",
+   "status": 200,
+   "final": "",
+   "ms": 739,
+   "pages": [
+    "/technik/fritzbox-cable-tv-streaming/"
+   ]
+  },
+  {
+   "url": "https://hifi.de/ratgeber/live-tv-auf-amazon-fire-tv-tipps-131569",
+   "status": 200,
+   "final": "",
+   "ms": 496,
+   "pages": [
+    "/anbieter/o2-tv/",
+    "/geraete/fire-tv-live-tv-einrichten/",
+    "/hilfe/fire-tv-live-tv-geht-nicht/",
+    "/hilfe/fire-tv-stick-fernbedienung/"
+   ]
+  },
+  {
+   "url": "https://hotplayer.app/",
+   "status": 200,
+   "final": "https://hotplayer.app/de",
+   "ms": 2801,
+   "pages": [
+    "/geraete/hot-iptv/"
+   ]
+  },
+  {
+   "url": "https://iboplayer.com/",
+   "status": 200,
+   "final": "",
+   "ms": 365,
+   "pages": [
+    "/geraete/ibo-player/",
+    "/technik/iptv-dns-mac/"
+   ]
+  },
+  {
+   "url": "https://iboproapp.com/",
+   "status": 200,
+   "final": "",
+   "ms": 388,
+   "pages": [
+    "/geraete/ibo-player/"
+   ]
+  },
+  {
+   "url": "https://ihgp-recht.de/illegales-iptv-strafbarkeit/",
+   "status": 200,
+   "final": "",
+   "ms": 2872,
+   "pages": [
+    "/recht/illegales-iptv-risiken/",
+    "/recht/iptv-nachverfolgen/",
+    "/recht/iptv-strafe/"
+   ]
+  },
+  {
+   "url": "https://iptv-epg.org/guides",
+   "status": 200,
+   "final": "",
+   "ms": 2327,
+   "pages": [
+    "/technik/iptv-epg/"
+   ]
+  },
+  {
+   "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+   "status": 200,
+   "final": "",
+   "ms": 1135,
+   "pages": [
+    "/technik/m3u-playlist-legal/"
+   ]
+  },
+  {
+   "url": "https://iptv.blog/waipu-tv-vs-magentatv-streams/",
+   "status": 200,
+   "final": "",
+   "ms": 1309,
+   "pages": [
+    "/vergleich/waipu-tv-oder-magentatv/",
+    "/vergleich/waipu-tv-oder-zattoo/"
+   ]
+  },
+  {
+   "url": "https://jellyfin.org/docs/general/server/live-tv/",
+   "status": 200,
+   "final": "",
+   "ms": 2351,
+   "pages": [
+    "/geraete/iptv-receiver/",
+    "/technik/iptv-aufnehmen-pc/",
+    "/technik/iptv-epg/"
+   ]
+  },
+  {
+   "url": "https://kodi.wiki/view/Add-on:PVR_IPTV_Simple_Client",
+   "status": 200,
+   "final": "",
+   "ms": 1600,
+   "pages": [
+    "/geraete/android-tv-google-tv/",
+    "/geraete/iptv-player/",
+    "/geraete/iptv-smarters-pro/",
+    "/geraete/net-iptv/",
+    "/geraete/set-iptv/",
+    "/geraete/smart-iptv/",
+    "/geraete/ss-iptv/",
+    "/geraete/xciptv/",
+    "/technik/iptv-kodi-einrichten/",
+    "/technik/m3u-oder-xtream-codes/"
+   ]
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv&hl=de&gl=DE",
+   "status": 200,
+   "final": "",
+   "ms": 1242,
+   "pages": [
+    "/geraete/android-tv-google-tv/",
+    "/geraete/iptv-player/",
+    "/geraete/iptv-smarters-pro/",
+    "/geraete/tivimate/",
+    "/geraete/xciptv/",
+    "/ratgeber/iptv-jugendschutz-pin/",
+    "/technik/m3u-oder-xtream-codes/"
+   ]
+  },
+  {
+   "url": "https://plus.rtl.de/",
+   "status": 200,
+   "final": "",
+   "ms": 581,
+   "pages": [
+    "/anbieter/rtl-plus/",
+    "/hilfe/rtl-plus-stoerung/"
+   ]
+  },
+  {
+   "url": "https://setsysteme.com/",
+   "status": 200,
+   "final": "",
+   "ms": 3900,
+   "pages": [
+    "/geraete/set-iptv/"
+   ]
+  },
+  {
+   "url": "https://siptv.eu/activation/",
+   "status": 200,
+   "final": "",
+   "ms": 3274,
+   "pages": [
+    "/geraete/smart-iptv/",
+    "/technik/iptv-dns-mac/"
+   ]
+  },
+  {
+   "url": "https://smartone-iptv.com/",
+   "status": 200,
+   "final": "",
+   "ms": 2649,
+   "pages": [
+    "/geraete/smartone-iptv/"
+   ]
+  },
+  {
+   "url": "https://ss-iptv.com/",
+   "status": 200,
+   "final": "https://ss-iptv.com/en/",
+   "ms": 5767,
+   "pages": [
+    "/geraete/ss-iptv/"
+   ]
+  },
+  {
+   "url": "https://standards.iteh.ai/catalog/standards/clc/16c3013b-2bdb-4c82-8437-4e47685655d6/en-50585-2014",
+   "status": 200,
+   "final": "",
+   "ms": 1022,
+   "pages": [
+    "/technik/sat-ip-server/"
+   ]
+  },
+  {
+   "url": "https://torrentfreak.com/popular-iptv-smarters-app-removed-from-google-play-following-complaint/",
+   "status": 200,
+   "final": "",
+   "ms": 485,
+   "pages": [
+    "/geraete/iptv-smarters-pro/"
+   ]
+  },
+  {
+   "url": "https://torrentfreak.com/xtream-codes-iptv-system-targeted-in-massive-police-operation/",
+   "status": 200,
+   "final": "",
+   "ms": 160,
+   "pages": [
+    "/technik/m3u-oder-xtream-codes/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20habe%20eine%20Frage%20zu%20Ihren%20IPTV-Paketen.",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+habe+eine+Frage+zu+Ihren+IPTV-Paketen.&type=phone_number&app_absent=0",
+   "ms": 3579,
+   "pages": [
+    "/404.html",
+    "/",
+    "/anbieter/",
+    "/datenschutz/",
+    "/fernsehen-ohne-kabel/",
+    "/geraete/",
+    "/hilfe/",
+    "/impressum/",
+    "/inhalt/",
+    "/iptv-anbieter-vergleich/",
+    "/kontakt/",
+    "/ratgeber/",
+    "/recht/",
+    "/sender/",
+    "/so-arbeiten-wir/",
+    "/suche/",
+    "/technik/",
+    "/ueber-uns/",
+    "/vergleich/",
+    "/anbieter/1und1-tv/",
+    "/anbieter/ard-zdf-live/",
+    "/anbieter/dazn-kosten/",
+    "/anbieter/hd-plus-ip-tv-stick/",
+    "/anbieter/joyn/",
+    "/anbieter/magentatv-ohne-telekom/",
+    "/anbieter/magentatv-stick/",
+    "/anbieter/o2-tv/",
+    "/anbieter/pyur-tv/",
+    "/anbieter/rtl-plus/",
+    "/anbieter/tv-abo-kuendigen/",
+    "/anbieter/vodafone-gigatv/",
+    "/anbieter/waipu-tv/",
+    "/anbieter/waipu-tv-stick/",
+    "/anbieter/wow-kosten/",
+    "/anbieter/zattoo/",
+    "/anbieter/zattoo-kosten/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/",
+    "/fernsehen-ohne-kabel/dvb-i/",
+    "/fernsehen-ohne-kabel/dvb-t2-antenne/",
+    "/fernsehen-ohne-kabel/fernsehen-ueber-wlan/",
+    "/fernsehen-ohne-kabel/kabelanschluss-kuendigen/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/",
+    "/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/",
+    "/fernsehen-ohne-kabel/wohnmobil/",
+    "/geraete/android-tv-google-tv/",
+    "/geraete/bob-player/",
+    "/geraete/fire-tv-live-tv-einrichten/",
+    "/geraete/fire-tv-stick/",
+    "/geraete/fire-tv-vega-os/",
+    "/geraete/formuler-z11-pro-max/",
+    "/geraete/hot-iptv/",
+    "/geraete/ibo-player/",
+    "/geraete/iptv-app-android/",
+    "/geraete/iptv-app-apple-tv/",
+    "/geraete/iptv-app-lg-tv/",
+    "/geraete/iptv-app-samsung-tv/",
+    "/geraete/iptv-box/",
+    "/geraete/iptv-player/",
+    "/geraete/iptv-player-windows/",
+    "/geraete/iptv-receiver/",
+    "/geraete/iptv-smarters-pro/",
+    "/geraete/lg-channels-deaktivieren/",
+    "/geraete/net-iptv/",
+    "/geraete/samsung-tv-plus/",
+    "/geraete/set-iptv/",
+    "/geraete/smart-iptv/",
+    "/geraete/smartone-iptv/",
+    "/geraete/ss-iptv/",
+    "/geraete/tivimate/",
+    "/geraete/tv-stick-ohne-vertrag/",
+    "/geraete/xciptv/",
+    "/hilfe/bild-ruckelt-50-hz/",
+    "/hilfe/dazn-stoerung/",
+    "/hilfe/disney-plus-stoerung/",
+    "/hilfe/fire-tv-live-tv-geht-nicht/",
+    "/hilfe/fire-tv-stick-fernbedienung/",
+    "/hilfe/iptv-fritzbox-einstellungen/",
+    "/hilfe/iptv-funktioniert-nicht/",
+    "/hilfe/iptv-funktioniert-nicht-wlan/",
+    "/hilfe/iptv-ruckelt/",
+    "/hilfe/iptv-stoerung-heute/",
+    "/hilfe/joyn-funktioniert-nicht/",
+    "/hilfe/magentatv-stoerung/",
+    "/hilfe/netflix-stoerung/",
+    "/hilfe/o2-tv-stoerung/",
+    "/hilfe/rtl-plus-stoerung/",
+    "/hilfe/tv-app-nicht-mehr-unterstuetzt/",
+    "/hilfe/waipu-tv-funktioniert-nicht/",
+    "/hilfe/waipu-tv-stick-funktioniert-nicht/",
+    "/hilfe/wow-stoerung/",
+    "/hilfe/zattoo-funktioniert-nicht/",
+    "/ratgeber/bundesliga-streamen/",
+    "/ratgeber/champions-league-streamen/",
+    "/ratgeber/formel-1-streamen/",
+    "/ratgeber/fussball-kostenlos-live/",
+    "/ratgeber/internet-tv-senioren/",
+    "/ratgeber/iptv-einrichten/",
+    "/ratgeber/iptv-jugendschutz-pin/",
+    "/ratgeber/iptv-kosten/",
+    "/ratgeber/iptv-untertitel/",
+    "/ratgeber/kostenlos-fernsehen-internet/",
+    "/ratgeber/tv-streaming-mit-netflix/",
+    "/ratgeber/was-ist-iptv/",
+    "/recht/illegales-iptv-risiken/",
+    "/recht/iptv-nachverfolgen/",
+    "/recht/iptv-strafe/",
+    "/recht/iptv-vpn/",
+    "/recht/ist-iptv-legal/",
+    "/recht/rundfunkbeitrag-internet-tv/",
+    "/recht/serioese-iptv-anbieter-erkennen/",
+    "/recht/streaming-eu-ausland-recht/",
+    "/sender/3sat-live/",
+    "/sender/anixe-live/",
+    "/sender/ard-alpha-live/",
+    "/sender/arte-live/",
+    "/sender/bibel-tv-live/",
+    "/sender/br-live/",
+    "/sender/comedy-central-live/",
+    "/sender/das-erste-live/",
+    "/sender/deluxe-music-live/",
+    "/sender/df1-live/",
+    "/sender/disney-channel-live/",
+    "/sender/dmax-live/",
+    "/sender/dokusat-live/",
+    "/sender/euronews-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hgtv-live/",
+    "/sender/hr-live/",
+    "/sender/hse-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/kika-live/",
+    "/sender/mdr-live/",
+    "/sender/motorvision-live/",
+    "/sender/mtv-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/nickelodeon-live/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/one-live/",
+    "/sender/phoenix-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/qvc-live/",
+    "/sender/radio-bremen-live/",
+    "/sender/rbb-live/",
+    "/sender/ric-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/servus-tv-live/",
+    "/sender/sixx-live/",
+    "/sender/sport1-live/",
+    "/sender/sr-live/",
+    "/sender/super-rtl-live/",
+    "/sender/swr-live/",
+    "/sender/tagesschau24-live/",
+    "/sender/tele-5-live/",
+    "/sender/tlc-live/",
+    "/sender/toggo-plus-live/",
+    "/sender/vox-live/",
+    "/sender/voxup-live/",
+    "/sender/wdr-live/",
+    "/sender/welt-der-wunder-live/",
+    "/sender/welt-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfinfo-live/",
+    "/sender/zdfneo-live/",
+    "/technik/fritzbox-cable-tv-streaming/",
+    "/technik/igmp-snooping-switch/",
+    "/technik/iptv-4k/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-aufnehmen-pc/",
+    "/technik/iptv-bandbreite/",
+    "/technik/iptv-datenverbrauch/",
+    "/technik/iptv-dns-mac/",
+    "/technik/iptv-epg/",
+    "/technik/iptv-hdr-uhd/",
+    "/technik/iptv-kodi-einrichten/",
+    "/technik/iptv-verzoegerung/",
+    "/technik/iptv-vlc/",
+    "/technik/iptv-zurueckspulen/",
+    "/technik/m3u-oder-xtream-codes/",
+    "/technik/m3u-playlist-erstellen/",
+    "/technik/m3u-playlist-legal/",
+    "/technik/powerline-lan-wlan/",
+    "/technik/sat-ip-server/",
+    "/vergleich/internationale-sender-legal/",
+    "/vergleich/iptv-oder-kabel/",
+    "/vergleich/iptv-oder-satellit/",
+    "/vergleich/satellit-oder-antenne/",
+    "/vergleich/tuerkische-sender-legal/",
+    "/vergleich/waipu-tv-oder-hd-plus/",
+    "/vergleich/waipu-tv-oder-magentatv/",
+    "/vergleich/waipu-tv-oder-zattoo/",
+    "/vergleich/zattoo-oder-joyn/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%2012%20Monate%20mit%201%20Konto%20(%2479.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+12+Monate+mit+1+Konto+%28%2479.99%29.&type=phone_number&app_absent=0",
+   "ms": 571,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%2012%20Monate%20mit%202%20Konten%20(%24119.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+12+Monate+mit+2+Konten+%28%24119.99%29.&type=phone_number&app_absent=0",
+   "ms": 516,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%2012%20Monate%20mit%203%20Konten%20(%24149.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+12+Monate+mit+3+Konten+%28%24149.99%29.&type=phone_number&app_absent=0",
+   "ms": 536,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%2012%20Monate%20mit%204%20Konten%20(%24179.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+12+Monate+mit+4+Konten+%28%24179.99%29.&type=phone_number&app_absent=0",
+   "ms": 567,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%203%20Monate%20mit%201%20Konto%20(%2439.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+3+Monate+mit+1+Konto+%28%2439.99%29.&type=phone_number&app_absent=0",
+   "ms": 1349,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%203%20Monate%20mit%202%20Konten%20(%2459.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+3+Monate+mit+2+Konten+%28%2459.99%29.&type=phone_number&app_absent=0",
+   "ms": 503,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%203%20Monate%20mit%203%20Konten%20(%2479.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+3+Monate+mit+3+Konten+%28%2479.99%29.&type=phone_number&app_absent=0",
+   "ms": 1117,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%203%20Monate%20mit%204%20Konten%20(%2499.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+3+Monate+mit+4+Konten+%28%2499.99%29.&type=phone_number&app_absent=0",
+   "ms": 559,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%206%20Monate%20mit%201%20Konto%20(%2456.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+6+Monate+mit+1+Konto+%28%2456.99%29.&type=phone_number&app_absent=0",
+   "ms": 1967,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%206%20Monate%20mit%202%20Konten%20(%2484.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+6+Monate+mit+2+Konten+%28%2484.99%29.&type=phone_number&app_absent=0",
+   "ms": 2686,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%206%20Monate%20mit%203%20Konten%20(%24109.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+6+Monate+mit+3+Konten+%28%24109.99%29.&type=phone_number&app_absent=0",
+   "ms": 3776,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20das%20Paket%206%20Monate%20mit%204%20Konten%20(%24134.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+das+Paket+6+Monate+mit+4+Konten+%28%24134.99%29.&type=phone_number&app_absent=0",
+   "ms": 5331,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20IPTV-Pakete.",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+interessiere+mich+f%C3%BCr+Ihre+IPTV-Pakete.&type=phone_number&app_absent=0",
+   "ms": 1219,
+   "pages": [
+    "/404.html",
+    "/",
+    "/anbieter/",
+    "/datenschutz/",
+    "/fernsehen-ohne-kabel/",
+    "/geraete/",
+    "/hilfe/",
+    "/impressum/",
+    "/inhalt/",
+    "/iptv-anbieter-vergleich/",
+    "/kontakt/",
+    "/ratgeber/",
+    "/recht/",
+    "/sender/",
+    "/so-arbeiten-wir/",
+    "/suche/",
+    "/technik/",
+    "/ueber-uns/",
+    "/vergleich/",
+    "/anbieter/1und1-tv/",
+    "/anbieter/ard-zdf-live/",
+    "/anbieter/dazn-kosten/",
+    "/anbieter/hd-plus-ip-tv-stick/",
+    "/anbieter/joyn/",
+    "/anbieter/magentatv-ohne-telekom/",
+    "/anbieter/magentatv-stick/",
+    "/anbieter/o2-tv/",
+    "/anbieter/pyur-tv/",
+    "/anbieter/rtl-plus/",
+    "/anbieter/tv-abo-kuendigen/",
+    "/anbieter/vodafone-gigatv/",
+    "/anbieter/waipu-tv/",
+    "/anbieter/waipu-tv-stick/",
+    "/anbieter/wow-kosten/",
+    "/anbieter/zattoo/",
+    "/anbieter/zattoo-kosten/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/",
+    "/fernsehen-ohne-kabel/dvb-i/",
+    "/fernsehen-ohne-kabel/dvb-t2-antenne/",
+    "/fernsehen-ohne-kabel/fernsehen-ueber-wlan/",
+    "/fernsehen-ohne-kabel/kabelanschluss-kuendigen/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/",
+    "/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/",
+    "/fernsehen-ohne-kabel/wohnmobil/",
+    "/geraete/android-tv-google-tv/",
+    "/geraete/bob-player/",
+    "/geraete/fire-tv-live-tv-einrichten/",
+    "/geraete/fire-tv-stick/",
+    "/geraete/fire-tv-vega-os/",
+    "/geraete/formuler-z11-pro-max/",
+    "/geraete/hot-iptv/",
+    "/geraete/ibo-player/",
+    "/geraete/iptv-app-android/",
+    "/geraete/iptv-app-apple-tv/",
+    "/geraete/iptv-app-lg-tv/",
+    "/geraete/iptv-app-samsung-tv/",
+    "/geraete/iptv-box/",
+    "/geraete/iptv-player/",
+    "/geraete/iptv-player-windows/",
+    "/geraete/iptv-receiver/",
+    "/geraete/iptv-smarters-pro/",
+    "/geraete/lg-channels-deaktivieren/",
+    "/geraete/net-iptv/",
+    "/geraete/samsung-tv-plus/",
+    "/geraete/set-iptv/",
+    "/geraete/smart-iptv/",
+    "/geraete/smartone-iptv/",
+    "/geraete/ss-iptv/",
+    "/geraete/tivimate/",
+    "/geraete/tv-stick-ohne-vertrag/",
+    "/geraete/xciptv/",
+    "/hilfe/bild-ruckelt-50-hz/",
+    "/hilfe/dazn-stoerung/",
+    "/hilfe/disney-plus-stoerung/",
+    "/hilfe/fire-tv-live-tv-geht-nicht/",
+    "/hilfe/fire-tv-stick-fernbedienung/",
+    "/hilfe/iptv-fritzbox-einstellungen/",
+    "/hilfe/iptv-funktioniert-nicht/",
+    "/hilfe/iptv-funktioniert-nicht-wlan/",
+    "/hilfe/iptv-ruckelt/",
+    "/hilfe/iptv-stoerung-heute/",
+    "/hilfe/joyn-funktioniert-nicht/",
+    "/hilfe/magentatv-stoerung/",
+    "/hilfe/netflix-stoerung/",
+    "/hilfe/o2-tv-stoerung/",
+    "/hilfe/rtl-plus-stoerung/",
+    "/hilfe/tv-app-nicht-mehr-unterstuetzt/",
+    "/hilfe/waipu-tv-funktioniert-nicht/",
+    "/hilfe/waipu-tv-stick-funktioniert-nicht/",
+    "/hilfe/wow-stoerung/",
+    "/hilfe/zattoo-funktioniert-nicht/",
+    "/ratgeber/bundesliga-streamen/",
+    "/ratgeber/champions-league-streamen/",
+    "/ratgeber/formel-1-streamen/",
+    "/ratgeber/fussball-kostenlos-live/",
+    "/ratgeber/internet-tv-senioren/",
+    "/ratgeber/iptv-einrichten/",
+    "/ratgeber/iptv-jugendschutz-pin/",
+    "/ratgeber/iptv-kosten/",
+    "/ratgeber/iptv-untertitel/",
+    "/ratgeber/kostenlos-fernsehen-internet/",
+    "/ratgeber/tv-streaming-mit-netflix/",
+    "/ratgeber/was-ist-iptv/",
+    "/recht/illegales-iptv-risiken/",
+    "/recht/iptv-nachverfolgen/",
+    "/recht/iptv-strafe/",
+    "/recht/iptv-vpn/",
+    "/recht/ist-iptv-legal/",
+    "/recht/rundfunkbeitrag-internet-tv/",
+    "/recht/serioese-iptv-anbieter-erkennen/",
+    "/recht/streaming-eu-ausland-recht/",
+    "/sender/3sat-live/",
+    "/sender/anixe-live/",
+    "/sender/ard-alpha-live/",
+    "/sender/arte-live/",
+    "/sender/bibel-tv-live/",
+    "/sender/br-live/",
+    "/sender/comedy-central-live/",
+    "/sender/das-erste-live/",
+    "/sender/deluxe-music-live/",
+    "/sender/df1-live/",
+    "/sender/disney-channel-live/",
+    "/sender/dmax-live/",
+    "/sender/dokusat-live/",
+    "/sender/euronews-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hgtv-live/",
+    "/sender/hr-live/",
+    "/sender/hse-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/kika-live/",
+    "/sender/mdr-live/",
+    "/sender/motorvision-live/",
+    "/sender/mtv-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/nickelodeon-live/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/one-live/",
+    "/sender/phoenix-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/qvc-live/",
+    "/sender/radio-bremen-live/",
+    "/sender/rbb-live/",
+    "/sender/ric-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/servus-tv-live/",
+    "/sender/sixx-live/",
+    "/sender/sport1-live/",
+    "/sender/sr-live/",
+    "/sender/super-rtl-live/",
+    "/sender/swr-live/",
+    "/sender/tagesschau24-live/",
+    "/sender/tele-5-live/",
+    "/sender/tlc-live/",
+    "/sender/toggo-plus-live/",
+    "/sender/vox-live/",
+    "/sender/voxup-live/",
+    "/sender/wdr-live/",
+    "/sender/welt-der-wunder-live/",
+    "/sender/welt-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfinfo-live/",
+    "/sender/zdfneo-live/",
+    "/technik/fritzbox-cable-tv-streaming/",
+    "/technik/igmp-snooping-switch/",
+    "/technik/iptv-4k/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-aufnehmen-pc/",
+    "/technik/iptv-bandbreite/",
+    "/technik/iptv-datenverbrauch/",
+    "/technik/iptv-dns-mac/",
+    "/technik/iptv-epg/",
+    "/technik/iptv-hdr-uhd/",
+    "/technik/iptv-kodi-einrichten/",
+    "/technik/iptv-verzoegerung/",
+    "/technik/iptv-vlc/",
+    "/technik/iptv-zurueckspulen/",
+    "/technik/m3u-oder-xtream-codes/",
+    "/technik/m3u-playlist-erstellen/",
+    "/technik/m3u-playlist-legal/",
+    "/technik/powerline-lan-wlan/",
+    "/technik/sat-ip-server/",
+    "/vergleich/internationale-sender-legal/",
+    "/vergleich/iptv-oder-kabel/",
+    "/vergleich/iptv-oder-satellit/",
+    "/vergleich/satellit-oder-antenne/",
+    "/vergleich/tuerkische-sender-legal/",
+    "/vergleich/waipu-tv-oder-hd-plus/",
+    "/vergleich/waipu-tv-oder-magentatv/",
+    "/vergleich/waipu-tv-oder-zattoo/",
+    "/vergleich/zattoo-oder-joyn/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20m%C3%B6chte%20Informationen%20zum%20IPTV-Paket%2012%20Monate%20(1%20Konto%3A%20%2479.99%2C%202%20Konten%3A%20%24119.99%2C%203%20Konten%3A%20%24149.99%2C%204%20Konten%3A%20%24179.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+m%C3%B6chte+Informationen+zum+IPTV-Paket+12+Monate+%281+Konto%3A+%2479.99%2C+2+Konten%3A+%24119.99%2C+3+Konten%3A+%24149.99%2C+4+Konten%3A+%24179.99%29.&type=phone_number&app_absent=0",
+   "ms": 857,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20m%C3%B6chte%20Informationen%20zum%20IPTV-Paket%203%20Monate%20(1%20Konto%3A%20%2439.99%2C%202%20Konten%3A%20%2459.99%2C%203%20Konten%3A%20%2479.99%2C%204%20Konten%3A%20%2499.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+m%C3%B6chte+Informationen+zum+IPTV-Paket+3+Monate+%281+Konto%3A+%2439.99%2C+2+Konten%3A+%2459.99%2C+3+Konten%3A+%2479.99%2C+4+Konten%3A+%2499.99%29.&type=phone_number&app_absent=0",
+   "ms": 724,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wa.me/212625218443?text=Hallo%2C%20ich%20m%C3%B6chte%20Informationen%20zum%20IPTV-Paket%206%20Monate%20(1%20Konto%3A%20%2456.99%2C%202%20Konten%3A%20%2484.99%2C%203%20Konten%3A%20%24109.99%2C%204%20Konten%3A%20%24134.99).",
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=212625218443&text=Hallo%2C+ich+m%C3%B6chte+Informationen+zum+IPTV-Paket+6+Monate+%281+Konto%3A+%2456.99%2C+2+Konten%3A+%2484.99%2C+3+Konten%3A+%24109.99%2C+4+Konten%3A+%24134.99%29.&type=phone_number&app_absent=0",
+   "ms": 2050,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://wiki.videolan.org/Documentation:Streaming_HowTo/Receive_and_Save_a_Stream/",
+   "status": 200,
+   "final": "",
+   "ms": 1763,
+   "pages": [
+    "/technik/iptv-aufnehmen-pc/",
+    "/technik/iptv-vlc/"
+   ]
+  },
+  {
+   "url": "https://www.ardmediathek.de/live",
+   "status": 200,
+   "final": "",
+   "ms": 485,
+   "pages": [
+    "/anbieter/ard-zdf-live/",
+    "/sender/das-erste-live/",
+    "/technik/m3u-playlist-legal/"
+   ]
+  },
+  {
+   "url": "https://www.arte.tv/de/live/",
+   "status": 200,
+   "final": "",
+   "ms": 868,
+   "pages": [
+    "/anbieter/ard-zdf-live/",
+    "/sender/arte-live/"
+   ]
+  },
+  {
+   "url": "https://www.breitbandmessung.de/",
+   "status": 200,
+   "final": "",
+   "ms": 2398,
+   "pages": [
+    "/hilfe/iptv-ruckelt/",
+    "/technik/iptv-bandbreite/"
+   ]
+  },
+  {
+   "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2024/241212_Badbox_Sinkholing.html",
+   "status": 200,
+   "final": "",
+   "ms": 5084,
+   "pages": [
+    "/geraete/iptv-box/",
+    "/recht/illegales-iptv-risiken/"
+   ]
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Internetgeschwindigkeit/start.html",
+   "status": 200,
+   "final": "",
+   "ms": 1455,
+   "pages": [
+    "/hilfe/iptv-ruckelt/",
+    "/technik/iptv-bandbreite/"
+   ]
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Stoerung/start.html",
+   "status": 200,
+   "final": "",
+   "ms": 789,
+   "pages": [
+    "/hilfe/dazn-stoerung/",
+    "/hilfe/disney-plus-stoerung/",
+    "/hilfe/iptv-funktioniert-nicht/",
+    "/hilfe/iptv-stoerung-heute/",
+    "/hilfe/magentatv-stoerung/",
+    "/hilfe/netflix-stoerung/",
+    "/hilfe/o2-tv-stoerung/",
+    "/hilfe/rtl-plus-stoerung/",
+    "/hilfe/wow-stoerung/"
+   ]
+  },
+  {
+   "url": "https://www.dazn.com/de-DE/help",
+   "status": 200,
+   "final": "",
+   "ms": 115,
+   "pages": [
+    "/anbieter/dazn-kosten/",
+    "/hilfe/dazn-stoerung/"
+   ]
+  },
+  {
+   "url": "https://www.dazn.com/de-DE/welcome",
+   "status": 200,
+   "final": "",
+   "ms": 178,
+   "pages": [
+    "/anbieter/dazn-kosten/",
+    "/ratgeber/champions-league-streamen/"
+   ]
+  },
+  {
+   "url": "https://www.die-medienanstalten.de/",
+   "status": 200,
+   "final": "",
+   "ms": 3295,
+   "pages": [
+    "/recht/serioese-iptv-anbieter-erkennen/"
+   ]
+  },
+  {
+   "url": "https://www.dslweb.de/1und1-tv.php",
+   "status": 200,
+   "final": "",
+   "ms": 1832,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/1und1-tv/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-bandbreite/",
+    "/technik/iptv-zurueckspulen/"
+   ]
+  },
+  {
+   "url": "https://www.dslweb.de/bundesliga-rechte.php",
+   "status": 200,
+   "final": "",
+   "ms": 335,
+   "pages": [
+    "/ratgeber/bundesliga-streamen/"
+   ]
+  },
+  {
+   "url": "https://www.dslweb.de/joyn.php",
+   "status": 200,
+   "final": "",
+   "ms": 1762,
+   "pages": [
+    "/anbieter/joyn/"
+   ]
+  },
+  {
+   "url": "https://www.dslweb.de/pyur-tv.php",
+   "status": 200,
+   "final": "",
+   "ms": 392,
+   "pages": [
+    "/anbieter/pyur-tv/"
+   ]
+  },
+  {
+   "url": "https://www.dslweb.de/rtl-plus.php",
+   "status": 200,
+   "final": "",
+   "ms": 333,
+   "pages": [
+    "/anbieter/rtl-plus/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/super-rtl-live/",
+    "/sender/vox-live/"
+   ]
+  },
+  {
+   "url": "https://www.dvb-t2hd.de/",
+   "status": 200,
+   "final": "",
+   "ms": 2778,
+   "pages": [
+    "/fernsehen-ohne-kabel/dvb-t2-antenne/",
+    "/vergleich/satellit-oder-antenne/"
+   ]
+  },
+  {
+   "url": "https://www.formuler.tv/z11promax",
+   "status": 200,
+   "final": "https://de.formuler.tv/z11promax",
+   "ms": 2266,
+   "pages": [
+    "/geraete/formuler-z11-pro-max/"
+   ]
+  },
+  {
+   "url": "https://www.freenet.tv/",
+   "status": 200,
+   "final": "",
+   "ms": 1547,
+   "pages": [
+    "/fernsehen-ohne-kabel/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/fernsehen-ohne-kabel/dvb-t2-antenne/",
+    "/fernsehen-ohne-kabel/wohnmobil/",
+    "/sender/dmax-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/motorvision-live/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/super-rtl-live/",
+    "/sender/vox-live/",
+    "/vergleich/satellit-oder-antenne/"
+   ]
+  },
+  {
+   "url": "https://www.freenet.tv/sender",
+   "status": 200,
+   "final": "",
+   "ms": 611,
+   "pages": [
+    "/sender/3sat-live/",
+    "/sender/anixe-live/",
+    "/sender/ard-alpha-live/",
+    "/sender/arte-live/",
+    "/sender/bibel-tv-live/",
+    "/sender/br-live/",
+    "/sender/comedy-central-live/",
+    "/sender/das-erste-live/",
+    "/sender/deluxe-music-live/",
+    "/sender/disney-channel-live/",
+    "/sender/dmax-live/",
+    "/sender/euronews-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hr-live/",
+    "/sender/hse-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/kika-live/",
+    "/sender/mdr-live/",
+    "/sender/motorvision-live/",
+    "/sender/mtv-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/nickelodeon-live/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/one-live/",
+    "/sender/phoenix-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/qvc-live/",
+    "/sender/radio-bremen-live/",
+    "/sender/rbb-live/",
+    "/sender/ric-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/sixx-live/",
+    "/sender/sport1-live/",
+    "/sender/sr-live/",
+    "/sender/super-rtl-live/",
+    "/sender/swr-live/",
+    "/sender/tagesschau24-live/",
+    "/sender/tele-5-live/",
+    "/sender/tlc-live/",
+    "/sender/vox-live/",
+    "/sender/voxup-live/",
+    "/sender/wdr-live/",
+    "/sender/welt-der-wunder-live/",
+    "/sender/welt-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfinfo-live/",
+    "/sender/zdfneo-live/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-bayern.de/Content/Document/MStV-52",
+   "status": 200,
+   "final": "",
+   "ms": 4347,
+   "pages": [
+    "/recht/ist-iptv-legal/",
+    "/recht/serioese-iptv-anbieter-erkennen/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/betrkv/__2.html",
+   "status": 200,
+   "final": "",
+   "ms": 276,
+   "pages": [
+    "/fernsehen-ohne-kabel/nebenkostenprivileg/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/bgb/__312k.html",
+   "status": 200,
+   "final": "",
+   "ms": 1187,
+   "pages": [
+    "/anbieter/dazn-kosten/",
+    "/anbieter/tv-abo-kuendigen/",
+    "/anbieter/wow-kosten/",
+    "/fernsehen-ohne-kabel/kabelanschluss-kuendigen/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/ddg/__5.html",
+   "status": 200,
+   "final": "",
+   "ms": 232,
+   "pages": [
+    "/recht/serioese-iptv-anbieter-erkennen/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/stpo/__410.html",
+   "status": 200,
+   "final": "",
+   "ms": 837,
+   "pages": [
+    "/recht/iptv-strafe/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/tkg_2021/__56.html",
+   "status": 200,
+   "final": "",
+   "ms": 2278,
+   "pages": [
+    "/fernsehen-ohne-kabel/kabelanschluss-kuendigen/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/tkg_2021/__71.html",
+   "status": 200,
+   "final": "",
+   "ms": 251,
+   "pages": [
+    "/fernsehen-ohne-kabel/nebenkostenprivileg/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/tkg_2021/__72.html",
+   "status": 200,
+   "final": "",
+   "ms": 237,
+   "pages": [
+    "/fernsehen-ohne-kabel/nebenkostenprivileg/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__101.html",
+   "status": 200,
+   "final": "",
+   "ms": 210,
+   "pages": [
+    "/recht/iptv-nachverfolgen/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__106.html",
+   "status": 200,
+   "final": "",
+   "ms": 1382,
+   "pages": [
+    "/recht/iptv-strafe/",
+    "/recht/ist-iptv-legal/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__108.html",
+   "status": 200,
+   "final": "",
+   "ms": 244,
+   "pages": [
+    "/recht/iptv-strafe/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__108a.html",
+   "status": 200,
+   "final": "",
+   "ms": 260,
+   "pages": [
+    "/recht/iptv-strafe/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__44a.html",
+   "status": 200,
+   "final": "",
+   "ms": 267,
+   "pages": [
+    "/recht/ist-iptv-legal/",
+    "/technik/m3u-playlist-legal/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__53.html",
+   "status": 200,
+   "final": "",
+   "ms": 315,
+   "pages": [
+    "/recht/ist-iptv-legal/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-aufnehmen-pc/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__95a.html",
+   "status": 200,
+   "final": "",
+   "ms": 508,
+   "pages": [
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-aufnehmen-pc/"
+   ]
+  },
+  {
+   "url": "https://www.gesetze-im-internet.de/urhg/__97a.html",
+   "status": 200,
+   "final": "",
+   "ms": 250,
+   "pages": [
+    "/recht/iptv-strafe/"
+   ]
+  },
+  {
+   "url": "https://www.giga.de/tipp/magenta-tv-stick-reset-auf-werkseinstellungen/",
+   "status": 200,
+   "final": "",
+   "ms": 237,
+   "pages": [
+    "/anbieter/magentatv-stick/"
+   ]
+  },
+  {
+   "url": "https://www.giga.de/tipp/waipu-tv-stick-reset-auf-werkseinstellungen/",
+   "status": 200,
+   "final": "",
+   "ms": 548,
+   "pages": [
+    "/hilfe/waipu-tv-stick-funktioniert-nicht/"
+   ]
+  },
+  {
+   "url": "https://www.hd-plus.de/",
+   "status": 200,
+   "final": "",
+   "ms": 3601,
+   "pages": [
+    "/fernsehen-ohne-kabel/",
+    "/anbieter/hd-plus-ip-tv-stick/",
+    "/vergleich/iptv-oder-satellit/",
+    "/vergleich/waipu-tv-oder-hd-plus/"
+   ]
+  },
+  {
+   "url": "https://www.hd-plus.de/produkte/hardware/ip-tv-stick",
+   "status": 200,
+   "final": "",
+   "ms": 373,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/hd-plus-ip-tv-stick/",
+    "/geraete/tv-stick-ohne-vertrag/",
+    "/ratgeber/internet-tv-senioren/",
+    "/technik/iptv-bandbreite/",
+    "/technik/iptv-zurueckspulen/",
+    "/vergleich/waipu-tv-oder-hd-plus/"
+   ]
+  },
+  {
+   "url": "https://www.hd-plus.de/themen/sender",
+   "status": 200,
+   "final": "",
+   "ms": 377,
+   "pages": [
+    "/sender/deluxe-music-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hgtv-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/rtl-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/sixx-live/",
+    "/sender/tlc-live/",
+    "/sender/welt-live/"
+   ]
+  },
+  {
+   "url": "https://www.joyn.de/live-tv",
+   "status": 200,
+   "final": "",
+   "ms": 497,
+   "pages": [
+    "/anbieter/joyn/",
+    "/hilfe/joyn-funktioniert-nicht/",
+    "/sender/3sat-live/",
+    "/sender/ard-alpha-live/",
+    "/sender/arte-live/",
+    "/sender/br-live/",
+    "/sender/comedy-central-live/",
+    "/sender/das-erste-live/",
+    "/sender/dmax-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hgtv-live/",
+    "/sender/hr-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/kika-live/",
+    "/sender/mdr-live/",
+    "/sender/mtv-live/",
+    "/sender/nickelodeon-live/",
+    "/sender/phoenix-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/servus-tv-live/",
+    "/sender/sixx-live/",
+    "/sender/sport1-live/",
+    "/sender/super-rtl-live/",
+    "/sender/swr-live/",
+    "/sender/tagesschau24-live/",
+    "/sender/tele-5-live/",
+    "/sender/tlc-live/",
+    "/sender/wdr-live/",
+    "/sender/welt-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfinfo-live/",
+    "/sender/zdfneo-live/"
+   ]
+  },
+  {
+   "url": "https://www.jugendschutz.net/",
+   "status": 200,
+   "final": "",
+   "ms": 4319,
+   "pages": [
+    "/ratgeber/iptv-jugendschutz-pin/"
+   ]
+  },
+  {
+   "url": "https://www.justwatch.com/de",
+   "status": 200,
+   "final": "",
+   "ms": 392,
+   "pages": [
+    "/",
+    "/ueber-uns/"
+   ]
+  },
+  {
+   "url": "https://www.kek-online.de/medienkonzentration/programmveranstalter/unternehmenssteckbriefe/",
+   "status": 200,
+   "final": "",
+   "ms": 2123,
+   "pages": [
+    "/sender/rtl-live/",
+    "/sender/sat1-live/"
+   ]
+  },
+  {
+   "url": "https://www.kjm-online.de/",
+   "status": 200,
+   "final": "",
+   "ms": 2792,
+   "pages": [
+    "/ratgeber/iptv-jugendschutz-pin/"
+   ]
+  },
+  {
+   "url": "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008386-20155062566753/",
+   "status": 200,
+   "final": "",
+   "ms": 6521,
+   "pages": [
+    "/geraete/lg-channels-deaktivieren/"
+   ]
+  },
+  {
+   "url": "https://www.netiptv.eu/upload",
+   "status": 200,
+   "final": "",
+   "ms": 3917,
+   "pages": [
+    "/geraete/net-iptv/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/anleitung/206816-ruckelfrei-streamen-fire-tv-stick-so-aktiviert-framerate-matching.html",
+   "status": 200,
+   "final": "",
+   "ms": 174,
+   "pages": [
+    "/hilfe/bild-ruckelt-50-hz/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/live-tv-anbieter/",
+   "status": 200,
+   "final": "",
+   "ms": 133,
+   "pages": [
+    "/anbieter/hd-plus-ip-tv-stick/",
+    "/anbieter/waipu-tv/",
+    "/anbieter/zattoo-kosten/",
+    "/hilfe/zattoo-funktioniert-nicht/",
+    "/recht/iptv-vpn/",
+    "/sender/ntv-live/",
+    "/sender/rtl-live/",
+    "/sender/super-rtl-live/",
+    "/sender/vox-live/",
+    "/sender/voxup-live/",
+    "/technik/iptv-verzoegerung/",
+    "/technik/iptv-zurueckspulen/",
+    "/vergleich/waipu-tv-oder-hd-plus/",
+    "/vergleich/waipu-tv-oder-zattoo/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/live-tv-anbieter/deutsches-fernsehen-ausland.html",
+   "status": 200,
+   "final": "",
+   "ms": 2675,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/ard-zdf-live/",
+    "/anbieter/magentatv-ohne-telekom/",
+    "/anbieter/rtl-plus/",
+    "/anbieter/zattoo-kosten/",
+    "/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/",
+    "/fernsehen-ohne-kabel/wohnmobil/",
+    "/hilfe/joyn-funktioniert-nicht/",
+    "/hilfe/zattoo-funktioniert-nicht/",
+    "/recht/iptv-vpn/",
+    "/recht/streaming-eu-ausland-recht/",
+    "/sender/euronews-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfneo-live/",
+    "/vergleich/internationale-sender-legal/",
+    "/vergleich/tuerkische-sender-legal/",
+    "/vergleich/waipu-tv-oder-zattoo/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/live-tv-anbieter/dvb-i.html",
+   "status": 200,
+   "final": "",
+   "ms": 208,
+   "pages": [
+    "/fernsehen-ohne-kabel/dvb-i/",
+    "/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/live-tv-anbieter/iptv-anbieter-vergleich-telekom-vodafone-1und1.html",
+   "status": 200,
+   "final": "",
+   "ms": 222,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/magentatv-stick/",
+    "/anbieter/o2-tv/",
+    "/anbieter/tv-abo-kuendigen/",
+    "/anbieter/vodafone-gigatv/",
+    "/geraete/formuler-z11-pro-max/",
+    "/geraete/iptv-box/",
+    "/geraete/iptv-receiver/",
+    "/technik/iptv-4k/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-hdr-uhd/",
+    "/technik/iptv-zurueckspulen/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/live-tv-anbieter/joyn-testbericht.html",
+   "status": 200,
+   "final": "",
+   "ms": 106,
+   "pages": [
+    "/anbieter/joyn/",
+    "/hilfe/joyn-funktioniert-nicht/",
+    "/ratgeber/kostenlos-fernsehen-internet/",
+    "/sender/dmax-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/prosieben-live/",
+    "/sender/sixx-live/",
+    "/sender/vox-live/",
+    "/sender/zdf-live/",
+    "/vergleich/zattoo-oder-joyn/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/live-tv-anbieter/kabelanschluss-kuendigen.html",
+   "status": 200,
+   "final": "",
+   "ms": 163,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/vodafone-gigatv/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/fernsehen-ohne-kabel/kabelanschluss-kuendigen/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/",
+    "/ratgeber/iptv-kosten/",
+    "/vergleich/iptv-oder-kabel/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/live-tv-anbieter/tv-empfang.html",
+   "status": 200,
+   "final": "",
+   "ms": 671,
+   "pages": [
+    "/fernsehen-ohne-kabel/",
+    "/fernsehen-ohne-kabel/dvb-t2-antenne/",
+    "/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/",
+    "/fernsehen-ohne-kabel/wohnmobil/",
+    "/ratgeber/was-ist-iptv/",
+    "/vergleich/iptv-oder-satellit/",
+    "/vergleich/satellit-oder-antenne/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/livestream/sportrechte.html",
+   "status": 200,
+   "final": "",
+   "ms": 167,
+   "pages": [
+    "/ratgeber/bundesliga-streamen/",
+    "/ratgeber/champions-league-streamen/",
+    "/ratgeber/formel-1-streamen/",
+    "/ratgeber/fussball-kostenlos-live/",
+    "/ratgeber/iptv-kosten/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/news/218543-servustv-so-sender-empfangen-2301.html",
+   "status": 200,
+   "final": "",
+   "ms": 220,
+   "pages": [
+    "/sender/servus-tv-live/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/probleme/178111-zattoo-so-loest-probleme-live-tv-anbieter.html",
+   "status": 200,
+   "final": "",
+   "ms": 1238,
+   "pages": [
+    "/hilfe/zattoo-funktioniert-nicht/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/probleme/178135-waiputv-loesungen-gaengige-probleme-live-tv-anbieter.html",
+   "status": 200,
+   "final": "",
+   "ms": 126,
+   "pages": [
+    "/hilfe/waipu-tv-funktioniert-nicht/",
+    "/hilfe/waipu-tv-stick-funktioniert-nicht/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/tv-sender/",
+   "status": 200,
+   "final": "",
+   "ms": 115,
+   "pages": [
+    "/sender/deluxe-music-live/",
+    "/sender/df1-live/",
+    "/sender/disney-channel-live/",
+    "/sender/euronews-live/",
+    "/sender/motorvision-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/one-live/",
+    "/sender/radio-bremen-live/",
+    "/sender/rbb-live/",
+    "/sender/ric-live/",
+    "/sender/sr-live/",
+    "/sender/tagesschau24-live/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/tv-sender/df1.html",
+   "status": 200,
+   "final": "",
+   "ms": 141,
+   "pages": [
+    "/sender/df1-live/",
+    "/sender/servus-tv-live/"
+   ]
+  },
+  {
+   "url": "https://www.netzwelt.de/tv-sender/hgtv.html",
+   "status": 200,
+   "final": "",
+   "ms": 4865,
+   "pages": [
+    "/sender/hgtv-live/"
+   ]
+  },
+  {
+   "url": "https://www.o2online.de/extras/o2-tv/",
+   "status": 200,
+   "final": "",
+   "ms": 3780,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/o2-tv/",
+    "/anbieter/tv-abo-kuendigen/",
+    "/geraete/iptv-app-android/",
+    "/hilfe/o2-tv-stoerung/",
+    "/ratgeber/iptv-kosten/",
+    "/ratgeber/tv-streaming-mit-netflix/",
+    "/technik/iptv-aufnehmen/"
+   ]
+  },
+  {
+   "url": "https://www.o2online.de/extras/o2-tv/geraete/",
+   "status": 200,
+   "final": "",
+   "ms": 272,
+   "pages": [
+    "/anbieter/o2-tv/",
+    "/geraete/android-tv-google-tv/",
+    "/geraete/fire-tv-stick/",
+    "/geraete/iptv-app-android/",
+    "/geraete/iptv-app-apple-tv/",
+    "/geraete/iptv-app-lg-tv/",
+    "/geraete/iptv-app-samsung-tv/",
+    "/hilfe/o2-tv-stoerung/",
+    "/hilfe/tv-app-nicht-mehr-unterstuetzt/"
+   ]
+  },
+  {
+   "url": "https://www.o2online.de/ratgeber/hacks-tipps/wlan-uebertragung-live-tv-optimieren/",
+   "status": 200,
+   "final": "",
+   "ms": 252,
+   "pages": [
+    "/hilfe/iptv-fritzbox-einstellungen/",
+    "/hilfe/iptv-funktioniert-nicht-wlan/",
+    "/technik/powerline-lan-wlan/"
+   ]
+  },
+  {
+   "url": "https://www.open-epg.com/app/guides.php",
+   "status": 200,
+   "final": "",
+   "ms": 1541,
+   "pages": [
+    "/technik/iptv-epg/"
+   ]
+  },
+  {
+   "url": "https://www.pauls-coerper.de/blog/2026/06/22/illegales-iptv-streaming-strafbarkeit-verteidigung/",
+   "status": 200,
+   "final": "",
+   "ms": 2432,
+   "pages": [
+    "/recht/iptv-strafe/"
+   ]
+  },
+  {
+   "url": "https://www.prisma.de/tv-programm/programm-nach-sendern/KiKa,647429",
+   "status": 200,
+   "final": "",
+   "ms": 2909,
+   "pages": [
+    "/sender/kika-live/"
+   ]
+  },
+  {
+   "url": "https://www.pyur.com/privat/fernsehen",
+   "status": 200,
+   "final": "",
+   "ms": 1568,
+   "pages": [
+    "/anbieter/pyur-tv/",
+    "/technik/iptv-4k/"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc4541.html",
+   "status": 200,
+   "final": "",
+   "ms": 1433,
+   "pages": [
+    "/hilfe/iptv-funktioniert-nicht-wlan/",
+    "/technik/igmp-snooping-switch/",
+    "/technik/iptv-dns-mac/"
+   ]
+  },
+  {
+   "url": "https://www.rundfunkbeitrag.de/",
+   "status": 200,
+   "final": "",
+   "ms": 1234,
+   "pages": [
+    "/recht/rundfunkbeitrag-internet-tv/"
+   ]
+  },
+  {
+   "url": "https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen",
+   "status": 200,
+   "final": "",
+   "ms": 851,
+   "pages": [
+    "/ratgeber/iptv-kosten/",
+    "/recht/rundfunkbeitrag-internet-tv/"
+   ]
+  },
+  {
+   "url": "https://www.samsung.com/at/support/tv-audio-video/smart-tv-apps-funktionieren-nicht/",
+   "status": 200,
+   "final": "",
+   "ms": 811,
+   "pages": [
+    "/geraete/iptv-app-samsung-tv/"
+   ]
+  },
+  {
+   "url": "https://www.samsung.com/de/tvs/smart-tv/samsung-tv-plus/",
+   "status": 200,
+   "final": "",
+   "ms": 495,
+   "pages": [
+    "/geraete/samsung-tv-plus/",
+    "/ratgeber/kostenlos-fernsehen-internet/",
+    "/technik/iptv-4k/"
+   ]
+  },
+  {
+   "url": "https://www.telekom.de/magenta-tv",
+   "status": 200,
+   "final": "",
+   "ms": 124,
+   "pages": [
+    "/anbieter/magentatv-ohne-telekom/",
+    "/hilfe/magentatv-stoerung/",
+    "/ratgeber/kostenlos-fernsehen-internet/"
+   ]
+  },
+  {
+   "url": "https://www.telekom.de/magenta-tv/tarife-und-optionen/magenta-tv-mit-app",
+   "status": 200,
+   "final": "",
+   "ms": 1791,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/magentatv-ohne-telekom/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/geraete/fire-tv-stick/",
+    "/geraete/iptv-app-apple-tv/",
+    "/geraete/iptv-app-lg-tv/",
+    "/geraete/iptv-app-samsung-tv/",
+    "/hilfe/tv-app-nicht-mehr-unterstuetzt/",
+    "/ratgeber/iptv-kosten/",
+    "/ratgeber/tv-streaming-mit-netflix/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-zurueckspulen/",
+    "/vergleich/waipu-tv-oder-magentatv/"
+   ]
+  },
+  {
+   "url": "https://www.telekom.de/magenta-tv/tarife-und-optionen/magenta-tv-mit-stick",
+   "status": 200,
+   "final": "",
+   "ms": 130,
+   "pages": [
+    "/anbieter/magentatv-ohne-telekom/",
+    "/anbieter/magentatv-stick/",
+    "/fernsehen-ohne-kabel/fernsehen-ueber-wlan/",
+    "/geraete/tv-stick-ohne-vertrag/",
+    "/technik/iptv-4k/",
+    "/technik/iptv-bandbreite/"
+   ]
+  },
+  {
+   "url": "https://www.test.de/Fussball-live-im-TV-Diese-Sender-zeigen-Fussball-5767801-0/",
+   "status": 200,
+   "final": "",
+   "ms": 2832,
+   "pages": [
+    "/ratgeber/bundesliga-streamen/",
+    "/ratgeber/fussball-kostenlos-live/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org",
+   "status": 200,
+   "final": "",
+   "ms": 823,
+   "pages": [
+    "/",
+    "/ueber-uns/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/10315-fantastic-mr-fox/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 457,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/10734-escape-from-alcatraz/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 2144,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 3032,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/335-c-era-una-volta-il-west/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 259,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/36557-casino-royale/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 229,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/508-love-actually/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 2439,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 496,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/771-home-alone/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 1001,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/823219-straume/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 842,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/8871-how-the-grinch-stole-christmas/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 260,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 922,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/1920-twin-peaks/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 1341,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/2190-south-park/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 687,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/254630-12-12-12/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 249,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 266,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 378,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/4614-ncis/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 622,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/790-agatha-christie-s-poirot/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 275,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.themoviedb.org/tv/79744-the-rookie/watch?locale=DE",
+   "status": 200,
+   "final": "",
+   "ms": 497,
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "url": "https://www.tv-plattform.de/en/dvb-i-implementation-profile-published/",
+   "status": 200,
+   "final": "",
+   "ms": 2077,
+   "pages": [
+    "/fernsehen-ohne-kabel/dvb-i/"
+   ]
+  },
+  {
+   "url": "https://www.verbraucherzentrale.de/fakeshopfinder-71560",
+   "status": 200,
+   "final": "",
+   "ms": 233,
+   "pages": [
+    "/geraete/bob-player/",
+    "/geraete/hot-iptv/",
+    "/geraete/ibo-player/",
+    "/geraete/smartone-iptv/",
+    "/recht/illegales-iptv-risiken/",
+    "/recht/serioese-iptv-anbieter-erkennen/"
+   ]
+  },
+  {
+   "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/fernsehen/nebenkostenprivileg-das-bedeutet-die-abschaffung-fuer-ihr-kabeltv-53330",
+   "status": 200,
+   "final": "",
+   "ms": 1545,
+   "pages": [
+    "/fernsehen-ohne-kabel/kabelanschluss-kuendigen/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg/",
+    "/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/",
+    "/ratgeber/internet-tv-senioren/",
+    "/sender/rbb-live/",
+    "/vergleich/iptv-oder-kabel/"
+   ]
+  },
+  {
+   "url": "https://www.vodafone.de/privat/fernsehen.html",
+   "status": 200,
+   "final": "",
+   "ms": 376,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/vodafone-gigatv/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/technik/fritzbox-cable-tv-streaming/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/angebote/",
+   "status": 200,
+   "final": "",
+   "ms": 1976,
+   "pages": [
+    "/anbieter/tv-abo-kuendigen/",
+    "/anbieter/waipu-tv/",
+    "/anbieter/waipu-tv-stick/",
+    "/geraete/iptv-app-android/",
+    "/geraete/tv-stick-ohne-vertrag/",
+    "/hilfe/waipu-tv-funktioniert-nicht/",
+    "/recht/iptv-nachverfolgen/",
+    "/vergleich/waipu-tv-oder-hd-plus/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/fernsehen-im-ausland/",
+   "status": 200,
+   "final": "",
+   "ms": 273,
+   "pages": [
+    "/anbieter/waipu-tv/",
+    "/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/",
+    "/fernsehen-ohne-kabel/wohnmobil/",
+    "/hilfe/waipu-tv-funktioniert-nicht/",
+    "/recht/streaming-eu-ausland-recht/",
+    "/vergleich/waipu-tv-oder-zattoo/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/geraete/",
+   "status": 200,
+   "final": "",
+   "ms": 207,
+   "pages": [
+    "/anbieter/waipu-tv/",
+    "/anbieter/waipu-tv-stick/",
+    "/fernsehen-ohne-kabel/fernsehen-ueber-wlan/",
+    "/geraete/fire-tv-stick/",
+    "/geraete/iptv-app-apple-tv/",
+    "/geraete/iptv-app-lg-tv/",
+    "/geraete/iptv-app-samsung-tv/",
+    "/hilfe/waipu-tv-funktioniert-nicht/",
+    "/ratgeber/internet-tv-senioren/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/pakete-im-vergleich/",
+   "status": 200,
+   "final": "",
+   "ms": 1427,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/waipu-tv/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/hilfe/waipu-tv-funktioniert-nicht/",
+    "/ratgeber/iptv-kosten/",
+    "/ratgeber/tv-streaming-mit-netflix/",
+    "/sender/motorvision-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlzwei-live/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-zurueckspulen/",
+    "/vergleich/waipu-tv-oder-magentatv/",
+    "/vergleich/waipu-tv-oder-zattoo/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/sender/",
+   "status": 200,
+   "final": "",
+   "ms": 231,
+   "pages": [
+    "/sender/3sat-live/",
+    "/sender/anixe-live/",
+    "/sender/ard-alpha-live/",
+    "/sender/arte-live/",
+    "/sender/bibel-tv-live/",
+    "/sender/br-live/",
+    "/sender/comedy-central-live/",
+    "/sender/das-erste-live/",
+    "/sender/deluxe-music-live/",
+    "/sender/df1-live/",
+    "/sender/disney-channel-live/",
+    "/sender/dmax-live/",
+    "/sender/dokusat-live/",
+    "/sender/euronews-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hgtv-live/",
+    "/sender/hr-live/",
+    "/sender/hse-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/kika-live/",
+    "/sender/mdr-live/",
+    "/sender/motorvision-live/",
+    "/sender/mtv-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/nickelodeon-live/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/one-live/",
+    "/sender/phoenix-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/qvc-live/",
+    "/sender/radio-bremen-live/",
+    "/sender/rbb-live/",
+    "/sender/ric-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/sixx-live/",
+    "/sender/sport1-live/",
+    "/sender/sr-live/",
+    "/sender/super-rtl-live/",
+    "/sender/swr-live/",
+    "/sender/tagesschau24-live/",
+    "/sender/tele-5-live/",
+    "/sender/tlc-live/",
+    "/sender/toggo-plus-live/",
+    "/sender/vox-live/",
+    "/sender/voxup-live/",
+    "/sender/wdr-live/",
+    "/sender/welt-der-wunder-live/",
+    "/sender/welt-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfinfo-live/",
+    "/sender/zdfneo-live/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/sender/eurosport/",
+   "status": 200,
+   "final": "",
+   "ms": 211,
+   "pages": [
+    "/sender/eurosport-1-live/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/sender/nitro/",
+   "status": 200,
+   "final": "",
+   "ms": 198,
+   "pages": [
+    "/sender/nitro-live/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/sender/sport1/",
+   "status": 200,
+   "final": "",
+   "ms": 1228,
+   "pages": [
+    "/sender/sport1-live/"
+   ]
+  },
+  {
+   "url": "https://www.waipu.tv/turk/",
+   "status": 200,
+   "final": "",
+   "ms": 184,
+   "pages": [
+    "/vergleich/tuerkische-sender-legal/"
+   ]
+  },
+  {
+   "url": "https://www.wowtv.de/",
+   "status": 200,
+   "final": "https://www.wowtv.de/unavailable",
+   "ms": 1304,
+   "pages": [
+    "/anbieter/wow-kosten/",
+    "/ratgeber/formel-1-streamen/"
+   ]
+  },
+  {
+   "url": "https://www.wowtv.de/hilfe",
+   "status": 200,
+   "final": "https://www.wowtv.de/unavailable",
+   "ms": 1240,
+   "pages": [
+    "/anbieter/wow-kosten/",
+    "/hilfe/wow-stoerung/"
+   ]
+  },
+  {
+   "url": "https://www.zdf.de/live-tv",
+   "status": 200,
+   "final": "",
+   "ms": 1126,
+   "pages": [
+    "/anbieter/ard-zdf-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfneo-live/"
+   ]
+  },
+  {
+   "url": "https://www.zdf.de/unternehmen/2019-jahrbuch-programmchronik-120.html",
+   "status": 200,
+   "final": "",
+   "ms": 428,
+   "pages": [
+    "/sender/kika-live/"
+   ]
+  },
+  {
+   "url": "https://zattoo.com/de/angebote",
+   "status": 200,
+   "final": "",
+   "ms": 2523,
+   "pages": [
+    "/iptv-anbieter-vergleich/",
+    "/anbieter/tv-abo-kuendigen/",
+    "/anbieter/zattoo-kosten/",
+    "/fernsehen-ohne-kabel/alternative-vodafone-kabel/",
+    "/geraete/iptv-app-android/",
+    "/ratgeber/iptv-kosten/",
+    "/sender/dmax-live/",
+    "/sender/hgtv-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/nitro-live/",
+    "/sender/prosieben-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/sat1-live/",
+    "/sender/super-rtl-live/",
+    "/sender/toggo-plus-live/",
+    "/technik/iptv-zurueckspulen/",
+    "/vergleich/internationale-sender-legal/",
+    "/vergleich/tuerkische-sender-legal/",
+    "/vergleich/waipu-tv-oder-zattoo/"
+   ]
+  },
+  {
+   "url": "https://zattoo.com/de/sender",
+   "status": 200,
+   "final": "",
+   "ms": 1063,
+   "pages": [
+    "/anbieter/zattoo/",
+    "/sender/3sat-live/",
+    "/sender/anixe-live/",
+    "/sender/ard-alpha-live/",
+    "/sender/arte-live/",
+    "/sender/bibel-tv-live/",
+    "/sender/br-live/",
+    "/sender/comedy-central-live/",
+    "/sender/das-erste-live/",
+    "/sender/deluxe-music-live/",
+    "/sender/df1-live/",
+    "/sender/disney-channel-live/",
+    "/sender/dmax-live/",
+    "/sender/dokusat-live/",
+    "/sender/euronews-live/",
+    "/sender/eurosport-1-live/",
+    "/sender/hgtv-live/",
+    "/sender/hr-live/",
+    "/sender/hse-live/",
+    "/sender/kabel-eins-doku-live/",
+    "/sender/kabel-eins-live/",
+    "/sender/kika-live/",
+    "/sender/mdr-live/",
+    "/sender/mtv-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/nickelodeon-live/",
+    "/sender/nitro-live/",
+    "/sender/ntv-live/",
+    "/sender/one-live/",
+    "/sender/phoenix-live/",
+    "/sender/prosieben-live/",
+    "/sender/prosieben-maxx-live/",
+    "/sender/qvc-live/",
+    "/sender/radio-bremen-live/",
+    "/sender/rbb-live/",
+    "/sender/ric-live/",
+    "/sender/rtl-live/",
+    "/sender/rtlup-live/",
+    "/sender/rtlzwei-live/",
+    "/sender/sat1-gold-live/",
+    "/sender/sat1-live/",
+    "/sender/servus-tv-live/",
+    "/sender/sixx-live/",
+    "/sender/sport1-live/",
+    "/sender/sr-live/",
+    "/sender/super-rtl-live/",
+    "/sender/swr-live/",
+    "/sender/tagesschau24-live/",
+    "/sender/tele-5-live/",
+    "/sender/tlc-live/",
+    "/sender/toggo-plus-live/",
+    "/sender/vox-live/",
+    "/sender/voxup-live/",
+    "/sender/wdr-live/",
+    "/sender/welt-der-wunder-live/",
+    "/sender/welt-live/",
+    "/sender/zdf-live/",
+    "/sender/zdfinfo-live/",
+    "/sender/zdfneo-live/",
+    "/vergleich/internationale-sender-legal/"
+   ]
+  },
+  {
+   "url": "https://zattoo.com/de/ultimate",
+   "status": 200,
+   "final": "",
+   "ms": 386,
+   "pages": [
+    "/anbieter/zattoo-kosten/",
+    "/fernsehen-ohne-kabel/fernsehen-ueber-wlan/",
+    "/fernsehen-ohne-kabel/wohnmobil/",
+    "/geraete/iptv-app-lg-tv/",
+    "/geraete/iptv-app-samsung-tv/",
+    "/hilfe/bild-ruckelt-50-hz/",
+    "/hilfe/iptv-funktioniert-nicht-wlan/",
+    "/hilfe/iptv-ruckelt/",
+    "/hilfe/tv-app-nicht-mehr-unterstuetzt/",
+    "/hilfe/zattoo-funktioniert-nicht/",
+    "/technik/iptv-4k/",
+    "/technik/iptv-aufnehmen/",
+    "/technik/iptv-bandbreite/",
+    "/technik/iptv-datenverbrauch/",
+    "/technik/iptv-hdr-uhd/",
+    "/technik/powerline-lan-wlan/",
+    "/vergleich/iptv-oder-satellit/",
+    "/vergleich/waipu-tv-oder-zattoo/",
+    "/vergleich/zattoo-oder-joyn/"
+   ]
+  },
+  {
+   "url": "https://zattoo.com/de/zattoo-free",
+   "status": 200,
+   "final": "",
+   "ms": 347,
+   "pages": [
+    "/anbieter/zattoo/",
+    "/fernsehen-ohne-kabel/fernsehen-ueber-wlan/",
+    "/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/",
+    "/geraete/android-tv-google-tv/",
+    "/geraete/fire-tv-live-tv-einrichten/",
+    "/geraete/fire-tv-stick/",
+    "/geraete/iptv-app-android/",
+    "/hilfe/zattoo-funktioniert-nicht/",
+    "/ratgeber/iptv-einrichten/",
+    "/ratgeber/kostenlos-fernsehen-internet/",
+    "/sender/3sat-live/",
+    "/sender/das-erste-live/",
+    "/sender/mtv-live/",
+    "/sender/n24-doku-live/",
+    "/sender/ndr-live/",
+    "/sender/swr-live/",
+    "/sender/tele-5-live/",
+    "/sender/welt-live/",
+    "/vergleich/zattoo-oder-joyn/"
+   ]
+  },
+  {
+   "url": "https://www.aftvnews.com/these-are-the-fire-tvs-that-dont-support-sideloading-or-downloader-due-to-vega-os-replacing-fire-os/",
+   "status": 0,
+   "error": "UND_ERR_SOCKET",
+   "ms": 982,
+   "pages": [
+    "/geraete/fire-tv-stick/",
+    "/geraete/fire-tv-vega-os/",
+    "/geraete/tivimate/",
+    "/geraete/tv-stick-ohne-vertrag/",
+    "/hilfe/fire-tv-live-tv-geht-nicht/",
+    "/hilfe/fire-tv-stick-fernbedienung/"
+   ]
+  }
+ ]
+}

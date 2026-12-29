@@ -1,0 +1,459 @@
+{
+ "stand": "2026-12-26",
+ "hero": [
+  {
+   "id": 940009,
+   "typ": "Film",
+   "titel": "Ray Gunn",
+   "jahr": "2026",
+   "fsk": "12",
+   "genre": [
+    "Animation",
+    "Science-Fiction"
+   ],
+   "umfang": "120 Minuten",
+   "text": "In der retrofuturistischen Stadt Metropia gerät Privatdetektiv Raymond Gunn in einen Fall mit Aliens, Mord und dem Multimediastar Venus Nova.",
+   "abo": [
+    "Netflix"
+   ],
+   "gratis": [],
+   "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=DE",
+   "fokus": [
+    40,
+    34
+   ],
+   "gross": "f940009-ueqmi6c6-1920.webp",
+   "mittel": "f940009-ueqmi6c6-960.webp",
+   "klein": "f940009-ueqmi6c6-360.webp"
+  },
+  {
+   "id": 1457866,
+   "typ": "Film",
+   "titel": "The Further Mis-Adventures of Cliff Booth",
+   "jahr": "2026",
+   "fsk": "16",
+   "genre": [
+    "Komödie",
+    "Drama"
+   ],
+   "umfang": "143 Minuten",
+   "text": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt.",
+   "abo": [
+    "Netflix"
+   ],
+   "gratis": [],
+   "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=DE",
+   "fokus": [
+    50,
+    24
+   ],
+   "gross": "f1457866-kfbjcbrh-1920.webp",
+   "mittel": "f1457866-kfbjcbrh-960.webp",
+   "klein": "f1457866-kfbjcbrh-360.webp"
+  },
+  {
+   "id": 296244,
+   "typ": "Serie",
+   "titel": "Frisco King",
+   "jahr": "2026",
+   "fsk": "16",
+   "genre": [
+    "Krimi",
+    "Drama"
+   ],
+   "umfang": "1 Staffel",
+   "text": "Nachdem er einen Auftrag abgelehnt hat, Dwight Manfredi im Auftrag von New Yorker Gangstern zu töten, macht sich der Auftragskiller Russell Lee Washington Jr. auf …",
+   "abo": [
+    "Paramount+"
+   ],
+   "gratis": [],
+   "link": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=DE",
+   "fokus": [
+    54,
+    18
+   ],
+   "gross": "s296244-6mg430e1-1920.webp",
+   "mittel": "s296244-6mg430e1-960.webp",
+   "klein": "s296244-6mg430e1-360.webp"
+  },
+  {
+   "id": 254630,
+   "typ": "Serie",
+   "titel": "12 12 12",
+   "jahr": "2026",
+   "fsk": "16",
+   "genre": [
+    "Action",
+    "Krimi"
+   ],
+   "umfang": "1 Staffel",
+   "text": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer.",
+   "abo": [
+    "Apple TV+"
+   ],
+   "gratis": [],
+   "link": "https://www.themoviedb.org/tv/254630-12-12-12/watch?locale=DE",
+   "fokus": [
+    36,
+    16
+   ],
+   "gross": "s254630-z4yapsab-1920.webp",
+   "mittel": "s254630-z4yapsab-960.webp",
+   "klein": "s254630-z4yapsab-360.webp"
+  },
+  {
+   "id": 292741,
+   "typ": "Serie",
+   "titel": "Nocturne",
+   "jahr": "2026",
+   "fsk": "16",
+   "genre": [
+    "Krimi",
+    "Drama"
+   ],
+   "umfang": "1 Staffel",
+   "text": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst.",
+   "abo": [
+    "Apple TV+"
+   ],
+   "gratis": [],
+   "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=DE",
+   "fokus": [
+    47,
+    28
+   ],
+   "gross": "s292741-swahrdce-1920.webp",
+   "mittel": "s292741-swahrdce-960.webp",
+   "klein": "s292741-swahrdce-360.webp"
+  },
+  {
+   "id": 687163,
+   "typ": "Film",
+   "titel": "Der Astronaut – Project Hail Mary",
+   "jahr": "2026",
+   "fsk": "12",
+   "genre": [
+    "Science-Fiction",
+    "Abenteuer"
+   ],
+   "umfang": "156 Minuten",
+   "text": "Als Ryland Grace erwacht, muss er feststellen, dass er ganz allein ist.",
+   "abo": [
+    "Prime Video",
+    "MGM Plus"
+   ],
+   "gratis": [],
+   "link": "https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=DE",
+   "fokus": [
+    54,
+    24
+   ],
+   "gross": "f687163-2i1ofqj0-1920.webp",
+   "mittel": "f687163-2i1ofqj0-960.webp",
+   "klein": "f687163-2i1ofqj0-360.webp"
+  },
+  {
+   "id": 771,
+   "typ": "Film",
+   "titel": "Kevin – Allein zu Haus",
+   "jahr": "1990",
+   "fsk": "12",
+   "genre": [
+    "Komödie",
+    "Familie"
+   ],
+   "umfang": "103 Minuten",
+   "text": "Schon lange hat die Familie McCallister den Urlaub in Europa geplant, und alle sind bereit, am nächsten Morgen endlich loszufliegen.",
+   "abo": [
+    "Disney+"
+   ],
+   "gratis": [],
+   "link": "https://www.themoviedb.org/movie/771-home-alone/watch?locale=DE",
+   "fokus": [
+    80,
+    22
+   ],
+   "gross": "f771-ysmjhc3l-1920.webp",
+   "mittel": "f771-ysmjhc3l-960.webp",
+   "klein": "f771-ysmjhc3l-360.webp"
+  }
+ ],
+ "gratis": [
+  {
+   "id": 335,
+   "typ": "Film",
+   "titel": "Spiel mir das Lied vom Tod",
+   "jahr": "1968",
+   "fsk": "16",
+   "genre": [
+    "Drama",
+    "Western"
+   ],
+   "umfang": "166 Minuten",
+   "text": "Während die Eisenbahnbauer auf ihrem Weg zum Meer unaufhaltsam durch die Wüste Arizonas marschieren, kommt Jill in der kleinen Stadt Flagstone an …",
+   "abo": [
+    "Filmlegenden",
+    "Wow Fiction"
+   ],
+   "gratis": [
+    "ARD Mediathek"
+   ],
+   "link": "https://www.themoviedb.org/movie/335-c-era-una-volta-il-west/watch?locale=DE",
+   "plakat": "f335-bwluqdes-p.webp"
+  },
+  {
+   "id": 8871,
+   "typ": "Film",
+   "titel": "Der Grinch",
+   "jahr": "2000",
+   "fsk": "6",
+   "genre": [
+    "Familie",
+    "Komödie"
+   ],
+   "umfang": "104 Minuten",
+   "text": "Der Grinch ist eine grüne Kreatur, ganz und gar erfüllt vom Hass auf Weihnachten.",
+   "abo": [
+    "Netflix",
+    "Prime Video",
+    "Disney+",
+    "WOW",
+    "Sky Go",
+    "Magenta TV+",
+    "Wow Fiction"
+   ],
+   "gratis": [
+    "Joyn"
+   ],
+   "link": "https://www.themoviedb.org/movie/8871-how-the-grinch-stole-christmas/watch?locale=DE",
+   "plakat": "f8871-egfaghcw-p.webp"
+  },
+  {
+   "id": 36557,
+   "typ": "Film",
+   "titel": "James Bond 007 - Casino Royale",
+   "jahr": "2006",
+   "fsk": "12",
+   "genre": [
+    "Action",
+    "Krimi"
+   ],
+   "umfang": "144 Minuten",
+   "text": "Sein erster Auftrag, nachdem er die Lizenz zum Töten erhalten hat, führt den MI6-Agenten James Bond nach Madagaskar, wo er auf den Terroristen Mollaka angesetzt wird.",
+   "abo": [
+    "Prime Video"
+   ],
+   "gratis": [
+    "ZDF",
+    "3sat"
+   ],
+   "link": "https://www.themoviedb.org/movie/36557-casino-royale/watch?locale=DE",
+   "plakat": "f36557-uvige215-p.webp"
+  },
+  {
+   "id": 823219,
+   "typ": "Film",
+   "titel": "Flow",
+   "jahr": "2024",
+   "fsk": "6",
+   "genre": [
+    "Abenteuer",
+    "Animation"
+   ],
+   "umfang": "84 Minuten",
+   "text": "Kaum hat sich die kleine schwarze Katze den Schlaf aus den Augen gerieben, muss sie erschrocken feststellen, dass eine gewaltige Flut die alte Welt unter sich begräbt.",
+   "abo": [
+    "Disney+",
+    "HBO Max"
+   ],
+   "gratis": [
+    "arte"
+   ],
+   "link": "https://www.themoviedb.org/movie/823219-straume/watch?locale=DE",
+   "plakat": "f823219-4irnbhbh-p.webp"
+  },
+  {
+   "id": 10315,
+   "typ": "Film",
+   "titel": "Der fantastische Mr. Fox",
+   "jahr": "2009",
+   "fsk": "6",
+   "genre": [
+    "Abenteuer",
+    "Animation"
+   ],
+   "umfang": "87 Minuten",
+   "text": "Mr. und Mrs. Fox führen mit ihrem Sohn Ash und ihrem Neffen Kristofferson ein idyllisches Familienleben. Doch Mr.",
+   "abo": [
+    "Magenta TV+"
+   ],
+   "gratis": [
+    "Pluto TV"
+   ],
+   "link": "https://www.themoviedb.org/movie/10315-fantastic-mr-fox/watch?locale=DE",
+   "plakat": "f10315-hii7vgaq-p.webp"
+  },
+  {
+   "id": 790,
+   "typ": "Serie",
+   "titel": "Agatha Christie's Poirot",
+   "jahr": "1989",
+   "fsk": "12",
+   "genre": [
+    "Krimi",
+    "Drama"
+   ],
+   "umfang": "13 Staffeln",
+   "text": "Er ist klein und liebt seinen Schnurrbart. Er ist Belgier und hasst es, für einen Franzosen gehalten zu werden.",
+   "abo": [],
+   "gratis": [
+    "ARD Mediathek"
+   ],
+   "link": "https://www.themoviedb.org/tv/790-agatha-christie-s-poirot/watch?locale=DE",
+   "plakat": "s790-6f4ivfbn-p.webp"
+  },
+  {
+   "id": 4614,
+   "typ": "Serie",
+   "titel": "Navy CIS",
+   "jahr": "2003",
+   "fsk": "16",
+   "genre": [
+    "Krimi",
+    "Drama"
+   ],
+   "umfang": "24 Staffeln",
+   "text": "Der Naval Crime Investigative Service wird dann gerufen, wenn Verbrechen begangen werden, die gegen den Uniform Code of Military Justice verstoßen und innerhalb der Navy stattfinden.",
+   "abo": [
+    "Disney+",
+    "Paramount+",
+    "WOW",
+    "Wow Fiction"
+   ],
+   "gratis": [
+    "Joyn"
+   ],
+   "link": "https://www.themoviedb.org/tv/4614-ncis/watch?locale=DE",
+   "plakat": "s4614-y4fgncqe-p.webp"
+  },
+  {
+   "id": 79744,
+   "typ": "Serie",
+   "titel": "The Rookie",
+   "jahr": "2018",
+   "fsk": "16",
+   "genre": [
+    "Krimi",
+    "Drama"
+   ],
+   "umfang": "9 Staffeln",
+   "text": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten.",
+   "abo": [
+    "Netflix",
+    "Prime Video",
+    "Disney+",
+    "WOW",
+    "Sky Go",
+    "Wow Fiction",
+    "Lionsgate+"
+   ],
+   "gratis": [
+    "ZDF"
+   ],
+   "link": "https://www.themoviedb.org/tv/79744-the-rookie/watch?locale=DE",
+   "plakat": "s79744-70ktz0om-p.webp"
+  },
+  {
+   "id": 1920,
+   "typ": "Serie",
+   "titel": "Twin Peaks",
+   "jahr": "1990",
+   "fsk": "16",
+   "genre": [
+    "Drama",
+    "Mystery"
+   ],
+   "umfang": "3 Staffeln",
+   "text": "In der Kleinstadt Twin Peaks wurde die 17-jährige Laura Palmer ermordet. Sheriff Truman und FBI-Agent Cooper machen sich auf die Suche nach dem Täter.",
+   "abo": [
+    "Paramount+",
+    "MUBI"
+   ],
+   "gratis": [
+    "arte"
+   ],
+   "link": "https://www.themoviedb.org/tv/1920-twin-peaks/watch?locale=DE",
+   "plakat": "s1920-iq1w8w7l-p.webp"
+  },
+  {
+   "id": 2190,
+   "typ": "Serie",
+   "titel": "South Park",
+   "jahr": "1997",
+   "fsk": "16",
+   "genre": [
+    "Komödie",
+    "Animation"
+   ],
+   "umfang": "30 Staffeln",
+   "text": "Die Serie konzentriert sich hauptsächlich auf die Abenteuer der vier Kinder Stan Marsh, Kyle Broflovski, Eric Cartman und Kenny McCormick in der fiktionalen Kleinstadt South Park in den Rocky Mountains in den USA der Gegenwart.",
+   "abo": [
+    "Paramount+",
+    "HBO Max"
+   ],
+   "gratis": [
+    "Pluto TV"
+   ],
+   "link": "https://www.themoviedb.org/tv/2190-south-park/watch?locale=DE",
+   "plakat": "s2190-k7n2evge-p.webp"
+  },
+  {
+   "id": 10734,
+   "typ": "Film",
+   "titel": "Flucht von Alcatraz",
+   "jahr": "1979",
+   "fsk": "12",
+   "genre": [
+    "Drama",
+    "Thriller"
+   ],
+   "umfang": "113 Minuten",
+   "text": "Frank Morris wird während eines nächtlichen Gewittersturms auf der Gefängnisinsel Alcatraz in der Bucht von San Francisco eingeliefert.",
+   "abo": [
+    "Paramount+",
+    "Joyn+",
+    "Kabel Eins Classics",
+    "Seven Entertainment"
+   ],
+   "gratis": [
+    "ARD Mediathek"
+   ],
+   "link": "https://www.themoviedb.org/movie/10734-escape-from-alcatraz/watch?locale=DE",
+   "plakat": "f10734-1wipf5su-p.webp"
+  },
+  {
+   "id": 508,
+   "typ": "Film",
+   "titel": "Tatsächlich... Liebe",
+   "jahr": "2003",
+   "fsk": "6",
+   "genre": [
+    "Komödie",
+    "Liebesfilm"
+   ],
+   "umfang": "135 Minuten",
+   "text": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch.",
+   "abo": [
+    "Netflix",
+    "Prime Video",
+    "Magenta TV+",
+    "HBO Max"
+   ],
+   "gratis": [
+    "Joyn"
+   ],
+   "link": "https://www.themoviedb.org/movie/508-love-actually/watch?locale=DE",
+   "plakat": "f508-otwr0kee-p.webp"
+  }
+ ]
+}

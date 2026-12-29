@@ -1,0 +1,5 @@
+{
+  "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32017R1128": { "date": "2026-12-25", "result": "opened in browser, correct document" },
+  "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62015CJ0527": { "date": "2026-12-25", "result": "opened in browser, correct document" },
+  "https://www.aftvnews.com/these-are-the-fire-tvs-that-dont-support-sideloading-or-downloader-due-to-vega-os-replacing-fire-os/": { "date": "2026-12-25", "result": "opened in browser, content compared with the article on Vega OS" }
+}

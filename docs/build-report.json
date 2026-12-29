@@ -1,0 +1,2566 @@
+{
+ "builtAt": "2026-12-27T21:06:15.825Z",
+ "node": "v20.18.0",
+ "contentPages": 184,
+ "missing": [],
+ "files": 453,
+ "megabytes": 12.64,
+ "seconds": 3.3,
+ "words": {
+  "was-ist-iptv": 555,
+  "iptv-einrichten": 495,
+  "kostenlos-fernsehen-internet": 479,
+  "iptv-kosten": 541,
+  "bundesliga-streamen": 497,
+  "fussball-kostenlos-live": 470,
+  "iptv-jugendschutz-pin": 477,
+  "iptv-untertitel": 443,
+  "tv-streaming-mit-netflix": 427,
+  "internet-tv-senioren": 523,
+  "champions-league-streamen": 357,
+  "formel-1-streamen": 327,
+  "iptv-anbieter-vergleich": 860,
+  "waipu-tv": 573,
+  "waipu-tv-stick": 437,
+  "zattoo": 470,
+  "zattoo-kosten": 466,
+  "magentatv-ohne-telekom": 413,
+  "magentatv-stick": 446,
+  "hd-plus-ip-tv-stick": 420,
+  "joyn": 449,
+  "rtl-plus": 386,
+  "o2-tv": 399,
+  "1und1-tv": 443,
+  "vodafone-gigatv": 437,
+  "pyur-tv": 455,
+  "ard-zdf-live": 482,
+  "tv-abo-kuendigen": 455,
+  "dazn-kosten": 386,
+  "wow-kosten": 383,
+  "waipu-tv-oder-zattoo": 450,
+  "waipu-tv-oder-magentatv": 398,
+  "waipu-tv-oder-hd-plus": 373,
+  "zattoo-oder-joyn": 362,
+  "iptv-oder-kabel": 462,
+  "iptv-oder-satellit": 453,
+  "satellit-oder-antenne": 430,
+  "tuerkische-sender-legal": 431,
+  "internationale-sender-legal": 454,
+  "fire-tv-stick": 497,
+  "fire-tv-live-tv-einrichten": 429,
+  "fire-tv-vega-os": 435,
+  "iptv-app-samsung-tv": 393,
+  "samsung-tv-plus": 422,
+  "iptv-app-lg-tv": 377,
+  "lg-channels-deaktivieren": 346,
+  "iptv-player": 424,
+  "iptv-player-windows": 399,
+  "iptv-app-android": 373,
+  "android-tv-google-tv": 499,
+  "iptv-app-apple-tv": 450,
+  "tv-stick-ohne-vertrag": 494,
+  "iptv-box": 508,
+  "iptv-receiver": 441,
+  "iptv-smarters-pro": 400,
+  "tivimate": 444,
+  "ibo-player": 376,
+  "smart-iptv": 358,
+  "bob-player": 361,
+  "smartone-iptv": 328,
+  "hot-iptv": 364,
+  "net-iptv": 331,
+  "xciptv": 356,
+  "set-iptv": 329,
+  "ss-iptv": 323,
+  "formuler-z11-pro-max": 354,
+  "iptv-bandbreite": 628,
+  "iptv-datenverbrauch": 534,
+  "m3u-playlist-legal": 519,
+  "m3u-playlist-erstellen": 509,
+  "iptv-epg": 476,
+  "m3u-oder-xtream-codes": 419,
+  "iptv-aufnehmen": 489,
+  "iptv-aufnehmen-pc": 479,
+  "iptv-zurueckspulen": 499,
+  "iptv-kodi-einrichten": 471,
+  "iptv-vlc": 463,
+  "sat-ip-server": 538,
+  "fritzbox-cable-tv-streaming": 460,
+  "igmp-snooping-switch": 509,
+  "iptv-verzoegerung": 505,
+  "iptv-4k": 489,
+  "powerline-lan-wlan": 521,
+  "iptv-hdr-uhd": 360,
+  "iptv-dns-mac": 314,
+  "iptv-ruckelt": 772,
+  "iptv-funktioniert-nicht": 464,
+  "iptv-funktioniert-nicht-wlan": 519,
+  "bild-ruckelt-50-hz": 517,
+  "iptv-fritzbox-einstellungen": 464,
+  "waipu-tv-funktioniert-nicht": 454,
+  "waipu-tv-stick-funktioniert-nicht": 494,
+  "zattoo-funktioniert-nicht": 494,
+  "joyn-funktioniert-nicht": 426,
+  "fire-tv-live-tv-geht-nicht": 438,
+  "iptv-stoerung-heute": 506,
+  "tv-app-nicht-mehr-unterstuetzt": 479,
+  "magentatv-stoerung": 349,
+  "netflix-stoerung": 354,
+  "disney-plus-stoerung": 324,
+  "rtl-plus-stoerung": 334,
+  "wow-stoerung": 331,
+  "dazn-stoerung": 331,
+  "fire-tv-stick-fernbedienung": 350,
+  "o2-tv-stoerung": 322,
+  "fernsehen-ohne-kabel": 492,
+  "wohnmobil": 542,
+  "dvb-i": 458,
+  "nebenkostenprivileg": 524,
+  "nebenkostenprivileg-eigentuemer": 514,
+  "deutsches-fernsehen-ausland": 498,
+  "kabelanschluss-kuendigen": 507,
+  "dvb-t2-antenne": 520,
+  "fernsehen-ueber-wlan": 483,
+  "smart-tv-ohne-antennenanschluss": 442,
+  "alternative-vodafone-kabel": 434,
+  "ist-iptv-legal": 520,
+  "iptv-strafe": 494,
+  "iptv-vpn": 495,
+  "serioese-iptv-anbieter-erkennen": 575,
+  "illegales-iptv-risiken": 518,
+  "iptv-nachverfolgen": 477,
+  "streaming-eu-ausland-recht": 506,
+  "rundfunkbeitrag-internet-tv": 482,
+  "das-erste-live": 374,
+  "zdf-live": 375,
+  "rtl-live": 372,
+  "prosieben-live": 388,
+  "sat1-live": 347,
+  "vox-live": 342,
+  "kabel-eins-live": 350,
+  "rtlzwei-live": 342,
+  "arte-live": 359,
+  "kika-live": 368,
+  "dmax-live": 364,
+  "tlc-live": 332,
+  "tele-5-live": 361,
+  "sport1-live": 361,
+  "eurosport-1-live": 373,
+  "ntv-live": 347,
+  "welt-live": 351,
+  "nitro-live": 341,
+  "comedy-central-live": 361,
+  "sixx-live": 326,
+  "super-rtl-live": 345,
+  "3sat-live": 338,
+  "wdr-live": 356,
+  "ndr-live": 354,
+  "mdr-live": 337,
+  "br-live": 343,
+  "swr-live": 343,
+  "hr-live": 322,
+  "rbb-live": 342,
+  "sr-live": 345,
+  "radio-bremen-live": 345,
+  "one-live": 334,
+  "tagesschau24-live": 364,
+  "ard-alpha-live": 328,
+  "zdfneo-live": 349,
+  "zdfinfo-live": 345,
+  "phoenix-live": 336,
+  "prosieben-maxx-live": 333,
+  "sat1-gold-live": 356,
+  "rtlup-live": 343,
+  "voxup-live": 338,
+  "mtv-live": 353,
+  "nickelodeon-live": 342,
+  "disney-channel-live": 364,
+  "kabel-eins-doku-live": 357,
+  "n24-doku-live": 333,
+  "hgtv-live": 339,
+  "toggo-plus-live": 344,
+  "euronews-live": 346,
+  "deluxe-music-live": 334,
+  "anixe-live": 347,
+  "df1-live": 333,
+  "dokusat-live": 324,
+  "bibel-tv-live": 330,
+  "welt-der-wunder-live": 360,
+  "motorvision-live": 337,
+  "ric-live": 335,
+  "qvc-live": 333,
+  "hse-live": 345,
+  "servus-tv-live": 354
+ },
+ "links": {
+  "was-ist-iptv": [
+   "iptv-ruckelt",
+   "igmp-snooping-switch",
+   "iptv-bandbreite",
+   "tv-stick-ohne-vertrag",
+   "iptv-einrichten",
+   "ist-iptv-legal",
+   "iptv-anbieter-vergleich"
+  ],
+  "iptv-einrichten": [
+   "iptv-bandbreite",
+   "tv-stick-ohne-vertrag",
+   "iptv-app-samsung-tv",
+   "iptv-app-lg-tv",
+   "kabelanschluss-kuendigen",
+   "powerline-lan-wlan",
+   "iptv-jugendschutz-pin",
+   "iptv-player",
+   "zattoo-kosten"
+  ],
+  "kostenlos-fernsehen-internet": [
+   "rtl-plus",
+   "zattoo",
+   "m3u-playlist-legal",
+   "iptv-anbieter-vergleich",
+   "dvb-t2-antenne",
+   "deutsches-fernsehen-ausland",
+   "rundfunkbeitrag-internet-tv"
+  ],
+  "iptv-kosten": [
+   "iptv-oder-kabel",
+   "kostenlos-fernsehen-internet",
+   "iptv-datenverbrauch"
+  ],
+  "bundesliga-streamen": [
+   "fussball-kostenlos-live",
+   "iptv-verzoegerung",
+   "illegales-iptv-risiken",
+   "streaming-eu-ausland-recht",
+   "champions-league-streamen",
+   "formel-1-streamen",
+   "dazn-kosten",
+   "wow-kosten"
+  ],
+  "fussball-kostenlos-live": [
+   "rtl-plus",
+   "dvb-t2-antenne",
+   "sport1-live",
+   "eurosport-1-live",
+   "bundesliga-streamen"
+  ],
+  "iptv-jugendschutz-pin": [
+   "tivimate",
+   "ard-zdf-live",
+   "iptv-kodi-einrichten",
+   "kika-live"
+  ],
+  "iptv-untertitel": [
+   "arte-live",
+   "ard-zdf-live",
+   "iptv-vlc",
+   "iptv-kodi-einrichten"
+  ],
+  "tv-streaming-mit-netflix": [
+   "kostenlos-fernsehen-internet",
+   "waipu-tv"
+  ],
+  "internet-tv-senioren": [
+   "dvb-t2-antenne",
+   "waipu-tv-stick",
+   "iptv-jugendschutz-pin",
+   "iptv-untertitel",
+   "sat1-gold-live",
+   "bibel-tv-live",
+   "qvc-live",
+   "hse-live"
+  ],
+  "champions-league-streamen": [
+   "dazn-kosten",
+   "bundesliga-streamen",
+   "fussball-kostenlos-live",
+   "dazn-stoerung",
+   "iptv-strafe"
+  ],
+  "formel-1-streamen": [
+   "wow-kosten",
+   "rtl-live",
+   "wow-stoerung",
+   "bundesliga-streamen"
+  ],
+  "iptv-anbieter-vergleich": [
+   "joyn",
+   "rtl-plus",
+   "pyur-tv",
+   "iptv-kosten",
+   "o2-tv",
+   "1und1-tv",
+   "iptv-aufnehmen",
+   "zattoo-kosten",
+   "waipu-tv",
+   "magentatv-ohne-telekom",
+   "tv-streaming-mit-netflix",
+   "serioese-iptv-anbieter-erkennen",
+   "zattoo-oder-joyn"
+  ],
+  "waipu-tv": [
+   "zattoo-kosten",
+   "tv-streaming-mit-netflix",
+   "waipu-tv-stick",
+   "disney-channel-live",
+   "waipu-tv-oder-zattoo",
+   "waipu-tv-oder-hd-plus"
+  ],
+  "waipu-tv-stick": [
+   "tv-stick-ohne-vertrag",
+   "waipu-tv",
+   "waipu-tv-stick-funktioniert-nicht",
+   "fire-tv-stick"
+  ],
+  "zattoo": [
+   "joyn",
+   "ard-zdf-live",
+   "tele-5-live",
+   "welt-live",
+   "comedy-central-live",
+   "zattoo-oder-joyn",
+   "zattoo-kosten",
+   "zattoo-funktioniert-nicht"
+  ],
+  "zattoo-kosten": [
+   "internationale-sender-legal",
+   "tv-abo-kuendigen",
+   "waipu-tv-oder-zattoo"
+  ],
+  "magentatv-ohne-telekom": [
+   "magentatv-stick",
+   "tv-abo-kuendigen",
+   "satellit-oder-antenne",
+   "waipu-tv-oder-magentatv"
+  ],
+  "magentatv-stick": [
+   "bild-ruckelt-50-hz",
+   "tv-stick-ohne-vertrag"
+  ],
+  "hd-plus-ip-tv-stick": [
+   "tv-stick-ohne-vertrag",
+   "iptv-oder-satellit",
+   "waipu-tv-oder-hd-plus"
+  ],
+  "joyn": [
+   "rtlzwei-live",
+   "mtv-live",
+   "hgtv-live",
+   "comedy-central-live",
+   "dmax-live",
+   "sat1-live",
+   "kabel-eins-live",
+   "rtl-plus",
+   "zattoo-kosten",
+   "joyn-funktioniert-nicht",
+   "zattoo-oder-joyn"
+  ],
+  "rtl-plus": [
+   "rtl-live",
+   "vox-live",
+   "magentatv-ohne-telekom",
+   "fussball-kostenlos-live"
+  ],
+  "o2-tv": [
+   "tv-streaming-mit-netflix",
+   "iptv-anbieter-vergleich",
+   "tv-abo-kuendigen"
+  ],
+  "1und1-tv": [
+   "o2-tv",
+   "iptv-bandbreite",
+   "tv-abo-kuendigen"
+  ],
+  "vodafone-gigatv": [
+   "magentatv-ohne-telekom",
+   "alternative-vodafone-kabel",
+   "kabelanschluss-kuendigen"
+  ],
+  "pyur-tv": [
+   "iptv-aufnehmen",
+   "iptv-anbieter-vergleich",
+   "nebenkostenprivileg",
+   "kabelanschluss-kuendigen"
+  ],
+  "ard-zdf-live": [
+   "das-erste-live",
+   "wdr-live",
+   "one-live",
+   "tagesschau24-live",
+   "ard-alpha-live",
+   "zdf-live",
+   "zdfneo-live",
+   "zdfinfo-live",
+   "arte-live",
+   "kika-live",
+   "deutsches-fernsehen-ausland",
+   "ndr-live",
+   "mdr-live",
+   "br-live",
+   "swr-live",
+   "rbb-live",
+   "hr-live",
+   "sr-live",
+   "radio-bremen-live",
+   "iptv-untertitel",
+   "m3u-playlist-legal",
+   "rundfunkbeitrag-internet-tv"
+  ],
+  "tv-abo-kuendigen": [
+   "iptv-aufnehmen",
+   "waipu-tv-stick",
+   "kabelanschluss-kuendigen"
+  ],
+  "dazn-kosten": [
+   "wow-kosten",
+   "champions-league-streamen",
+   "dazn-stoerung",
+   "bundesliga-streamen"
+  ],
+  "wow-kosten": [
+   "dazn-kosten",
+   "formel-1-streamen",
+   "bundesliga-streamen",
+   "wow-stoerung"
+  ],
+  "waipu-tv-oder-zattoo": [
+   "zattoo",
+   "tv-abo-kuendigen",
+   "waipu-tv-oder-magentatv"
+  ],
+  "waipu-tv-oder-magentatv": [
+   "magentatv-ohne-telekom",
+   "zattoo-kosten",
+   "tv-streaming-mit-netflix"
+  ],
+  "waipu-tv-oder-hd-plus": [
+   "iptv-verzoegerung",
+   "iptv-oder-satellit"
+  ],
+  "zattoo-oder-joyn": [
+   "rtl-plus",
+   "zattoo-kosten",
+   "joyn",
+   "ard-zdf-live"
+  ],
+  "iptv-oder-kabel": [
+   "was-ist-iptv",
+   "iptv-kosten",
+   "nebenkostenprivileg",
+   "kabelanschluss-kuendigen",
+   "fritzbox-cable-tv-streaming"
+  ],
+  "iptv-oder-satellit": [
+   "sat-ip-server",
+   "kostenlos-fernsehen-internet",
+   "iptv-4k"
+  ],
+  "satellit-oder-antenne": [
+   "dvb-t2-antenne",
+   "wohnmobil"
+  ],
+  "tuerkische-sender-legal": [
+   "iptv-zurueckspulen",
+   "serioese-iptv-anbieter-erkennen",
+   "streaming-eu-ausland-recht"
+  ],
+  "internationale-sender-legal": [
+   "tuerkische-sender-legal",
+   "illegales-iptv-risiken",
+   "iptv-vpn",
+   "euronews-live",
+   "servus-tv-live",
+   "streaming-eu-ausland-recht"
+  ],
+  "fire-tv-stick": [
+   "fire-tv-vega-os",
+   "fire-tv-live-tv-einrichten",
+   "bild-ruckelt-50-hz",
+   "fire-tv-live-tv-geht-nicht",
+   "fire-tv-stick-fernbedienung"
+  ],
+  "fire-tv-live-tv-einrichten": [
+   "kostenlos-fernsehen-internet",
+   "fire-tv-stick"
+  ],
+  "fire-tv-vega-os": [
+   "android-tv-google-tv",
+   "tv-stick-ohne-vertrag"
+  ],
+  "iptv-app-samsung-tv": [
+   "tv-app-nicht-mehr-unterstuetzt",
+   "tv-stick-ohne-vertrag",
+   "samsung-tv-plus"
+  ],
+  "samsung-tv-plus": [
+   "iptv-datenverbrauch",
+   "iptv-app-samsung-tv",
+   "kostenlos-fernsehen-internet",
+   "lg-channels-deaktivieren"
+  ],
+  "iptv-app-lg-tv": [
+   "iptv-player",
+   "tv-app-nicht-mehr-unterstuetzt",
+   "lg-channels-deaktivieren"
+  ],
+  "lg-channels-deaktivieren": [
+   "iptv-datenverbrauch",
+   "samsung-tv-plus"
+  ],
+  "iptv-player": [
+   "iptv-vlc",
+   "fritzbox-cable-tv-streaming",
+   "sat-ip-server",
+   "m3u-playlist-legal",
+   "iptv-epg",
+   "ist-iptv-legal",
+   "iptv-smarters-pro",
+   "ibo-player",
+   "smart-iptv",
+   "bob-player",
+   "smartone-iptv",
+   "hot-iptv",
+   "net-iptv",
+   "xciptv",
+   "set-iptv",
+   "ss-iptv"
+  ],
+  "iptv-player-windows": [
+   "bild-ruckelt-50-hz",
+   "iptv-vlc",
+   "iptv-kodi-einrichten",
+   "iptv-aufnehmen-pc"
+  ],
+  "iptv-app-android": [
+   "iptv-datenverbrauch",
+   "iptv-player",
+   "zattoo-oder-joyn",
+   "android-tv-google-tv"
+  ],
+  "android-tv-google-tv": [
+   "tivimate",
+   "iptv-kodi-einrichten",
+   "bild-ruckelt-50-hz",
+   "iptv-box",
+   "magentatv-stick",
+   "tv-stick-ohne-vertrag",
+   "iptv-app-android"
+  ],
+  "iptv-app-apple-tv": [
+   "m3u-playlist-legal",
+   "tv-stick-ohne-vertrag",
+   "tv-app-nicht-mehr-unterstuetzt"
+  ],
+  "tv-stick-ohne-vertrag": [
+   "internet-tv-senioren",
+   "magentatv-stick",
+   "iptv-box",
+   "fire-tv-vega-os",
+   "hd-plus-ip-tv-stick"
+  ],
+  "iptv-box": [
+   "iptv-strafe",
+   "illegales-iptv-risiken",
+   "tv-stick-ohne-vertrag",
+   "iptv-receiver",
+   "formuler-z11-pro-max",
+   "android-tv-google-tv"
+  ],
+  "iptv-receiver": [
+   "sat-ip-server",
+   "iptv-epg",
+   "iptv-aufnehmen",
+   "iptv-box"
+  ],
+  "iptv-smarters-pro": [
+   "m3u-oder-xtream-codes",
+   "serioese-iptv-anbieter-erkennen",
+   "tivimate",
+   "iptv-player"
+  ],
+  "tivimate": [
+   "android-tv-google-tv",
+   "fire-tv-vega-os",
+   "iptv-epg",
+   "iptv-player"
+  ],
+  "ibo-player": [
+   "m3u-playlist-legal",
+   "smart-iptv",
+   "bob-player",
+   "iptv-player",
+   "iptv-dns-mac",
+   "xciptv",
+   "hot-iptv"
+  ],
+  "smart-iptv": [
+   "ss-iptv",
+   "iptv-player",
+   "ibo-player",
+   "smartone-iptv",
+   "iptv-dns-mac",
+   "hot-iptv",
+   "net-iptv"
+  ],
+  "bob-player": [
+   "serioese-iptv-anbieter-erkennen",
+   "ibo-player",
+   "smart-iptv",
+   "iptv-player",
+   "formuler-z11-pro-max",
+   "ss-iptv"
+  ],
+  "smartone-iptv": [
+   "iptv-app-samsung-tv",
+   "iptv-app-lg-tv",
+   "smart-iptv",
+   "ibo-player",
+   "hot-iptv",
+   "bob-player"
+  ],
+  "hot-iptv": [
+   "serioese-iptv-anbieter-erkennen",
+   "ibo-player",
+   "smartone-iptv",
+   "iptv-player",
+   "xciptv",
+   "tivimate",
+   "ss-iptv"
+  ],
+  "net-iptv": [
+   "set-iptv",
+   "smart-iptv",
+   "m3u-playlist-legal",
+   "iptv-player",
+   "iptv-dns-mac",
+   "xciptv"
+  ],
+  "xciptv": [
+   "tivimate",
+   "iptv-player",
+   "m3u-oder-xtream-codes",
+   "iptv-smarters-pro",
+   "formuler-z11-pro-max",
+   "ibo-player",
+   "iptv-box"
+  ],
+  "set-iptv": [
+   "net-iptv",
+   "smart-iptv",
+   "iptv-app-samsung-tv",
+   "iptv-player",
+   "hot-iptv",
+   "ss-iptv",
+   "iptv-hdr-uhd"
+  ],
+  "ss-iptv": [
+   "smart-iptv",
+   "ibo-player",
+   "iptv-app-samsung-tv",
+   "iptv-app-lg-tv",
+   "m3u-playlist-legal",
+   "smartone-iptv",
+   "bob-player",
+   "fire-tv-stick-fernbedienung"
+  ],
+  "formuler-z11-pro-max": [
+   "iptv-box",
+   "iptv-receiver",
+   "android-tv-google-tv",
+   "iptv-4k",
+   "iptv-hdr-uhd"
+  ],
+  "iptv-bandbreite": [
+   "powerline-lan-wlan",
+   "iptv-ruckelt",
+   "iptv-datenverbrauch"
+  ],
+  "iptv-datenverbrauch": [
+   "wohnmobil",
+   "iptv-app-android",
+   "iptv-bandbreite",
+   "fernsehen-ueber-wlan"
+  ],
+  "m3u-playlist-legal": [
+   "ist-iptv-legal",
+   "iptv-vlc",
+   "iptv-kodi-einrichten",
+   "iptv-epg",
+   "m3u-playlist-erstellen",
+   "joyn"
+  ],
+  "m3u-playlist-erstellen": [
+   "m3u-playlist-legal",
+   "iptv-vlc",
+   "iptv-epg",
+   "iptv-kodi-einrichten"
+  ],
+  "iptv-epg": [
+   "iptv-kodi-einrichten",
+   "tivimate",
+   "m3u-playlist-erstellen",
+   "iptv-receiver"
+  ],
+  "m3u-oder-xtream-codes": [
+   "serioese-iptv-anbieter-erkennen",
+   "m3u-playlist-legal",
+   "iptv-player",
+   "iptv-smarters-pro"
+  ],
+  "iptv-aufnehmen": [
+   "vodafone-gigatv",
+   "iptv-aufnehmen-pc",
+   "iptv-receiver",
+   "iptv-zurueckspulen",
+   "waipu-tv"
+  ],
+  "iptv-aufnehmen-pc": [
+   "m3u-playlist-legal",
+   "iptv-aufnehmen",
+   "iptv-player-windows"
+  ],
+  "iptv-zurueckspulen": [
+   "1und1-tv",
+   "hd-plus-ip-tv-stick",
+   "iptv-aufnehmen",
+   "iptv-verzoegerung",
+   "zattoo-kosten",
+   "iptv-anbieter-vergleich"
+  ],
+  "iptv-kodi-einrichten": [
+   "m3u-playlist-legal",
+   "iptv-epg",
+   "m3u-playlist-erstellen",
+   "iptv-vlc",
+   "android-tv-google-tv"
+  ],
+  "iptv-vlc": [
+   "iptv-player-windows",
+   "iptv-funktioniert-nicht",
+   "iptv-app-apple-tv",
+   "iptv-aufnehmen-pc",
+   "m3u-playlist-erstellen"
+  ],
+  "sat-ip-server": [
+   "fritzbox-cable-tv-streaming",
+   "igmp-snooping-switch",
+   "iptv-receiver",
+   "nebenkostenprivileg-eigentuemer",
+   "iptv-oder-satellit"
+  ],
+  "fritzbox-cable-tv-streaming": [
+   "iptv-vlc",
+   "iptv-fritzbox-einstellungen",
+   "sat-ip-server",
+   "iptv-oder-kabel"
+  ],
+  "igmp-snooping-switch": [
+   "iptv-ruckelt",
+   "powerline-lan-wlan",
+   "iptv-fritzbox-einstellungen",
+   "sat-ip-server"
+  ],
+  "iptv-verzoegerung": [
+   "bundesliga-streamen",
+   "iptv-bandbreite",
+   "iptv-oder-satellit",
+   "iptv-zurueckspulen"
+  ],
+  "iptv-4k": [
+   "pyur-tv",
+   "iptv-bandbreite",
+   "magentatv-stick",
+   "tv-stick-ohne-vertrag",
+   "iptv-oder-satellit",
+   "iptv-hdr-uhd"
+  ],
+  "powerline-lan-wlan": [
+   "smart-tv-ohne-antennenanschluss",
+   "iptv-ruckelt",
+   "iptv-funktioniert-nicht-wlan",
+   "fernsehen-ueber-wlan"
+  ],
+  "iptv-hdr-uhd": [
+   "iptv-4k",
+   "iptv-bandbreite",
+   "bild-ruckelt-50-hz",
+   "iptv-oder-satellit",
+   "formuler-z11-pro-max"
+  ],
+  "iptv-dns-mac": [
+   "smart-iptv",
+   "ibo-player",
+   "iptv-fritzbox-einstellungen",
+   "iptv-funktioniert-nicht"
+  ],
+  "iptv-ruckelt": [
+   "igmp-snooping-switch",
+   "bild-ruckelt-50-hz",
+   "powerline-lan-wlan",
+   "iptv-funktioniert-nicht-wlan",
+   "iptv-bandbreite",
+   "iptv-fritzbox-einstellungen"
+  ],
+  "iptv-funktioniert-nicht": [
+   "iptv-stoerung-heute",
+   "waipu-tv-funktioniert-nicht",
+   "zattoo-funktioniert-nicht",
+   "joyn-funktioniert-nicht",
+   "iptv-vlc",
+   "illegales-iptv-risiken",
+   "iptv-ruckelt",
+   "iptv-funktioniert-nicht-wlan"
+  ],
+  "iptv-funktioniert-nicht-wlan": [
+   "powerline-lan-wlan",
+   "iptv-vpn",
+   "iptv-fritzbox-einstellungen",
+   "igmp-snooping-switch",
+   "iptv-ruckelt",
+   "iptv-datenverbrauch"
+  ],
+  "bild-ruckelt-50-hz": [
+   "iptv-ruckelt",
+   "fire-tv-live-tv-geht-nicht",
+   "android-tv-google-tv",
+   "iptv-kodi-einrichten",
+   "fire-tv-stick"
+  ],
+  "iptv-fritzbox-einstellungen": [
+   "powerline-lan-wlan",
+   "iptv-ruckelt",
+   "fritzbox-cable-tv-streaming",
+   "igmp-snooping-switch",
+   "iptv-dns-mac"
+  ],
+  "waipu-tv-funktioniert-nicht": [
+   "iptv-ruckelt",
+   "iptv-stoerung-heute",
+   "waipu-tv-stick-funktioniert-nicht",
+   "waipu-tv"
+  ],
+  "waipu-tv-stick-funktioniert-nicht": [
+   "iptv-funktioniert-nicht-wlan",
+   "waipu-tv-funktioniert-nicht",
+   "tv-stick-ohne-vertrag",
+   "waipu-tv-stick"
+  ],
+  "zattoo-funktioniert-nicht": [
+   "zattoo-kosten",
+   "tv-app-nicht-mehr-unterstuetzt",
+   "iptv-ruckelt",
+   "iptv-vpn",
+   "zattoo"
+  ],
+  "joyn-funktioniert-nicht": [
+   "joyn",
+   "iptv-ruckelt",
+   "ard-zdf-live",
+   "zattoo-oder-joyn",
+   "iptv-stoerung-heute",
+   "iptv-vpn"
+  ],
+  "fire-tv-live-tv-geht-nicht": [
+   "fire-tv-live-tv-einrichten",
+   "bild-ruckelt-50-hz",
+   "iptv-funktioniert-nicht-wlan",
+   "fire-tv-vega-os",
+   "fire-tv-stick"
+  ],
+  "iptv-stoerung-heute": [
+   "dvb-t2-antenne",
+   "iptv-funktioniert-nicht",
+   "waipu-tv-funktioniert-nicht",
+   "iptv-ruckelt",
+   "magentatv-stoerung",
+   "netflix-stoerung",
+   "disney-plus-stoerung",
+   "rtl-plus-stoerung",
+   "wow-stoerung",
+   "dazn-stoerung",
+   "o2-tv-stoerung"
+  ],
+  "tv-app-nicht-mehr-unterstuetzt": [
+   "iptv-app-samsung-tv",
+   "iptv-app-lg-tv",
+   "tv-stick-ohne-vertrag",
+   "zattoo-funktioniert-nicht",
+   "iptv-app-apple-tv"
+  ],
+  "magentatv-stoerung": [
+   "iptv-fritzbox-einstellungen",
+   "magentatv-ohne-telekom",
+   "magentatv-stick",
+   "iptv-stoerung-heute",
+   "o2-tv-stoerung",
+   "rtl-plus-stoerung"
+  ],
+  "netflix-stoerung": [
+   "iptv-stoerung-heute",
+   "iptv-ruckelt",
+   "iptv-funktioniert-nicht",
+   "tv-streaming-mit-netflix",
+   "disney-plus-stoerung",
+   "rtl-plus-stoerung"
+  ],
+  "disney-plus-stoerung": [
+   "netflix-stoerung",
+   "iptv-stoerung-heute",
+   "iptv-ruckelt",
+   "iptv-funktioniert-nicht",
+   "fire-tv-stick-fernbedienung"
+  ],
+  "rtl-plus-stoerung": [
+   "rtl-live",
+   "rtl-plus",
+   "joyn-funktioniert-nicht",
+   "iptv-stoerung-heute",
+   "o2-tv-stoerung",
+   "disney-plus-stoerung"
+  ],
+  "wow-stoerung": [
+   "iptv-stoerung-heute",
+   "dazn-stoerung",
+   "wow-kosten",
+   "formel-1-streamen",
+   "magentatv-stoerung"
+  ],
+  "dazn-stoerung": [
+   "dazn-kosten",
+   "champions-league-streamen",
+   "iptv-ruckelt",
+   "wow-stoerung",
+   "netflix-stoerung",
+   "disney-plus-stoerung"
+  ],
+  "fire-tv-stick-fernbedienung": [
+   "fire-tv-stick",
+   "fire-tv-live-tv-geht-nicht",
+   "fire-tv-vega-os",
+   "tv-stick-ohne-vertrag",
+   "rtl-plus-stoerung",
+   "dazn-stoerung"
+  ],
+  "o2-tv-stoerung": [
+   "o2-tv",
+   "magentatv-stoerung",
+   "iptv-stoerung-heute",
+   "iptv-ruckelt",
+   "rtl-plus-stoerung"
+  ],
+  "fernsehen-ohne-kabel": [
+   "kostenlos-fernsehen-internet",
+   "satellit-oder-antenne",
+   "wohnmobil",
+   "deutsches-fernsehen-ausland",
+   "nebenkostenprivileg",
+   "kabelanschluss-kuendigen",
+   "dvb-i",
+   "iptv-oder-kabel",
+   "smart-tv-ohne-antennenanschluss",
+   "iptv-einrichten"
+  ],
+  "wohnmobil": [
+   "iptv-datenverbrauch",
+   "deutsches-fernsehen-ausland",
+   "satellit-oder-antenne",
+   "dvb-t2-antenne",
+   "rundfunkbeitrag-internet-tv"
+  ],
+  "dvb-i": [
+   "was-ist-iptv",
+   "smart-tv-ohne-antennenanschluss",
+   "fernsehen-ohne-kabel",
+   "iptv-oder-kabel"
+  ],
+  "nebenkostenprivileg": [
+   "iptv-oder-kabel",
+   "fernsehen-ohne-kabel",
+   "nebenkostenprivileg-eigentuemer",
+   "kabelanschluss-kuendigen"
+  ],
+  "nebenkostenprivileg-eigentuemer": [
+   "sat-ip-server",
+   "nebenkostenprivileg",
+   "fernsehen-ohne-kabel",
+   "kabelanschluss-kuendigen"
+  ],
+  "deutsches-fernsehen-ausland": [
+   "ard-zdf-live",
+   "streaming-eu-ausland-recht",
+   "iptv-vpn",
+   "wohnmobil"
+  ],
+  "kabelanschluss-kuendigen": [
+   "nebenkostenprivileg",
+   "fernsehen-ohne-kabel",
+   "alternative-vodafone-kabel",
+   "tv-abo-kuendigen"
+  ],
+  "dvb-t2-antenne": [
+   "iptv-stoerung-heute",
+   "satellit-oder-antenne",
+   "fernsehen-ohne-kabel",
+   "wohnmobil"
+  ],
+  "fernsehen-ueber-wlan": [
+   "iptv-einrichten",
+   "tv-stick-ohne-vertrag",
+   "zattoo",
+   "kostenlos-fernsehen-internet",
+   "iptv-4k",
+   "powerline-lan-wlan",
+   "iptv-funktioniert-nicht-wlan",
+   "was-ist-iptv",
+   "sat-ip-server",
+   "smart-tv-ohne-antennenanschluss"
+  ],
+  "smart-tv-ohne-antennenanschluss": [
+   "samsung-tv-plus",
+   "dvb-t2-antenne",
+   "iptv-jugendschutz-pin",
+   "fernsehen-ueber-wlan",
+   "dvb-i",
+   "internet-tv-senioren",
+   "rundfunkbeitrag-internet-tv"
+  ],
+  "alternative-vodafone-kabel": [
+   "vodafone-gigatv",
+   "kabelanschluss-kuendigen",
+   "dvb-t2-antenne",
+   "iptv-anbieter-vergleich"
+  ],
+  "ist-iptv-legal": [
+   "was-ist-iptv",
+   "iptv-strafe",
+   "serioese-iptv-anbieter-erkennen",
+   "iptv-vpn",
+   "iptv-box",
+   "iptv-anbieter-vergleich"
+  ],
+  "iptv-strafe": [
+   "iptv-nachverfolgen",
+   "illegales-iptv-risiken",
+   "serioese-iptv-anbieter-erkennen",
+   "ist-iptv-legal"
+  ],
+  "iptv-vpn": [
+   "zattoo-funktioniert-nicht",
+   "streaming-eu-ausland-recht",
+   "deutsches-fernsehen-ausland",
+   "ist-iptv-legal",
+   "iptv-ruckelt"
+  ],
+  "serioese-iptv-anbieter-erkennen": [
+   "m3u-oder-xtream-codes",
+   "iptv-anbieter-vergleich",
+   "illegales-iptv-risiken",
+   "iptv-box"
+  ],
+  "illegales-iptv-risiken": [
+   "iptv-strafe",
+   "iptv-nachverfolgen",
+   "kostenlos-fernsehen-internet",
+   "tuerkische-sender-legal",
+   "internationale-sender-legal",
+   "serioese-iptv-anbieter-erkennen",
+   "iptv-box"
+  ],
+  "iptv-nachverfolgen": [
+   "ard-zdf-live",
+   "iptv-strafe",
+   "iptv-vpn",
+   "illegales-iptv-risiken",
+   "ist-iptv-legal"
+  ],
+  "streaming-eu-ausland-recht": [
+   "deutsches-fernsehen-ausland",
+   "iptv-vpn",
+   "bundesliga-streamen",
+   "waipu-tv"
+  ],
+  "rundfunkbeitrag-internet-tv": [
+   "ard-zdf-live",
+   "kostenlos-fernsehen-internet",
+   "iptv-kosten",
+   "fernsehen-ohne-kabel"
+  ],
+  "das-erste-live": [
+   "dvb-t2-antenne",
+   "ard-zdf-live",
+   "tagesschau24-live",
+   "zdf-live"
+  ],
+  "zdf-live": [
+   "deutsches-fernsehen-ausland",
+   "joyn",
+   "3sat-live",
+   "bibel-tv-live",
+   "das-erste-live"
+  ],
+  "rtl-live": [
+   "rtl-plus",
+   "ntv-live",
+   "nitro-live",
+   "vox-live",
+   "super-rtl-live",
+   "rtlzwei-live"
+  ],
+  "prosieben-live": [
+   "joyn-funktioniert-nicht",
+   "prosieben-maxx-live",
+   "sat1-live",
+   "kabel-eins-live"
+  ],
+  "sat1-live": [
+   "joyn",
+   "hd-plus-ip-tv-stick",
+   "prosieben-live"
+  ],
+  "vox-live": [
+   "rtl-plus",
+   "dvb-t2-antenne",
+   "voxup-live",
+   "rtl-live"
+  ],
+  "kabel-eins-live": [
+   "iptv-oder-satellit",
+   "kabel-eins-doku-live",
+   "joyn",
+   "prosieben-live",
+   "sixx-live",
+   "waipu-tv"
+  ],
+  "rtlzwei-live": [
+   "rtl-plus",
+   "rtl-live",
+   "zattoo-kosten",
+   "waipu-tv"
+  ],
+  "arte-live": [
+   "iptv-untertitel",
+   "3sat-live",
+   "das-erste-live"
+  ],
+  "kika-live": [
+   "samsung-tv-plus",
+   "iptv-jugendschutz-pin",
+   "super-rtl-live",
+   "toggo-plus-live",
+   "zdf-live"
+  ],
+  "dmax-live": [
+   "joyn",
+   "motorvision-live",
+   "tlc-live",
+   "tele-5-live"
+  ],
+  "tlc-live": [
+   "dmax-live",
+   "hgtv-live",
+   "zattoo-kosten"
+  ],
+  "tele-5-live": [
+   "tv-stick-ohne-vertrag",
+   "dmax-live",
+   "anixe-live",
+   "df1-live"
+  ],
+  "sport1-live": [
+   "iptv-verzoegerung",
+   "fussball-kostenlos-live",
+   "eurosport-1-live"
+  ],
+  "eurosport-1-live": [
+   "waipu-tv",
+   "motorvision-live",
+   "sport1-live"
+  ],
+  "ntv-live": [
+   "welt-live",
+   "rtl-plus",
+   "rtl-live"
+  ],
+  "welt-live": [
+   "n24-doku-live",
+   "das-erste-live",
+   "ntv-live",
+   "zattoo-oder-joyn"
+  ],
+  "nitro-live": [
+   "rtl-live",
+   "bundesliga-streamen",
+   "prosieben-maxx-live",
+   "super-rtl-live"
+  ],
+  "comedy-central-live": [
+   "mtv-live",
+   "deluxe-music-live",
+   "joyn",
+   "sixx-live"
+  ],
+  "sixx-live": [
+   "prosieben-live",
+   "tlc-live"
+  ],
+  "super-rtl-live": [
+   "toggo-plus-live",
+   "iptv-jugendschutz-pin",
+   "kika-live",
+   "rtl-live",
+   "nitro-live",
+   "nickelodeon-live",
+   "ric-live"
+  ],
+  "3sat-live": [
+   "kika-live",
+   "arte-live"
+  ],
+  "wdr-live": [
+   "ard-zdf-live",
+   "ndr-live"
+  ],
+  "ndr-live": [
+   "radio-bremen-live",
+   "dvb-t2-antenne",
+   "phoenix-live",
+   "wdr-live"
+  ],
+  "mdr-live": [
+   "hr-live",
+   "rbb-live"
+  ],
+  "br-live": [
+   "ard-alpha-live",
+   "swr-live"
+  ],
+  "swr-live": [
+   "das-erste-live",
+   "sr-live"
+  ],
+  "hr-live": [
+   "iptv-bandbreite",
+   "swr-live",
+   "mdr-live"
+  ],
+  "rbb-live": [
+   "dvb-t2-antenne",
+   "mdr-live",
+   "phoenix-live"
+  ],
+  "sr-live": [
+   "swr-live",
+   "arte-live"
+  ],
+  "radio-bremen-live": [
+   "ndr-live",
+   "iptv-epg"
+  ],
+  "one-live": [
+   "zdfneo-live",
+   "tagesschau24-live"
+  ],
+  "tagesschau24-live": [
+   "phoenix-live",
+   "welt-live",
+   "euronews-live"
+  ],
+  "ard-alpha-live": [
+   "iptv-bandbreite",
+   "br-live",
+   "3sat-live"
+  ],
+  "zdfneo-live": [
+   "zdf-live",
+   "zdfinfo-live",
+   "one-live"
+  ],
+  "zdfinfo-live": [
+   "3sat-live",
+   "phoenix-live",
+   "n24-doku-live",
+   "dokusat-live"
+  ],
+  "phoenix-live": [
+   "tagesschau24-live",
+   "br-live",
+   "zdfinfo-live"
+  ],
+  "prosieben-maxx-live": [
+   "joyn",
+   "prosieben-live",
+   "dmax-live"
+  ],
+  "sat1-gold-live": [
+   "internet-tv-senioren",
+   "sat1-live",
+   "rtlup-live"
+  ],
+  "rtlup-live": [
+   "rtl-plus",
+   "rtl-live",
+   "sat1-gold-live",
+   "voxup-live"
+  ],
+  "voxup-live": [
+   "eurosport-1-live",
+   "vox-live",
+   "zattoo-kosten",
+   "rtlup-live"
+  ],
+  "mtv-live": [
+   "comedy-central-live",
+   "nickelodeon-live",
+   "deluxe-music-live",
+   "zattoo"
+  ],
+  "nickelodeon-live": [
+   "kika-live",
+   "ric-live",
+   "iptv-jugendschutz-pin",
+   "super-rtl-live"
+  ],
+  "disney-channel-live": [
+   "waipu-tv",
+   "kika-live",
+   "nickelodeon-live"
+  ],
+  "kabel-eins-doku-live": [
+   "joyn",
+   "zdfinfo-live",
+   "n24-doku-live",
+   "kabel-eins-live"
+  ],
+  "n24-doku-live": [
+   "welt-live",
+   "kabel-eins-doku-live",
+   "dokusat-live",
+   "welt-der-wunder-live"
+  ],
+  "hgtv-live": [
+   "joyn",
+   "tlc-live",
+   "dmax-live"
+  ],
+  "toggo-plus-live": [
+   "super-rtl-live",
+   "zattoo-kosten",
+   "kika-live"
+  ],
+  "euronews-live": [
+   "zattoo",
+   "tagesschau24-live",
+   "internationale-sender-legal"
+  ],
+  "deluxe-music-live": [
+   "zattoo",
+   "iptv-4k",
+   "mtv-live"
+  ],
+  "anixe-live": [
+   "zattoo",
+   "df1-live",
+   "tele-5-live"
+  ],
+  "df1-live": [
+   "ric-live",
+   "servus-tv-live",
+   "sport1-live"
+  ],
+  "dokusat-live": [
+   "zdfinfo-live",
+   "n24-doku-live",
+   "welt-der-wunder-live",
+   "zattoo"
+  ],
+  "bibel-tv-live": [
+   "zdf-live",
+   "internet-tv-senioren"
+  ],
+  "welt-der-wunder-live": [
+   "fernsehen-ueber-wlan",
+   "dokusat-live",
+   "n24-doku-live",
+   "zattoo"
+  ],
+  "motorvision-live": [
+   "waipu-tv",
+   "joyn",
+   "sport1-live",
+   "eurosport-1-live",
+   "dmax-live"
+  ],
+  "ric-live": [
+   "kika-live",
+   "nickelodeon-live",
+   "toggo-plus-live",
+   "disney-channel-live",
+   "df1-live",
+   "iptv-jugendschutz-pin"
+  ],
+  "qvc-live": [
+   "internet-tv-senioren",
+   "hse-live"
+  ],
+  "hse-live": [
+   "qvc-live",
+   "anixe-live"
+  ],
+  "servus-tv-live": [
+   "df1-live",
+   "iptv-vpn",
+   "internationale-sender-legal"
+  ]
+ },
+ "cited": {
+  "was-ist-iptv": [
+   "rfc8216",
+   "netzwelt-empfang"
+  ],
+  "iptv-einrichten": [
+   "zattoo-free"
+  ],
+  "kostenlos-fernsehen-internet": [
+   "netzwelt-joyn",
+   "zattoo-free",
+   "samsung-tvplus",
+   "magentatv"
+  ],
+  "iptv-kosten": [
+   "zattoo-angebote",
+   "waipu-pakete",
+   "o2tv",
+   "magentatv-app",
+   "netzwelt-kabel",
+   "rundfunkbeitrag",
+   "netzwelt-sport"
+  ],
+  "bundesliga-streamen": [
+   "test-fussball",
+   "dslweb-bundesliga",
+   "netzwelt-sport"
+  ],
+  "fussball-kostenlos-live": [
+   "netzwelt-sport",
+   "test-fussball"
+  ],
+  "iptv-jugendschutz-pin": [
+   "tivimate-play",
+   "kjm",
+   "jugendschutznet"
+  ],
+  "iptv-untertitel": [
+   "rfc8216"
+  ],
+  "tv-streaming-mit-netflix": [
+   "waipu-pakete",
+   "magentatv-app",
+   "o2tv"
+  ],
+  "internet-tv-senioren": [
+   "hdplus-stick",
+   "waipu-geraete",
+   "vz-kabel"
+  ],
+  "champions-league-streamen": [
+   "dazn-de",
+   "netzwelt-sport"
+  ],
+  "formel-1-streamen": [
+   "sky-f1",
+   "wow-de",
+   "netzwelt-sport"
+  ],
+  "iptv-anbieter-vergleich": [
+   "zattoo-angebote",
+   "netzwelt-ausland",
+   "hdplus-stick",
+   "dslweb-1und1",
+   "o2tv",
+   "magentatv-app",
+   "vodafone-tv",
+   "netzwelt-iptv",
+   "waipu-pakete",
+   "netzwelt-kabel"
+  ],
+  "waipu-tv": [
+   "waipu-pakete",
+   "netzwelt-streaming",
+   "waipu-angebote",
+   "waipu-ausland",
+   "waipu-geraete"
+  ],
+  "waipu-tv-stick": [
+   "waipu-geraete",
+   "waipu-angebote"
+  ],
+  "zattoo": [
+   "zattoo-free"
+  ],
+  "zattoo-kosten": [
+   "zattoo-angebote",
+   "zattoo-ultimate",
+   "netzwelt-streaming",
+   "netzwelt-ausland"
+  ],
+  "magentatv-ohne-telekom": [
+   "magentatv-app",
+   "magentatv-stick",
+   "netzwelt-ausland",
+   "magentatv"
+  ],
+  "magentatv-stick": [
+   "magentatv-stick",
+   "netzwelt-iptv",
+   "giga-magenta-reset"
+  ],
+  "hd-plus-ip-tv-stick": [
+   "hdplus-stick",
+   "netzwelt-streaming",
+   "hdplus"
+  ],
+  "joyn": [
+   "netzwelt-joyn",
+   "dslweb-joyn",
+   "joyn-live"
+  ],
+  "rtl-plus": [
+   "dslweb-rtl",
+   "rtlplus",
+   "netzwelt-ausland"
+  ],
+  "o2-tv": [
+   "o2tv",
+   "o2tv-geraete",
+   "amazon-livetv",
+   "netzwelt-iptv"
+  ],
+  "1und1-tv": [
+   "dslweb-1und1"
+  ],
+  "vodafone-gigatv": [
+   "vodafone-tv",
+   "netzwelt-kabel",
+   "netzwelt-iptv"
+  ],
+  "pyur-tv": [
+   "dslweb-pyur",
+   "pyur-tv"
+  ],
+  "ard-zdf-live": [
+   "ard-live",
+   "zdf-live",
+   "arte-live",
+   "netzwelt-ausland",
+   "eigene-messung"
+  ],
+  "tv-abo-kuendigen": [
+   "zattoo-angebote",
+   "waipu-angebote",
+   "netzwelt-iptv",
+   "o2tv",
+   "bgb312k"
+  ],
+  "dazn-kosten": [
+   "dazn-de",
+   "dazn-hilfe",
+   "bgb312k"
+  ],
+  "wow-kosten": [
+   "wow-de",
+   "wow-hilfe",
+   "bgb312k"
+  ],
+  "waipu-tv-oder-zattoo": [
+   "zattoo-angebote",
+   "waipu-pakete",
+   "netzwelt-streaming",
+   "zattoo-ultimate",
+   "netzwelt-ausland",
+   "waipu-ausland",
+   "iptvblog-streams"
+  ],
+  "waipu-tv-oder-magentatv": [
+   "magentatv-app",
+   "waipu-pakete",
+   "iptvblog-streams"
+  ],
+  "waipu-tv-oder-hd-plus": [
+   "hdplus-stick",
+   "waipu-angebote",
+   "netzwelt-streaming",
+   "hdplus"
+  ],
+  "zattoo-oder-joyn": [
+   "zattoo-free",
+   "netzwelt-joyn",
+   "zattoo-ultimate"
+  ],
+  "iptv-oder-kabel": [
+   "vz-kabel",
+   "netzwelt-kabel"
+  ],
+  "iptv-oder-satellit": [
+   "zattoo-ultimate",
+   "eigene-messung",
+   "hdplus",
+   "netzwelt-empfang"
+  ],
+  "satellit-oder-antenne": [
+   "netzwelt-empfang",
+   "freenet",
+   "dvbt2hd"
+  ],
+  "tuerkische-sender-legal": [
+   "waipu-tuerk",
+   "zattoo-angebote",
+   "netzwelt-ausland"
+  ],
+  "internationale-sender-legal": [
+   "zattoo-angebote",
+   "zattoo-sender",
+   "netzwelt-ausland"
+  ],
+  "fire-tv-stick": [
+   "zattoo-free",
+   "waipu-geraete",
+   "magentatv-app",
+   "o2tv-geraete",
+   "aftv-vega"
+  ],
+  "fire-tv-live-tv-einrichten": [
+   "amazon-livetv",
+   "zattoo-free"
+  ],
+  "fire-tv-vega-os": [
+   "aftv-vega"
+  ],
+  "iptv-app-samsung-tv": [
+   "zattoo-ultimate",
+   "o2tv-geraete",
+   "waipu-geraete",
+   "magentatv-app",
+   "samsung-apps",
+   "iptvnator"
+  ],
+  "samsung-tv-plus": [
+   "samsung-tvplus"
+  ],
+  "iptv-app-lg-tv": [
+   "zattoo-ultimate",
+   "o2tv-geraete",
+   "waipu-geraete",
+   "magentatv-app",
+   "iptvnator"
+  ],
+  "lg-channels-deaktivieren": [
+   "lg-channels-hilfe"
+  ],
+  "iptv-player": [
+   "vlc-docs",
+   "kodi-wiki",
+   "tivimate-play",
+   "iptvx",
+   "iptvnator"
+  ],
+  "iptv-player-windows": [
+   "iptvnator"
+  ],
+  "iptv-app-android": [
+   "zattoo-free",
+   "zattoo-angebote",
+   "waipu-angebote",
+   "o2tv",
+   "o2tv-geraete",
+   "vlc-docs"
+  ],
+  "android-tv-google-tv": [
+   "o2tv-geraete",
+   "zattoo-free",
+   "tivimate-play",
+   "kodi-wiki"
+  ],
+  "iptv-app-apple-tv": [
+   "waipu-geraete",
+   "magentatv-app",
+   "o2tv-geraete",
+   "iptvx",
+   "vlc-appstore"
+  ],
+  "tv-stick-ohne-vertrag": [
+   "aftv-vega",
+   "waipu-angebote",
+   "hdplus-stick",
+   "magentatv-stick"
+  ],
+  "iptv-box": [
+   "netzwelt-iptv",
+   "eugh-filmspeler",
+   "bsi-badbox"
+  ],
+  "iptv-receiver": [
+   "netzwelt-iptv",
+   "free-epg",
+   "jellyfin"
+  ],
+  "iptv-smarters-pro": [
+   "smarters-play",
+   "tivimate-play",
+   "iptvnator",
+   "kodi-wiki"
+  ],
+  "tivimate": [
+   "tivimate-play",
+   "aftv-vega"
+  ],
+  "ibo-player": [
+   "ibo-player",
+   "ibo-pro",
+   "vz-fakeshop"
+  ],
+  "smart-iptv": [
+   "siptv",
+   "kodi-wiki"
+  ],
+  "bob-player": [
+   "bob-player",
+   "vz-fakeshop"
+  ],
+  "smartone-iptv": [
+   "smartone-iptv",
+   "vz-fakeshop"
+  ],
+  "hot-iptv": [
+   "hot-player",
+   "vz-fakeshop"
+  ],
+  "net-iptv": [
+   "net-iptv",
+   "kodi-wiki"
+  ],
+  "xciptv": [
+   "tivimate-play",
+   "kodi-wiki"
+  ],
+  "set-iptv": [
+   "set-iptv",
+   "kodi-wiki"
+  ],
+  "ss-iptv": [
+   "ss-iptv",
+   "kodi-wiki"
+  ],
+  "formuler-z11-pro-max": [
+   "formuler-z11",
+   "netzwelt-iptv"
+  ],
+  "iptv-bandbreite": [
+   "zattoo-ultimate",
+   "magentatv-stick",
+   "hdplus-stick",
+   "dslweb-1und1",
+   "eigene-messung",
+   "breitbandmessung",
+   "bnetza-speed"
+  ],
+  "iptv-datenverbrauch": [
+   "zattoo-ultimate",
+   "eigene-messung",
+   "rfc8216"
+  ],
+  "m3u-playlist-legal": [
+   "kodinerds",
+   "iptv-org",
+   "ard-live",
+   "urhg44a",
+   "eigene-messung"
+  ],
+  "m3u-playlist-erstellen": [
+   "kodi-github",
+   "rfc8216"
+  ],
+  "iptv-epg": [
+   "free-epg",
+   "open-epg",
+   "epgshare",
+   "iptv-epg-org",
+   "jellyfin"
+  ],
+  "m3u-oder-xtream-codes": [
+   "torrentfreak-xtream",
+   "iptvnator",
+   "tivimate-play",
+   "kodi-wiki"
+  ],
+  "iptv-aufnehmen": [
+   "zattoo-ultimate",
+   "waipu-pakete",
+   "magentatv-app",
+   "o2tv",
+   "netzwelt-iptv",
+   "dslweb-1und1",
+   "urhg53",
+   "urhg95a"
+  ],
+  "iptv-aufnehmen-pc": [
+   "urhg53",
+   "urhg95a",
+   "vlc-wiki",
+   "jellyfin",
+   "tvheadend"
+  ],
+  "iptv-zurueckspulen": [
+   "zattoo-angebote",
+   "waipu-pakete",
+   "magentatv-app",
+   "netzwelt-iptv",
+   "dslweb-1und1",
+   "hdplus-stick",
+   "netzwelt-streaming",
+   "kodi-github",
+   "eigene-messung"
+  ],
+  "iptv-kodi-einrichten": [
+   "kodi-wiki",
+   "kodi-github",
+   "kodinerds"
+  ],
+  "iptv-vlc": [
+   "vlc-wiki",
+   "rfc8216",
+   "vlc-appstore",
+   "vlc-docs"
+  ],
+  "sat-ip-server": [
+   "satip-spec",
+   "fritz-satip",
+   "tvheadend"
+  ],
+  "fritzbox-cable-tv-streaming": [
+   "hifi-fritzbox",
+   "fritz-6690",
+   "vodafone-tv",
+   "fritz-satip"
+  ],
+  "igmp-snooping-switch": [
+   "rfc4541"
+  ],
+  "iptv-verzoegerung": [
+   "eigene-messung",
+   "rfc8216",
+   "netzwelt-streaming"
+  ],
+  "iptv-4k": [
+   "zattoo-ultimate",
+   "eigene-messung",
+   "pyur-tv",
+   "samsung-tvplus",
+   "magentatv-stick",
+   "netzwelt-iptv"
+  ],
+  "powerline-lan-wlan": [
+   "zattoo-ultimate",
+   "o2-wlan"
+  ],
+  "iptv-hdr-uhd": [
+   "zattoo-ultimate",
+   "netzwelt-iptv"
+  ],
+  "iptv-dns-mac": [
+   "siptv",
+   "ibo-player",
+   "rfc4541"
+  ],
+  "iptv-ruckelt": [
+   "rfc8216",
+   "zattoo-ultimate",
+   "breitbandmessung",
+   "bnetza-speed",
+   "eigene-messung"
+  ],
+  "iptv-funktioniert-nicht": [
+   "rfc8216",
+   "cuii",
+   "bnetza-stoerung"
+  ],
+  "iptv-funktioniert-nicht-wlan": [
+   "zattoo-ultimate",
+   "o2-wlan",
+   "rfc4541"
+  ],
+  "bild-ruckelt-50-hz": [
+   "zattoo-ultimate",
+   "eigene-messung",
+   "netzwelt-framerate"
+  ],
+  "iptv-fritzbox-einstellungen": [
+   "o2-wlan",
+   "fritz-prio"
+  ],
+  "waipu-tv-funktioniert-nicht": [
+   "waipu-hilfe",
+   "waipu-geraete",
+   "waipu-ausland",
+   "waipu-angebote",
+   "waipu-pakete"
+  ],
+  "waipu-tv-stick-funktioniert-nicht": [
+   "waipu-hilfe",
+   "giga-waipu-reset"
+  ],
+  "zattoo-funktioniert-nicht": [
+   "zattoo-free",
+   "netzwelt-zattoo-hilfe",
+   "netzwelt-streaming",
+   "netzwelt-ausland",
+   "zattoo-ultimate"
+  ],
+  "joyn-funktioniert-nicht": [
+   "netzwelt-ausland",
+   "netzwelt-joyn",
+   "joyn-live"
+  ],
+  "fire-tv-live-tv-geht-nicht": [
+   "amazon-livetv",
+   "aftv-vega"
+  ],
+  "iptv-stoerung-heute": [
+   "bnetza-stoerung"
+  ],
+  "tv-app-nicht-mehr-unterstuetzt": [
+   "zattoo-ultimate",
+   "o2tv-geraete",
+   "magentatv-app"
+  ],
+  "magentatv-stoerung": [
+   "magentatv",
+   "bnetza-stoerung",
+   "fritz-iptv"
+  ],
+  "netflix-stoerung": [
+   "netflix-hilfe",
+   "bnetza-stoerung"
+  ],
+  "disney-plus-stoerung": [
+   "disney-hilfe",
+   "bnetza-stoerung"
+  ],
+  "rtl-plus-stoerung": [
+   "rtlplus",
+   "bnetza-stoerung"
+  ],
+  "wow-stoerung": [
+   "wow-hilfe",
+   "bnetza-stoerung"
+  ],
+  "dazn-stoerung": [
+   "dazn-hilfe",
+   "bnetza-stoerung"
+  ],
+  "fire-tv-stick-fernbedienung": [
+   "amazon-livetv",
+   "aftv-vega"
+  ],
+  "o2-tv-stoerung": [
+   "o2tv",
+   "o2tv-geraete",
+   "bnetza-stoerung"
+  ],
+  "fernsehen-ohne-kabel": [
+   "freenet",
+   "hdplus",
+   "netzwelt-empfang"
+  ],
+  "wohnmobil": [
+   "eigene-messung",
+   "zattoo-ultimate",
+   "netzwelt-ausland",
+   "waipu-ausland",
+   "netzwelt-empfang",
+   "freenet"
+  ],
+  "dvb-i": [
+   "netzwelt-dvbi",
+   "dtvp-dvbi"
+  ],
+  "nebenkostenprivileg": [
+   "vz-kabel",
+   "betrkv2",
+   "tkg72",
+   "netzwelt-kabel",
+   "tkg71"
+  ],
+  "nebenkostenprivileg-eigentuemer": [
+   "vz-kabel",
+   "betrkv2",
+   "netzwelt-kabel",
+   "tkg72"
+  ],
+  "deutsches-fernsehen-ausland": [
+   "waipu-ausland",
+   "netzwelt-ausland",
+   "eu-portabilitaet"
+  ],
+  "kabelanschluss-kuendigen": [
+   "netzwelt-kabel",
+   "tkg56",
+   "bgb312k",
+   "vz-kabel"
+  ],
+  "dvb-t2-antenne": [
+   "freenet",
+   "netzwelt-empfang",
+   "dvbt2hd"
+  ],
+  "fernsehen-ueber-wlan": [
+   "zattoo-free",
+   "zattoo-ultimate",
+   "magentatv-stick",
+   "waipu-geraete"
+  ],
+  "smart-tv-ohne-antennenanschluss": [
+   "zattoo-free",
+   "netzwelt-empfang",
+   "netzwelt-dvbi"
+  ],
+  "alternative-vodafone-kabel": [
+   "netzwelt-kabel",
+   "zattoo-angebote",
+   "magentatv-app",
+   "waipu-pakete",
+   "vodafone-tv",
+   "freenet"
+  ],
+  "ist-iptv-legal": [
+   "urhg44a",
+   "urhg53",
+   "eugh-filmspeler",
+   "urhg106",
+   "mstv52"
+  ],
+  "iptv-strafe": [
+   "urhg106",
+   "urhg108",
+   "urhg108a",
+   "ihgp",
+   "eugh-filmspeler",
+   "pauls",
+   "urhg97a",
+   "stpo410"
+  ],
+  "iptv-vpn": [
+   "netzwelt-ausland",
+   "netzwelt-streaming",
+   "eu-portabilitaet"
+  ],
+  "serioese-iptv-anbieter-erkennen": [
+   "ddg5",
+   "vz-fakeshop",
+   "medienanstalten",
+   "mstv52"
+  ],
+  "illegales-iptv-risiken": [
+   "cuii",
+   "bsi-badbox",
+   "ihgp",
+   "vz-fakeshop"
+  ],
+  "iptv-nachverfolgen": [
+   "waipu-angebote",
+   "ihgp",
+   "urhg101"
+  ],
+  "streaming-eu-ausland-recht": [
+   "eu-portabilitaet",
+   "waipu-ausland",
+   "netzwelt-ausland"
+  ],
+  "rundfunkbeitrag-internet-tv": [
+   "rundfunkbeitrag",
+   "rundfunkbeitrag-start"
+  ],
+  "das-erste-live": [
+   "ard-live",
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-free"
+  ],
+  "zdf-live": [
+   "zdf-live",
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "netzwelt-ausland",
+   "netzwelt-joyn"
+  ],
+  "rtl-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender",
+   "zattoo-angebote",
+   "freenet",
+   "dslweb-rtl",
+   "waipu-pakete",
+   "netzwelt-streaming",
+   "kek-gruppen"
+  ],
+  "prosieben-live": [
+   "joyn-live",
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender",
+   "netzwelt-joyn",
+   "zattoo-angebote"
+  ],
+  "sat1-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender",
+   "zattoo-angebote",
+   "kek-gruppen"
+  ],
+  "vox-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "dslweb-rtl",
+   "netzwelt-joyn",
+   "netzwelt-streaming",
+   "freenet"
+  ],
+  "kabel-eins-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender"
+  ],
+  "rtlzwei-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "dslweb-rtl",
+   "zattoo-angebote",
+   "waipu-pakete",
+   "freenet"
+  ],
+  "arte-live": [
+   "arte-live",
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "kika-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "zdf-kika",
+   "prisma-kika"
+  ],
+  "dmax-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-angebote",
+   "netzwelt-joyn",
+   "freenet"
+  ],
+  "tlc-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender"
+  ],
+  "tele-5-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "astra-sender",
+   "zattoo-free",
+   "freenet-sender"
+  ],
+  "sport1-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "waipu-sport1"
+  ],
+  "eurosport-1-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "waipu-eurosport",
+   "freenet",
+   "hdplus-sender"
+  ],
+  "ntv-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "dslweb-rtl",
+   "netzwelt-streaming",
+   "freenet"
+  ],
+  "welt-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender",
+   "zattoo-free"
+  ],
+  "nitro-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "waipu-nitro",
+   "zattoo-angebote",
+   "freenet",
+   "dslweb-rtl"
+  ],
+  "comedy-central-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "sixx-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender",
+   "netzwelt-joyn"
+  ],
+  "super-rtl-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-angebote",
+   "netzwelt-streaming",
+   "joyn-live",
+   "dslweb-rtl",
+   "freenet"
+  ],
+  "3sat-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-free"
+  ],
+  "wdr-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "ndr-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-free"
+  ],
+  "mdr-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "br-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "swr-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-free"
+  ],
+  "hr-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "eigene-messung"
+  ],
+  "rbb-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender",
+   "vz-kabel"
+  ],
+  "sr-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "radio-bremen-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "one-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "tagesschau24-live": [
+   "zattoo-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "eigene-messung",
+   "waipu-sender",
+   "netzwelt-sender"
+  ],
+  "ard-alpha-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "eigene-messung"
+  ],
+  "zdfneo-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "zdf-live",
+   "netzwelt-ausland"
+  ],
+  "zdfinfo-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "phoenix-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "prosieben-maxx-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender"
+  ],
+  "sat1-gold-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender"
+  ],
+  "rtlup-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "dslweb-rtl",
+   "zattoo-angebote"
+  ],
+  "voxup-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "netzwelt-streaming"
+  ],
+  "mtv-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-free"
+  ],
+  "nickelodeon-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "disney-channel-live": [
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender",
+   "zattoo-sender",
+   "netzwelt-sender"
+  ],
+  "kabel-eins-doku-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "astra-sender",
+   "hdplus-sender",
+   "zattoo-angebote",
+   "netzwelt-joyn"
+  ],
+  "n24-doku-live": [
+   "zattoo-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender",
+   "waipu-sender",
+   "zattoo-free"
+  ],
+  "hgtv-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "joyn-live",
+   "astra-sender",
+   "netzwelt-hgtv",
+   "zattoo-angebote",
+   "hdplus-sender"
+  ],
+  "toggo-plus-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "astra-sender",
+   "zattoo-angebote"
+  ],
+  "euronews-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender",
+   "netzwelt-ausland"
+  ],
+  "deluxe-music-live": [
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender",
+   "hdplus-sender",
+   "waipu-sender",
+   "zattoo-sender"
+  ],
+  "anixe-live": [
+   "zattoo-sender",
+   "freenet-sender",
+   "astra-sender",
+   "waipu-sender"
+  ],
+  "df1-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "astra-sender",
+   "netzwelt-df1"
+  ],
+  "dokusat-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "astra-sender"
+  ],
+  "bibel-tv-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "welt-der-wunder-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender"
+  ],
+  "motorvision-live": [
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender",
+   "freenet",
+   "waipu-pakete"
+  ],
+  "ric-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "netzwelt-sender",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "qvc-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "hse-live": [
+   "zattoo-sender",
+   "waipu-sender",
+   "freenet-sender",
+   "astra-sender"
+  ],
+  "servus-tv-live": [
+   "netzwelt-servustv",
+   "joyn-live",
+   "netzwelt-df1",
+   "astra-sender",
+   "zattoo-sender"
+  ]
+ },
+ "errors": []
+}

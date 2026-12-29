@@ -1,0 +1,259 @@
+{
+ "iptv ruckelt": {
+  "https://iptv-kompass.de/probleme-hilfe/iptv-ruckelt-buffering/": {
+   "status": 200,
+   "words": 566,
+   "messwerte": false,
+   "fritzbox": true,
+   "igmp_multicast": true,
+   "50hz": true,
+   "lizenzierte_dienste": false,
+   "anbieterstoerung": true,
+   "wlan_vs_lan": true
+  },
+  "https://ott-genuss.de/iptv-buffering-beheben/": {
+   "status": 200,
+   "words": 1242,
+   "messwerte": true,
+   "fritzbox": false,
+   "igmp_multicast": false,
+   "50hz": false,
+   "lizenzierte_dienste": false,
+   "anbieterstoerung": false,
+   "wlan_vs_lan": true
+  },
+  "https://fritz.com/apps/knowledge-base/FRITZ-Box-7590/592_Empfangsstorungen-beim-Fernsehen-uber-IPTV-Verbindung": {
+   "status": 200,
+   "words": 2341,
+   "messwerte": true,
+   "fritzbox": true,
+   "igmp_multicast": false,
+   "50hz": false,
+   "lizenzierte_dienste": false,
+   "anbieterstoerung": true,
+   "wlan_vs_lan": false
+  }
+ },
+ "waipu vs zattoo": {
+  "https://iptv-kompass.de/vergleich/waipu-vs-zattoo/": {
+   "status": 200,
+   "words": 595,
+   "latenz": true,
+   "datenrate": false,
+   "datenverbrauch": true,
+   "kosten_24_monate": true,
+   "eu_ausland": true,
+   "aufnahme_loeschfrist": false,
+   "umschaltzeit": true
+  },
+  "https://www.digitalfernsehen.de/news/inhalte/streaming/tv-streaming-im-vergleich-waipu-tv-zattoo-joyn-sky-stream-und-hd-ip-unter-der-lupe-1188848/": {
+   "status": 200,
+   "words": 5141,
+   "latenz": false,
+   "datenrate": false,
+   "datenverbrauch": false,
+   "kosten_24_monate": true,
+   "eu_ausland": true,
+   "aufnahme_loeschfrist": true,
+   "umschaltzeit": true
+  },
+  "https://www.paytvguru.de/magazin/zattoo-oder-waipu-tv": {
+   "status": 200,
+   "words": 1785,
+   "latenz": false,
+   "datenrate": true,
+   "datenverbrauch": false,
+   "kosten_24_monate": true,
+   "eu_ausland": true,
+   "aufnahme_loeschfrist": false,
+   "umschaltzeit": false
+  },
+  "https://www.onescreen.tv/insights/blog/waipu-tv-vs-zattoo": {
+   "status": 200,
+   "words": 658,
+   "latenz": false,
+   "datenrate": false,
+   "datenverbrauch": false,
+   "kosten_24_monate": false,
+   "eu_ausland": false,
+   "aufnahme_loeschfrist": false,
+   "umschaltzeit": false
+  },
+  "https://www.inside-digital.de/ratgeber/vergleich-zattoo-waipu-sky-magenta-tv-streaming-fernsehen": {
+   "status": 200,
+   "words": 4164,
+   "latenz": false,
+   "datenrate": false,
+   "datenverbrauch": false,
+   "kosten_24_monate": true,
+   "eu_ausland": true,
+   "aufnahme_loeschfrist": false,
+   "umschaltzeit": true
+  },
+  "https://www.netzwelt.de/live-tv-anbieter/index.html": {
+   "status": 200,
+   "words": 18336,
+   "latenz": true,
+   "datenrate": true,
+   "datenverbrauch": false,
+   "kosten_24_monate": true,
+   "eu_ausland": true,
+   "aufnahme_loeschfrist": false,
+   "umschaltzeit": true
+  }
+ },
+ "geräte-apps": {
+  "https://maxplayer.tv/de/blog/how-to-install-iptv-samsung-smart-tv": {
+   "status": 200,
+   "words": 552,
+   "vega_os": false,
+   "modelljahr_tizen_webos": false,
+   "lizenzierte_dienste": false,
+   "rechtshinweis": false,
+   "datenschutz": false
+  },
+  "https://maxplayer.tv/de/blog/how-to-setup-iptv-amazon-firestick": {
+   "status": 200,
+   "words": 563,
+   "vega_os": false,
+   "modelljahr_tizen_webos": false,
+   "lizenzierte_dienste": false,
+   "rechtshinweis": false,
+   "datenschutz": false
+  },
+  "https://iptv-kompass.de/geraete-apps/fire-tv-stick-vega-os-iptv/": {
+   "status": 200,
+   "words": 522,
+   "vega_os": true,
+   "modelljahr_tizen_webos": false,
+   "lizenzierte_dienste": true,
+   "rechtshinweis": true,
+   "datenschutz": false
+  },
+  "https://easy-ip.tv/de/blog/bester-iptv-player-samsung-tv": {
+   "status": 200,
+   "words": 2079,
+   "vega_os": false,
+   "modelljahr_tizen_webos": false,
+   "lizenzierte_dienste": false,
+   "rechtshinweis": false,
+   "datenschutz": false
+  },
+  "https://easy-ip.tv/de/blog/bester-iptv-player-lg-tv": {
+   "status": 200,
+   "words": 2023,
+   "vega_os": false,
+   "modelljahr_tizen_webos": true,
+   "lizenzierte_dienste": false,
+   "rechtshinweis": false,
+   "datenschutz": false
+  },
+  "https://www.heise.de/bestenlisten/testsieger/top-10-tv-stick-vs-tv-box-im-test-waipu-tv-vor-fire-tv-stick/ydfhkdk": {
+   "status": 200,
+   "words": 21737,
+   "vega_os": false,
+   "modelljahr_tizen_webos": false,
+   "lizenzierte_dienste": true,
+   "rechtshinweis": false,
+   "datenschutz": true
+  }
+ },
+ "wohnmobil": {
+  "https://www.pincamp.de/magazin/ratgeber/tipps-tricks/fernsehen-im-wohnmobil": {
+   "status": 200,
+   "words": 1099,
+   "gb_pro_stunde": true,
+   "datenverbrauch": true,
+   "eu_nutzung": true,
+   "dienste": true,
+   "offline_download": false,
+   "kosten": true
+  },
+  "https://www.miocamper.de/fernsehen-im-wohnmobil/": {
+   "status": 200,
+   "words": 2194,
+   "gb_pro_stunde": true,
+   "datenverbrauch": true,
+   "eu_nutzung": true,
+   "dienste": true,
+   "offline_download": false,
+   "kosten": true
+  }
+ },
+ "ausland": {
+  "https://www.netzwelt.de/live-tv-anbieter/deutsches-fernsehen-ausland.html": {
+   "status": 200,
+   "words": 3367,
+   "schweiz": true,
+   "tuerkei": true,
+   "portabilitaet": true,
+   "tage_limit": true,
+   "laendertabelle": true
+  },
+  "https://www.waipu.tv/fernsehen-im-ausland/": {
+   "status": 200,
+   "words": 413,
+   "schweiz": false,
+   "tuerkei": false,
+   "portabilitaet": false,
+   "tage_limit": false,
+   "laendertabelle": true
+  }
+ },
+ "recht": {
+  "https://iptv-kompass.de/recht-wissen/ist-iptv-legal/": {
+   "status": 200,
+   "words": 1045,
+   "eugh_quelle": true,
+   "paragraph": true,
+   "checkliste": true,
+   "medienaufsicht": false,
+   "anbieterliste": true
+  },
+  "https://www.satking.de/blog/ist-iptv-illegal": {
+   "status": 200,
+   "words": 2346,
+   "eugh_quelle": false,
+   "paragraph": true,
+   "checkliste": false,
+   "medienaufsicht": false,
+   "anbieterliste": true
+  },
+  "https://ihgp-recht.de/illegales-iptv-strafbarkeit/": {
+   "status": 200,
+   "words": 5541,
+   "eugh_quelle": true,
+   "paragraph": true,
+   "checkliste": false,
+   "medienaufsicht": false,
+   "anbieterliste": false
+  },
+  "https://www.waipu.tv/iptv/": {
+   "status": 200,
+   "words": 3824,
+   "eugh_quelle": false,
+   "paragraph": false,
+   "checkliste": false,
+   "medienaufsicht": false,
+   "anbieterliste": false
+  },
+  "https://www.netzwelt.de/live-tv-anbieter/illegale-streaming-seiten.html": {
+   "status": 200,
+   "words": 4266,
+   "eugh_quelle": true,
+   "paragraph": false,
+   "checkliste": true,
+   "medienaufsicht": false,
+   "anbieterliste": true
+  },
+  "https://iptvallesender.com/iptv-legal-in-deutschland/": {
+   "status": 200,
+   "words": 870,
+   "eugh_quelle": true,
+   "paragraph": false,
+   "checkliste": true,
+   "medienaufsicht": false,
+   "anbieterliste": false
+  }
+ }
+}

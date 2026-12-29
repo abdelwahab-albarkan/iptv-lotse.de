@@ -1,0 +1,21 @@
+// Re-reads full text of ranking pages and checks which subtopics each one covers (word search, so "no" = term not found).
+import fs from 'fs';
+const ua={'user-agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36','accept-language':'de-DE,de;q=0.9'};
+const G={
+ 'iptv ruckelt':{u:['https://ott-genuss.de/iptv-buffering-beheben/','https://iptv-kompass.de/probleme-hilfe/iptv-ruckelt-buffering/','https://fritz.com/apps/knowledge-base/FRITZ-Box-7590/592_Empfangsstorungen-beim-Fernsehen-uber-IPTV-Verbindung'],
+  t:{messwerte:/gemessen|Messung|unser(e|em)? Test/i,fritzbox:/fritz ?!?box/i,igmp_multicast:/igmp|multicast/i,'50hz':/50 ?hz/i,lizenzierte_dienste:/waipu|zattoo|magentatv|joyn/i,anbieterstoerung:/störung/i,wlan_vs_lan:/lan-kabel|ethernet/i}},
+ 'waipu vs zattoo':{u:['https://www.onescreen.tv/insights/blog/waipu-tv-vs-zattoo','https://www.paytvguru.de/magazin/zattoo-oder-waipu-tv','https://www.inside-digital.de/ratgeber/vergleich-zattoo-waipu-sky-magenta-tv-streaming-fernsehen','https://www.digitalfernsehen.de/news/inhalte/streaming/tv-streaming-im-vergleich-waipu-tv-zattoo-joyn-sky-stream-und-hd-ip-unter-der-lupe-1188848/','https://iptv-kompass.de/vergleich/waipu-vs-zattoo/','https://www.netzwelt.de/live-tv-anbieter/index.html'],
+  t:{latenz:/latenz|verzögerung|zeitversatz/i,datenrate:/mbit|bitrate|datenrate/i,datenverbrauch:/datenverbrauch|gb pro stunde|gb\/h/i,kosten_24_monate:/24[ -]monat/i,eu_ausland:/eu-ausland|im ausland/i,aufnahme_loeschfrist:/verfallen|gelöscht|löschfrist|nach \d+ tagen/i,umschaltzeit:/umschaltzeit|umschalten/i}},
+ 'geräte-apps':{u:['https://maxplayer.tv/de/blog/how-to-setup-iptv-amazon-firestick','https://maxplayer.tv/de/blog/how-to-install-iptv-samsung-smart-tv','https://easy-ip.tv/de/blog/bester-iptv-player-samsung-tv','https://easy-ip.tv/de/blog/bester-iptv-player-lg-tv','https://iptv-kompass.de/geraete-apps/fire-tv-stick-vega-os-iptv/','https://www.heise.de/bestenlisten/testsieger/top-10-tv-stick-vs-tv-box-im-test-waipu-tv-vor-fire-tv-stick/ydfhkdk'],
+  t:{vega_os:/vega ?os/i,modelljahr_tizen_webos:/tizen \d|webos \d|modelljahr|baujahr/i,lizenzierte_dienste:/waipu|zattoo|magentatv|joyn/i,rechtshinweis:/legal|lizenz|urheber/i,datenschutz:/datenschutz|dsgvo/i}},
+ 'wohnmobil':{u:['https://www.miocamper.de/fernsehen-im-wohnmobil/','https://www.pincamp.de/magazin/ratgeber/tipps-tricks/fernsehen-im-wohnmobil'],
+  t:{gb_pro_stunde:/gb (pro|je) stunde|gb\/(h|stunde)|gigabyte pro/i,datenverbrauch:/datenvolumen|datenverbrauch/i,eu_nutzung:/eu-ausland|geoblock|im ausland/i,dienste:/waipu|zattoo|magentatv|joyn/i,offline_download:/download|offline/i,kosten:/€|euro/i}},
+ 'ausland':{u:['https://www.netzwelt.de/live-tv-anbieter/deutsches-fernsehen-ausland.html','https://www.waipu.tv/fernsehen-im-ausland/'],
+  t:{schweiz:/schweiz/i,tuerkei:/türkei/i,portabilitaet:/portabilität/i,tage_limit:/\d+ tage/i,laendertabelle:/tabelle|länder/i}},
+ 'recht':{u:['https://www.satking.de/blog/ist-iptv-illegal','https://iptvallesender.com/iptv-legal-in-deutschland/','https://ihgp-recht.de/illegales-iptv-strafbarkeit/','https://iptv-kompass.de/recht-wissen/ist-iptv-legal/','https://www.netzwelt.de/live-tv-anbieter/illegale-streaming-seiten.html','https://www.waipu.tv/iptv/'],
+  t:{eugh_quelle:/eugh|c-527/i,paragraph:/§ ?\d+/i,checkliste:/checkliste|erkennen|so prüfen/i,medienaufsicht:/medienanstalt|zak|zulassung/i,anbieterliste:/zattoo|magentatv/i}},
+};
+const out={};
+await Promise.all(Object.entries(G).flatMap(([g,{u,t}])=>u.map(async x=>{out[g]??={};try{const r=await fetch(x,{headers:ua,signal:AbortSignal.timeout(20000)});let h=await r.text();h=h.replace(/<(script|style|noscript|nav|footer|header)[\s\S]*?<\/\1>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ');out[g][x]={status:r.status,words:h.split(' ').length,...Object.fromEntries(Object.entries(t).map(([k,re])=>[k,re.test(h)]))}}catch(e){out[g][x]={error:e.message}}})));
+fs.writeFileSync('research/coverage.json',JSON.stringify(out,null,1));
+for(const g in out){console.log('##',g);for(const x in out[g]){const o=out[g][x];console.log('  ',x.replace(/https:\/\/(www\.)?/,'').slice(0,75),o.status||o.error,o.words||'','JA:',Object.keys(o).filter(k=>o[k]===true).join(','),'| NEIN:',Object.keys(o).filter(k=>o[k]===false).join(','))}}

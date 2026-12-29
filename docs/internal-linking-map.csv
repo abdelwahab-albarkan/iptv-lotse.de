@@ -1,0 +1,691 @@
+﻿from_url,from_cluster,to_url,to_cluster,anchor_text,relation
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,kostenlosen Angeboten,cross cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/vergleich/satellit-oder-antenne/,vergleich,Vergleich der beiden,cross cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,Fernsehen im Wohnmobil,same cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,Deutsches Fernsehen im Ausland,same cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,Nebenkostenprivileg,same cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Kabelanschluss kündigen,same cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/dvb-i/,fernsehen-ohne-kabel,DVB-I,same cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/vergleich/iptv-oder-kabel/,vergleich,IPTV oder Kabel,cross cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,Smart-TV ohne Antennenanschluss,same cluster
+/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,/ratgeber/iptv-einrichten/,ratgeber,IPTV einrichten,cross cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/joyn/,anbieter,Joyn,same cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/rtl-plus/,anbieter,RTL+,same cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/pyur-tv/,anbieter,eigenen Seite,same cluster
+/iptv-anbieter-vergleich/,anbieter,/ratgeber/iptv-kosten/,ratgeber,Kostenrechner,cross cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/o2-tv/,anbieter,o2 TV,same cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/1und1-tv/,anbieter,1&1-Paket,same cluster
+/iptv-anbieter-vergleich/,anbieter,/technik/iptv-aufnehmen/,technik,IPTV aufnehmen,cross cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,same cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/waipu-tv/,anbieter,waipu.tv Perfect Plus,same cluster
+/iptv-anbieter-vergleich/,anbieter,/anbieter/magentatv-ohne-telekom/,anbieter,MagentaTV,same cluster
+/iptv-anbieter-vergleich/,anbieter,/ratgeber/tv-streaming-mit-netflix/,ratgeber,TV-Streaming mit Netflix,cross cluster
+/iptv-anbieter-vergleich/,anbieter,/recht/serioese-iptv-anbieter-erkennen/,recht,Seriöse IPTV-Anbieter erkennen,cross cluster
+/iptv-anbieter-vergleich/,anbieter,/vergleich/zattoo-oder-joyn/,vergleich,Zattoo oder Joyn,cross cluster
+/anbieter/1und1-tv/,anbieter,/anbieter/o2-tv/,anbieter,o2 TV,same cluster
+/anbieter/1und1-tv/,anbieter,/technik/iptv-bandbreite/,technik,Bandbreite für IPTV,cross cluster
+/anbieter/1und1-tv/,anbieter,/anbieter/tv-abo-kuendigen/,anbieter,TV-Streaming kündigen,same cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/das-erste-live/,sender,Das Erste,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/wdr-live/,sender,WDR,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/one-live/,sender,ONE,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/tagesschau24-live/,sender,tagesschau24,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/ard-alpha-live/,sender,ARD-alpha,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/zdf-live/,sender,ZDF,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/zdfneo-live/,sender,ZDFneo,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/zdfinfo-live/,sender,ZDFinfo,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/arte-live/,sender,ARTE,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/kika-live/,sender,KiKA,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,Deutsches Fernsehen im Ausland,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/wdr-live/,sender,WDR,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/ndr-live/,sender,NDR,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/mdr-live/,sender,MDR,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/br-live/,sender,BR,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/swr-live/,sender,SWR,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/rbb-live/,sender,rbb,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/hr-live/,sender,hr,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/sr-live/,sender,SR,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/sender/radio-bremen-live/,sender,Radio Bremen,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/ratgeber/iptv-untertitel/,ratgeber,Untertitel einstellen,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/technik/m3u-playlist-legal/,technik,M3U-Playlists mit deutschen Sendern,cross cluster
+/anbieter/ard-zdf-live/,anbieter,/recht/rundfunkbeitrag-internet-tv/,recht,Rundfunkbeitrag und Internetfernsehen,cross cluster
+/anbieter/hd-plus-ip-tv-stick/,anbieter,/geraete/tv-stick-ohne-vertrag/,geraete,Stick ohne Vertrag,cross cluster
+/anbieter/hd-plus-ip-tv-stick/,anbieter,/vergleich/iptv-oder-satellit/,vergleich,IPTV oder Satellit,cross cluster
+/anbieter/hd-plus-ip-tv-stick/,anbieter,/vergleich/waipu-tv-oder-hd-plus/,vergleich,waipu.tv oder HD+,cross cluster
+/anbieter/joyn/,anbieter,/sender/rtlzwei-live/,sender,RTLZWEI,cross cluster
+/anbieter/joyn/,anbieter,/sender/mtv-live/,sender,MTV,cross cluster
+/anbieter/joyn/,anbieter,/sender/hgtv-live/,sender,HGTV,cross cluster
+/anbieter/joyn/,anbieter,/sender/comedy-central-live/,sender,Comedy Central,cross cluster
+/anbieter/joyn/,anbieter,/sender/dmax-live/,sender,DMAX,cross cluster
+/anbieter/joyn/,anbieter,/sender/sat1-live/,sender,SAT.1,cross cluster
+/anbieter/joyn/,anbieter,/sender/kabel-eins-live/,sender,Kabel Eins,cross cluster
+/anbieter/joyn/,anbieter,/anbieter/rtl-plus/,anbieter,RTL+,same cluster
+/anbieter/joyn/,anbieter,/anbieter/zattoo-kosten/,anbieter,Zattoo Smart HD,same cluster
+/anbieter/joyn/,anbieter,/hilfe/joyn-funktioniert-nicht/,hilfe,Joyn funktioniert nicht,cross cluster
+/anbieter/joyn/,anbieter,/vergleich/zattoo-oder-joyn/,vergleich,Zattoo oder Joyn,cross cluster
+/anbieter/magentatv-ohne-telekom/,anbieter,/anbieter/magentatv-stick/,anbieter,MagentaTV Stick oder MagentaTV One,same cluster
+/anbieter/magentatv-ohne-telekom/,anbieter,/anbieter/tv-abo-kuendigen/,anbieter,kündigen,same cluster
+/anbieter/magentatv-ohne-telekom/,anbieter,/vergleich/satellit-oder-antenne/,vergleich,Antenne oder Satellit,cross cluster
+/anbieter/magentatv-ohne-telekom/,anbieter,/vergleich/waipu-tv-oder-magentatv/,vergleich,waipu.tv oder MagentaTV,cross cluster
+/anbieter/magentatv-stick/,anbieter,/hilfe/bild-ruckelt-50-hz/,hilfe,Bild ruckelt gleichmäßig,cross cluster
+/anbieter/magentatv-stick/,anbieter,/geraete/tv-stick-ohne-vertrag/,geraete,günstigere Sticks,cross cluster
+/anbieter/o2-tv/,anbieter,/ratgeber/tv-streaming-mit-netflix/,ratgeber,TV-Streaming mit Netflix,cross cluster
+/anbieter/o2-tv/,anbieter,/iptv-anbieter-vergleich/,anbieter,Vergleich,same cluster
+/anbieter/o2-tv/,anbieter,/anbieter/tv-abo-kuendigen/,anbieter,TV-Streaming kündigen,same cluster
+/anbieter/pyur-tv/,anbieter,/technik/iptv-aufnehmen/,technik,Dienst mit Cloud-Aufnahme,cross cluster
+/anbieter/pyur-tv/,anbieter,/iptv-anbieter-vergleich/,anbieter,Anbietervergleich,same cluster
+/anbieter/pyur-tv/,anbieter,/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,Nebenkostenprivileg,cross cluster
+/anbieter/pyur-tv/,anbieter,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Kabel-TV kündigen,cross cluster
+/anbieter/rtl-plus/,anbieter,/sender/rtl-live/,sender,RTL,cross cluster
+/anbieter/rtl-plus/,anbieter,/sender/vox-live/,sender,VOX,cross cluster
+/anbieter/rtl-plus/,anbieter,/anbieter/magentatv-ohne-telekom/,anbieter,MagentaTV ohne Telekom-Anschluss,same cluster
+/anbieter/rtl-plus/,anbieter,/ratgeber/fussball-kostenlos-live/,ratgeber,Fußball kostenlos live sehen,cross cluster
+/anbieter/tv-abo-kuendigen/,anbieter,/technik/iptv-aufnehmen/,technik,Aufnahmen,cross cluster
+/anbieter/tv-abo-kuendigen/,anbieter,/anbieter/waipu-tv-stick/,anbieter,Sticks,same cluster
+/anbieter/tv-abo-kuendigen/,anbieter,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Kabelanschluss kündigen,cross cluster
+/anbieter/vodafone-gigatv/,anbieter,/anbieter/magentatv-ohne-telekom/,anbieter,MagentaTV Smart,same cluster
+/anbieter/vodafone-gigatv/,anbieter,/fernsehen-ohne-kabel/alternative-vodafone-kabel/,fernsehen-ohne-kabel,Alternativen zu Vodafone Kabelfernsehen,cross cluster
+/anbieter/vodafone-gigatv/,anbieter,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,So beenden Sie den Kabelvertrag,cross cluster
+/anbieter/waipu-tv/,anbieter,/anbieter/zattoo-kosten/,anbieter,Zattoo Smart HD,same cluster
+/anbieter/waipu-tv/,anbieter,/ratgeber/tv-streaming-mit-netflix/,ratgeber,TV-Streaming mit Netflix,cross cluster
+/anbieter/waipu-tv/,anbieter,/anbieter/waipu-tv-stick/,anbieter,waipu.tv Stick,same cluster
+/anbieter/waipu-tv/,anbieter,/sender/disney-channel-live/,sender,Disney Channel,cross cluster
+/anbieter/waipu-tv/,anbieter,/vergleich/waipu-tv-oder-zattoo/,vergleich,waipu.tv oder Zattoo,cross cluster
+/anbieter/waipu-tv/,anbieter,/vergleich/waipu-tv-oder-hd-plus/,vergleich,waipu.tv oder HD+,cross cluster
+/anbieter/waipu-tv-stick/,anbieter,/geraete/tv-stick-ohne-vertrag/,geraete,TV-Sticks ohne Vertrag,cross cluster
+/anbieter/waipu-tv-stick/,anbieter,/anbieter/waipu-tv/,anbieter,Grenzen der Pakete,same cluster
+/anbieter/waipu-tv-stick/,anbieter,/hilfe/waipu-tv-stick-funktioniert-nicht/,hilfe,waipu.tv Stick funktioniert nicht,cross cluster
+/anbieter/waipu-tv-stick/,anbieter,/geraete/fire-tv-stick/,geraete,IPTV auf dem Fire TV Stick,cross cluster
+/anbieter/zattoo/,anbieter,/anbieter/joyn/,anbieter,Joyn,same cluster
+/anbieter/zattoo/,anbieter,/anbieter/ard-zdf-live/,anbieter,ARD Mediathek,same cluster
+/anbieter/zattoo/,anbieter,/sender/tele-5-live/,sender,TELE 5,cross cluster
+/anbieter/zattoo/,anbieter,/sender/welt-live/,sender,WELT,cross cluster
+/anbieter/zattoo/,anbieter,/sender/comedy-central-live/,sender,Comedy Central,cross cluster
+/anbieter/zattoo/,anbieter,/vergleich/zattoo-oder-joyn/,vergleich,Zattoo oder Joyn,cross cluster
+/anbieter/zattoo/,anbieter,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,same cluster
+/anbieter/zattoo/,anbieter,/hilfe/zattoo-funktioniert-nicht/,hilfe,Zattoo funktioniert nicht,cross cluster
+/anbieter/zattoo-kosten/,anbieter,/vergleich/internationale-sender-legal/,vergleich,Ausländische Sender legal sehen,cross cluster
+/anbieter/zattoo-kosten/,anbieter,/anbieter/tv-abo-kuendigen/,anbieter,TV-Streaming kündigen,same cluster
+/anbieter/zattoo-kosten/,anbieter,/vergleich/waipu-tv-oder-zattoo/,vergleich,waipu.tv oder Zattoo,cross cluster
+/fernsehen-ohne-kabel/alternative-vodafone-kabel/,fernsehen-ohne-kabel,/anbieter/vodafone-gigatv/,anbieter,Vodafone GigaTV,cross cluster
+/fernsehen-ohne-kabel/alternative-vodafone-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Kabelfernsehen richtig kündigen,same cluster
+/fernsehen-ohne-kabel/alternative-vodafone-kabel/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Zimmerantenne,same cluster
+/fernsehen-ohne-kabel/alternative-vodafone-kabel/,fernsehen-ohne-kabel,/iptv-anbieter-vergleich/,anbieter,Anbietervergleich,cross cluster
+/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,/anbieter/ard-zdf-live/,anbieter,ARD und ZDF live,cross cluster
+/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,/recht/streaming-eu-ausland-recht/,recht,Streaming im EU-Ausland,cross cluster
+/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,/recht/iptv-vpn/,recht,Was ein VPN beim Fernsehen bringt,cross cluster
+/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,Wohnmobil,same cluster
+/fernsehen-ohne-kabel/dvb-i/,fernsehen-ohne-kabel,/ratgeber/was-ist-iptv/,ratgeber,IPTV,cross cluster
+/fernsehen-ohne-kabel/dvb-i/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,Smart-TV ohne Antennenanschluss,same cluster
+/fernsehen-ohne-kabel/dvb-i/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,Fernsehen ohne Kabelanschluss,same cluster
+/fernsehen-ohne-kabel/dvb-i/,fernsehen-ohne-kabel,/vergleich/iptv-oder-kabel/,vergleich,IPTV oder Kabel,cross cluster
+/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,/hilfe/iptv-stoerung-heute/,hilfe,Störung,cross cluster
+/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,/vergleich/satellit-oder-antenne/,vergleich,Satellit oder Antenne,cross cluster
+/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,Fernsehen ohne Kabelanschluss,same cluster
+/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,Fernsehen im Wohnmobil,same cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/ratgeber/iptv-einrichten/,ratgeber,IPTV einrichten,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/geraete/tv-stick-ohne-vertrag/,geraete,Sticks im Überblick,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/anbieter/zattoo/,anbieter,Zattoo Free,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,Kostenlos über das Internet fernsehen,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/technik/iptv-4k/,technik,4K,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/technik/powerline-lan-wlan/,technik,"LAN, WLAN oder Powerline",cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,IPTV funktioniert im WLAN nicht,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/ratgeber/was-ist-iptv/,ratgeber,Was ist IPTV?,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/technik/sat-ip-server/,technik,SAT>IP,cross cluster
+/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,Smart-TV ohne Antennenanschluss,same cluster
+/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,Nebenkostenprivileg,same cluster
+/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,Fernsehen ohne Kabelanschluss,same cluster
+/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/alternative-vodafone-kabel/,fernsehen-ohne-kabel,Alternativen zu Vodafone Kabelfernsehen,same cluster
+/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,/anbieter/tv-abo-kuendigen/,anbieter,TV-Streaming kündigen,cross cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,/vergleich/iptv-oder-kabel/,vergleich,IPTV oder Kabel,cross cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,Fernsehen ohne Kabelanschluss,same cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/,fernsehen-ohne-kabel,Kabelfernsehen in der Eigentümergemeinschaft,same cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Eigenen Kabelvertrag beenden,same cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/,fernsehen-ohne-kabel,/technik/sat-ip-server/,technik,SAT>IP,cross cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,Nebenkostenprivileg,same cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,Fernsehen ohne Kabelanschluss,same cluster
+/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Kabel-TV-Vertrag kündigen,same cluster
+/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,/geraete/samsung-tv-plus/,geraete,Samsung TV Plus,cross cluster
+/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen mit Antenne,same cluster
+/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,/ratgeber/iptv-jugendschutz-pin/,ratgeber,Jugendschutz-PIN,cross cluster
+/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,Fernsehen über WLAN,same cluster
+/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/dvb-i/,fernsehen-ohne-kabel,DVB-I,same cluster
+/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,/ratgeber/internet-tv-senioren/,ratgeber,Internetfernsehen für ältere Menschen,cross cluster
+/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,/recht/rundfunkbeitrag-internet-tv/,recht,Rundfunkbeitrag und Internetfernsehen,cross cluster
+/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,/technik/iptv-datenverbrauch/,technik,Datenrechner,cross cluster
+/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,Deutsches Fernsehen im Ausland,same cluster
+/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,/vergleich/satellit-oder-antenne/,vergleich,Satellit oder Antenne,cross cluster
+/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen mit Antenne,same cluster
+/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,/recht/rundfunkbeitrag-internet-tv/,recht,Rundfunkbeitrag und Internetfernsehen,cross cluster
+/geraete/android-tv-google-tv/,geraete,/geraete/tivimate/,geraete,TiviMate,same cluster
+/geraete/android-tv-google-tv/,geraete,/technik/iptv-kodi-einrichten/,technik,Kodi,cross cluster
+/geraete/android-tv-google-tv/,geraete,/hilfe/bild-ruckelt-50-hz/,hilfe,Bild ruckelt gleichmäßig,cross cluster
+/geraete/android-tv-google-tv/,geraete,/geraete/iptv-box/,geraete,IPTV-Box,same cluster
+/geraete/android-tv-google-tv/,geraete,/anbieter/magentatv-stick/,anbieter,MagentaTV Stick,cross cluster
+/geraete/android-tv-google-tv/,geraete,/geraete/tv-stick-ohne-vertrag/,geraete,Streaming-Geräte ohne Bindung,same cluster
+/geraete/android-tv-google-tv/,geraete,/geraete/iptv-app-android/,geraete,IPTV-Apps für Android,same cluster
+/geraete/fire-tv-live-tv-einrichten/,geraete,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,Kostenlos über das Internet fernsehen,cross cluster
+/geraete/fire-tv-live-tv-einrichten/,geraete,/geraete/fire-tv-stick/,geraete,IPTV auf dem Fire TV Stick,same cluster
+/geraete/fire-tv-stick/,geraete,/geraete/fire-tv-vega-os/,geraete,Fire TV mit Vega OS,same cluster
+/geraete/fire-tv-stick/,geraete,/geraete/fire-tv-live-tv-einrichten/,geraete,Live-TV auf dem Fire TV Stick einrichten,same cluster
+/geraete/fire-tv-stick/,geraete,/hilfe/bild-ruckelt-50-hz/,hilfe,Bild ruckelt gleichmäßig,cross cluster
+/geraete/fire-tv-stick/,geraete,/hilfe/fire-tv-live-tv-geht-nicht/,hilfe,Live-TV auf dem Fire TV Stick geht nicht,cross cluster
+/geraete/fire-tv-vega-os/,geraete,/geraete/android-tv-google-tv/,geraete,Android TV oder Google TV,same cluster
+/geraete/fire-tv-vega-os/,geraete,/geraete/tv-stick-ohne-vertrag/,geraete,TV-Sticks ohne Vertrag,same cluster
+/geraete/iptv-app-android/,geraete,/technik/iptv-datenverbrauch/,technik,Datenrechner,cross cluster
+/geraete/iptv-app-android/,geraete,/geraete/iptv-player/,geraete,IPTV-Player,same cluster
+/geraete/iptv-app-android/,geraete,/vergleich/zattoo-oder-joyn/,vergleich,Zattoo oder Joyn,cross cluster
+/geraete/iptv-app-android/,geraete,/geraete/android-tv-google-tv/,geraete,Android TV und Google TV,same cluster
+/geraete/iptv-app-apple-tv/,geraete,/technik/m3u-playlist-legal/,technik,unbedenkliche Senderlisten,cross cluster
+/geraete/iptv-app-apple-tv/,geraete,/geraete/tv-stick-ohne-vertrag/,geraete,TV-Sticks,same cluster
+/geraete/iptv-app-apple-tv/,geraete,/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,TV-App wird nicht mehr unterstützt,cross cluster
+/geraete/iptv-app-lg-tv/,geraete,/geraete/iptv-player/,geraete,IPTV-Player,same cluster
+/geraete/iptv-app-lg-tv/,geraete,/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,TV-App wird nicht mehr unterstützt,cross cluster
+/geraete/iptv-app-lg-tv/,geraete,/geraete/lg-channels-deaktivieren/,geraete,LG Channels deaktivieren,same cluster
+/geraete/iptv-app-samsung-tv/,geraete,/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,nicht mehr unterstützt,cross cluster
+/geraete/iptv-app-samsung-tv/,geraete,/geraete/tv-stick-ohne-vertrag/,geraete,Streaming-Stick,same cluster
+/geraete/iptv-app-samsung-tv/,geraete,/geraete/samsung-tv-plus/,geraete,Samsung TV Plus,same cluster
+/geraete/iptv-box/,geraete,/recht/iptv-strafe/,recht,IPTV-Strafe: Was Nutzern droht,cross cluster
+/geraete/iptv-box/,geraete,/recht/illegales-iptv-risiken/,recht,Illegales IPTV: Risiken und erste Schritte,cross cluster
+/geraete/iptv-box/,geraete,/geraete/tv-stick-ohne-vertrag/,geraete,Stick,same cluster
+/geraete/iptv-box/,geraete,/geraete/iptv-receiver/,geraete,IPTV-Receiver,same cluster
+/geraete/iptv-box/,geraete,/geraete/android-tv-google-tv/,geraete,Android TV oder Google TV,same cluster
+/geraete/iptv-player/,geraete,/technik/iptv-vlc/,technik,IPTV mit VLC,cross cluster
+/geraete/iptv-player/,geraete,/technik/fritzbox-cable-tv-streaming/,technik,FRITZ!Box Cable,cross cluster
+/geraete/iptv-player/,geraete,/technik/sat-ip-server/,technik,SAT>IP-Server,cross cluster
+/geraete/iptv-player/,geraete,/technik/m3u-playlist-legal/,technik,M3U-Playlists mit deutschen Sendern,cross cluster
+/geraete/iptv-player/,geraete,/technik/iptv-epg/,technik,EPG für IPTV,cross cluster
+/geraete/iptv-player/,geraete,/recht/ist-iptv-legal/,recht,Ist IPTV legal?,cross cluster
+/geraete/iptv-player/,geraete,/geraete/iptv-smarters-pro/,geraete,IPTV Smarters Pro,same cluster
+/geraete/iptv-player-windows/,geraete,/hilfe/bild-ruckelt-50-hz/,hilfe,Bildrate prüfen,cross cluster
+/geraete/iptv-player-windows/,geraete,/technik/iptv-vlc/,technik,VLC,cross cluster
+/geraete/iptv-player-windows/,geraete,/technik/iptv-kodi-einrichten/,technik,IPTV in Kodi,cross cluster
+/geraete/iptv-player-windows/,geraete,/technik/iptv-aufnehmen-pc/,technik,Freie Streams am PC aufnehmen,cross cluster
+/geraete/iptv-receiver/,geraete,/technik/sat-ip-server/,technik,SAT>IP,cross cluster
+/geraete/iptv-receiver/,geraete,/technik/iptv-epg/,technik,EPG für IPTV,cross cluster
+/geraete/iptv-receiver/,geraete,/technik/iptv-aufnehmen/,technik,IPTV aufnehmen,cross cluster
+/geraete/iptv-receiver/,geraete,/geraete/iptv-box/,geraete,IPTV-Box,same cluster
+/geraete/iptv-smarters-pro/,geraete,/technik/m3u-oder-xtream-codes/,technik,Xtream Codes,cross cluster
+/geraete/iptv-smarters-pro/,geraete,/recht/serioese-iptv-anbieter-erkennen/,recht,Seriöse IPTV-Anbieter erkennen,cross cluster
+/geraete/iptv-smarters-pro/,geraete,/geraete/tivimate/,geraete,TiviMate,same cluster
+/geraete/iptv-smarters-pro/,geraete,/geraete/iptv-player/,geraete,IPTV-Player im Vergleich,same cluster
+/geraete/lg-channels-deaktivieren/,geraete,/technik/iptv-datenverbrauch/,technik,Datenverbrauch,cross cluster
+/geraete/lg-channels-deaktivieren/,geraete,/geraete/samsung-tv-plus/,geraete,Samsung TV Plus,same cluster
+/geraete/samsung-tv-plus/,geraete,/technik/iptv-datenverbrauch/,technik,Datenverbrauch,cross cluster
+/geraete/samsung-tv-plus/,geraete,/geraete/iptv-app-samsung-tv/,geraete,IPTV-Apps für Samsung-Fernseher,same cluster
+/geraete/samsung-tv-plus/,geraete,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,Kostenlos fernsehen,cross cluster
+/geraete/samsung-tv-plus/,geraete,/geraete/lg-channels-deaktivieren/,geraete,ausblenden,same cluster
+/geraete/tivimate/,geraete,/geraete/android-tv-google-tv/,geraete,Android TV oder Google TV,same cluster
+/geraete/tivimate/,geraete,/geraete/fire-tv-vega-os/,geraete,Fire TV mit Vega OS,same cluster
+/geraete/tivimate/,geraete,/technik/iptv-epg/,technik,EPG für IPTV,cross cluster
+/geraete/tivimate/,geraete,/geraete/iptv-player/,geraete,IPTV-Player,same cluster
+/geraete/tv-stick-ohne-vertrag/,geraete,/ratgeber/internet-tv-senioren/,ratgeber,Internetfernsehen für Senioren,cross cluster
+/geraete/tv-stick-ohne-vertrag/,geraete,/anbieter/magentatv-stick/,anbieter,MagentaTV Stick,cross cluster
+/geraete/tv-stick-ohne-vertrag/,geraete,/geraete/iptv-box/,geraete,IPTV-Box,same cluster
+/geraete/tv-stick-ohne-vertrag/,geraete,/geraete/fire-tv-vega-os/,geraete,Fire TV mit Vega OS,same cluster
+/geraete/tv-stick-ohne-vertrag/,geraete,/anbieter/hd-plus-ip-tv-stick/,anbieter,HD+ IP TV-Stick,cross cluster
+/hilfe/bild-ruckelt-50-hz/,hilfe,/hilfe/iptv-ruckelt/,hilfe,IPTV ruckelt,same cluster
+/hilfe/bild-ruckelt-50-hz/,hilfe,/hilfe/fire-tv-live-tv-geht-nicht/,hilfe,Live-TV auf Fire TV geht nicht,same cluster
+/hilfe/bild-ruckelt-50-hz/,hilfe,/geraete/android-tv-google-tv/,geraete,Android TV und Google TV,cross cluster
+/hilfe/bild-ruckelt-50-hz/,hilfe,/technik/iptv-kodi-einrichten/,technik,IPTV in Kodi,cross cluster
+/hilfe/bild-ruckelt-50-hz/,hilfe,/geraete/fire-tv-stick/,geraete,Fire TV Stick,cross cluster
+/hilfe/fire-tv-live-tv-geht-nicht/,hilfe,/geraete/fire-tv-live-tv-einrichten/,geraete,Live-TV auf dem Fire TV Stick einrichten,cross cluster
+/hilfe/fire-tv-live-tv-geht-nicht/,hilfe,/hilfe/bild-ruckelt-50-hz/,hilfe,Bild ruckelt gleichmäßig,same cluster
+/hilfe/fire-tv-live-tv-geht-nicht/,hilfe,/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,IPTV funktioniert im WLAN nicht,same cluster
+/hilfe/fire-tv-live-tv-geht-nicht/,hilfe,/geraete/fire-tv-vega-os/,geraete,Fire TV mit Vega OS,cross cluster
+/hilfe/fire-tv-live-tv-geht-nicht/,hilfe,/geraete/fire-tv-stick/,geraete,IPTV auf dem Fire TV Stick,cross cluster
+/hilfe/iptv-fritzbox-einstellungen/,hilfe,/technik/powerline-lan-wlan/,technik,"LAN, WLAN oder Powerline",cross cluster
+/hilfe/iptv-fritzbox-einstellungen/,hilfe,/hilfe/iptv-ruckelt/,hilfe,woanders,same cluster
+/hilfe/iptv-fritzbox-einstellungen/,hilfe,/technik/fritzbox-cable-tv-streaming/,technik,Kabelfernsehen mit der FRITZ!Box streamen,cross cluster
+/hilfe/iptv-fritzbox-einstellungen/,hilfe,/technik/igmp-snooping-switch/,technik,IGMP-Snooping,cross cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/hilfe/iptv-stoerung-heute/,hilfe,IPTV-Störung heute,same cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/hilfe/waipu-tv-funktioniert-nicht/,hilfe,waipu.tv,same cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/hilfe/zattoo-funktioniert-nicht/,hilfe,Zattoo,same cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/hilfe/joyn-funktioniert-nicht/,hilfe,Joyn,same cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/technik/iptv-vlc/,technik,IPTV mit VLC,cross cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/recht/illegales-iptv-risiken/,recht,Illegales IPTV: Risiken und erste Schritte,cross cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/hilfe/iptv-ruckelt/,hilfe,IPTV ruckelt,same cluster
+/hilfe/iptv-funktioniert-nicht/,hilfe,/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,IPTV funktioniert im WLAN nicht,same cluster
+/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,/technik/powerline-lan-wlan/,technik,"LAN, WLAN oder Powerline",cross cluster
+/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,/recht/iptv-vpn/,recht,VPN beim Streaming,cross cluster
+/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,/hilfe/iptv-fritzbox-einstellungen/,hilfe,FRITZ!Box für IPTV einstellen,same cluster
+/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,/technik/igmp-snooping-switch/,technik,IGMP-Snooping,cross cluster
+/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,/hilfe/iptv-ruckelt/,hilfe,stockende Livestreams,same cluster
+/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,/technik/iptv-datenverbrauch/,technik,Datenvolumen,cross cluster
+/hilfe/iptv-ruckelt/,hilfe,/technik/igmp-snooping-switch/,technik,Switch und Router prüfen,cross cluster
+/hilfe/iptv-ruckelt/,hilfe,/hilfe/bild-ruckelt-50-hz/,hilfe,Auf 50 Hz umstellen,same cluster
+/hilfe/iptv-ruckelt/,hilfe,/technik/powerline-lan-wlan/,technik,"LAN, WLAN oder Powerline",cross cluster
+/hilfe/iptv-ruckelt/,hilfe,/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,IPTV funktioniert im WLAN nicht,same cluster
+/hilfe/iptv-ruckelt/,hilfe,/technik/iptv-bandbreite/,technik,Bandbreitenrechner,cross cluster
+/hilfe/iptv-ruckelt/,hilfe,/hilfe/iptv-fritzbox-einstellungen/,hilfe,FRITZ!Box-Einstellungen,same cluster
+/hilfe/iptv-stoerung-heute/,hilfe,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Zimmerantenne,cross cluster
+/hilfe/iptv-stoerung-heute/,hilfe,/hilfe/iptv-funktioniert-nicht/,hilfe,IPTV funktioniert nicht,same cluster
+/hilfe/iptv-stoerung-heute/,hilfe,/hilfe/waipu-tv-funktioniert-nicht/,hilfe,eigene Fehlerseite,same cluster
+/hilfe/iptv-stoerung-heute/,hilfe,/hilfe/iptv-ruckelt/,hilfe,IPTV ruckelt,same cluster
+/hilfe/joyn-funktioniert-nicht/,hilfe,/anbieter/joyn/,anbieter,Joyn+,cross cluster
+/hilfe/joyn-funktioniert-nicht/,hilfe,/hilfe/iptv-ruckelt/,hilfe,Diagnose bei Rucklern,same cluster
+/hilfe/joyn-funktioniert-nicht/,hilfe,/anbieter/ard-zdf-live/,anbieter,Mediatheken,cross cluster
+/hilfe/joyn-funktioniert-nicht/,hilfe,/vergleich/zattoo-oder-joyn/,vergleich,Zattoo oder Joyn,cross cluster
+/hilfe/joyn-funktioniert-nicht/,hilfe,/hilfe/iptv-stoerung-heute/,hilfe,IPTV-Störung heute,same cluster
+/hilfe/joyn-funktioniert-nicht/,hilfe,/recht/iptv-vpn/,recht,VPN für IPTV,cross cluster
+/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,/geraete/iptv-app-samsung-tv/,geraete,Samsung,cross cluster
+/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,/geraete/iptv-app-lg-tv/,geraete,LG,cross cluster
+/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,/geraete/tv-stick-ohne-vertrag/,geraete,Geräte ohne Vertragsbindung,cross cluster
+/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,/hilfe/zattoo-funktioniert-nicht/,hilfe,Zattoo funktioniert nicht,same cluster
+/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,/geraete/iptv-app-apple-tv/,geraete,IPTV-Apps für Apple TV,cross cluster
+/hilfe/waipu-tv-funktioniert-nicht/,hilfe,/hilfe/iptv-ruckelt/,hilfe,Anleitung gegen Ruckeln,same cluster
+/hilfe/waipu-tv-funktioniert-nicht/,hilfe,/hilfe/iptv-stoerung-heute/,hilfe,IPTV-Störung heute,same cluster
+/hilfe/waipu-tv-funktioniert-nicht/,hilfe,/hilfe/waipu-tv-stick-funktioniert-nicht/,hilfe,waipu.tv Stick funktioniert nicht,same cluster
+/hilfe/waipu-tv-funktioniert-nicht/,hilfe,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/hilfe/waipu-tv-stick-funktioniert-nicht/,hilfe,/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,IPTV funktioniert im WLAN nicht,same cluster
+/hilfe/waipu-tv-stick-funktioniert-nicht/,hilfe,/hilfe/waipu-tv-funktioniert-nicht/,hilfe,waipu.tv funktioniert nicht,same cluster
+/hilfe/waipu-tv-stick-funktioniert-nicht/,hilfe,/geraete/tv-stick-ohne-vertrag/,geraete,TV-Sticks ohne Vertrag,cross cluster
+/hilfe/waipu-tv-stick-funktioniert-nicht/,hilfe,/anbieter/waipu-tv-stick/,anbieter,waipu.tv Stick,cross cluster
+/hilfe/zattoo-funktioniert-nicht/,hilfe,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,cross cluster
+/hilfe/zattoo-funktioniert-nicht/,hilfe,/hilfe/tv-app-nicht-mehr-unterstuetzt/,hilfe,TV-App wird nicht mehr unterstützt,same cluster
+/hilfe/zattoo-funktioniert-nicht/,hilfe,/hilfe/iptv-ruckelt/,hilfe,Test mit dem Netzwerkkabel,same cluster
+/hilfe/zattoo-funktioniert-nicht/,hilfe,/recht/iptv-vpn/,recht,VPN beim Fernsehen,cross cluster
+/hilfe/zattoo-funktioniert-nicht/,hilfe,/anbieter/zattoo/,anbieter,Zattoo,cross cluster
+/ratgeber/bundesliga-streamen/,ratgeber,/ratgeber/fussball-kostenlos-live/,ratgeber,Fußball kostenlos live sehen,same cluster
+/ratgeber/bundesliga-streamen/,ratgeber,/technik/iptv-verzoegerung/,technik,IPTV-Verzögerung,cross cluster
+/ratgeber/bundesliga-streamen/,ratgeber,/recht/illegales-iptv-risiken/,recht,Illegales IPTV: Risiken,cross cluster
+/ratgeber/bundesliga-streamen/,ratgeber,/recht/streaming-eu-ausland-recht/,recht,Streaming im EU-Ausland,cross cluster
+/ratgeber/fussball-kostenlos-live/,ratgeber,/anbieter/rtl-plus/,anbieter,RTL+ Premium,cross cluster
+/ratgeber/fussball-kostenlos-live/,ratgeber,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen mit Antenne,cross cluster
+/ratgeber/fussball-kostenlos-live/,ratgeber,/sender/sport1-live/,sender,SPORT1,cross cluster
+/ratgeber/fussball-kostenlos-live/,ratgeber,/sender/eurosport-1-live/,sender,Eurosport 1,cross cluster
+/ratgeber/fussball-kostenlos-live/,ratgeber,/ratgeber/bundesliga-streamen/,ratgeber,Bundesliga streamen,same cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen mit Antenne,cross cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/anbieter/waipu-tv-stick/,anbieter,Seite zum waipu.tv Stick,cross cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/ratgeber/iptv-jugendschutz-pin/,ratgeber,Jugendschutz und PIN,same cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/ratgeber/iptv-untertitel/,ratgeber,Untertitel,same cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/sender/sat1-gold-live/,sender,SAT.1 Gold,cross cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/sender/bibel-tv-live/,sender,Bibel TV,cross cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/sender/qvc-live/,sender,QVC,cross cluster
+/ratgeber/internet-tv-senioren/,ratgeber,/sender/hse-live/,sender,HSE,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/technik/iptv-bandbreite/,technik,Bandbreitenrechner,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/geraete/tv-stick-ohne-vertrag/,geraete,Stick ohne Vertrag,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/geraete/iptv-app-samsung-tv/,geraete,Samsung,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/geraete/iptv-app-lg-tv/,geraete,LG,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Kabelvertrag kündigen,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/technik/powerline-lan-wlan/,technik,Powerline oder Mesh,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/ratgeber/iptv-jugendschutz-pin/,ratgeber,Jugendschutz und PIN,same cluster
+/ratgeber/iptv-einrichten/,ratgeber,/geraete/iptv-player/,geraete,IPTV-Player,cross cluster
+/ratgeber/iptv-einrichten/,ratgeber,/anbieter/zattoo-kosten/,anbieter,Zattoo,cross cluster
+/ratgeber/iptv-jugendschutz-pin/,ratgeber,/geraete/tivimate/,geraete,Seite zu TiviMate,cross cluster
+/ratgeber/iptv-jugendschutz-pin/,ratgeber,/anbieter/ard-zdf-live/,anbieter,Mediatheken,cross cluster
+/ratgeber/iptv-jugendschutz-pin/,ratgeber,/technik/iptv-kodi-einrichten/,technik,Kodi,cross cluster
+/ratgeber/iptv-jugendschutz-pin/,ratgeber,/sender/kika-live/,sender,KiKA,cross cluster
+/ratgeber/iptv-kosten/,ratgeber,/vergleich/iptv-oder-kabel/,vergleich,IPTV oder Kabelfernsehen,cross cluster
+/ratgeber/iptv-kosten/,ratgeber,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,kostenlose Angebote,same cluster
+/ratgeber/iptv-kosten/,ratgeber,/technik/iptv-datenverbrauch/,technik,Datenverbrauch,cross cluster
+/ratgeber/iptv-untertitel/,ratgeber,/sender/arte-live/,sender,ARTE,cross cluster
+/ratgeber/iptv-untertitel/,ratgeber,/anbieter/ard-zdf-live/,anbieter,"ARD, ZDF und Dritte live im Internet",cross cluster
+/ratgeber/iptv-untertitel/,ratgeber,/technik/iptv-vlc/,technik,VLC,cross cluster
+/ratgeber/iptv-untertitel/,ratgeber,/technik/iptv-kodi-einrichten/,technik,IPTV in Kodi,cross cluster
+/ratgeber/kostenlos-fernsehen-internet/,ratgeber,/anbieter/rtl-plus/,anbieter,RTL+,cross cluster
+/ratgeber/kostenlos-fernsehen-internet/,ratgeber,/anbieter/zattoo/,anbieter,Zattoo Free,cross cluster
+/ratgeber/kostenlos-fernsehen-internet/,ratgeber,/technik/m3u-playlist-legal/,technik,legale M3U-Listen,cross cluster
+/ratgeber/kostenlos-fernsehen-internet/,ratgeber,/iptv-anbieter-vergleich/,anbieter,Anbietervergleich,cross cluster
+/ratgeber/kostenlos-fernsehen-internet/,ratgeber,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen ohne Kabel und Internet,cross cluster
+/ratgeber/kostenlos-fernsehen-internet/,ratgeber,/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,Deutsches Fernsehen im Ausland,cross cluster
+/ratgeber/kostenlos-fernsehen-internet/,ratgeber,/recht/rundfunkbeitrag-internet-tv/,recht,Rundfunkbeitrag und Internetfernsehen,cross cluster
+/ratgeber/tv-streaming-mit-netflix/,ratgeber,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,kostenloses Fernsehen,same cluster
+/ratgeber/tv-streaming-mit-netflix/,ratgeber,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/ratgeber/was-ist-iptv/,ratgeber,/hilfe/iptv-ruckelt/,hilfe,stockt es,cross cluster
+/ratgeber/was-ist-iptv/,ratgeber,/technik/igmp-snooping-switch/,technik,Router und Switch,cross cluster
+/ratgeber/was-ist-iptv/,ratgeber,/technik/iptv-bandbreite/,technik,Rechner,cross cluster
+/ratgeber/was-ist-iptv/,ratgeber,/geraete/tv-stick-ohne-vertrag/,geraete,Streaming-Stick,cross cluster
+/ratgeber/was-ist-iptv/,ratgeber,/ratgeber/iptv-einrichten/,ratgeber,Einrichtung in sechs Schritten,same cluster
+/ratgeber/was-ist-iptv/,ratgeber,/recht/ist-iptv-legal/,recht,Ist IPTV legal in Deutschland?,cross cluster
+/ratgeber/was-ist-iptv/,ratgeber,/iptv-anbieter-vergleich/,anbieter,Vergleich der Anbieter,cross cluster
+/recht/illegales-iptv-risiken/,recht,/recht/iptv-strafe/,recht,IPTV-Strafe,same cluster
+/recht/illegales-iptv-risiken/,recht,/recht/iptv-nachverfolgen/,recht,Kann IPTV nachverfolgt werden?,same cluster
+/recht/illegales-iptv-risiken/,recht,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,Kostenlos über das Internet fernsehen,cross cluster
+/recht/illegales-iptv-risiken/,recht,/vergleich/tuerkische-sender-legal/,vergleich,türkische Sender,cross cluster
+/recht/illegales-iptv-risiken/,recht,/vergleich/internationale-sender-legal/,vergleich,weitere Programme aus dem Ausland,cross cluster
+/recht/illegales-iptv-risiken/,recht,/recht/serioese-iptv-anbieter-erkennen/,recht,Prüfliste für Anbieter,same cluster
+/recht/illegales-iptv-risiken/,recht,/geraete/iptv-box/,geraete,IPTV-Box,cross cluster
+/recht/iptv-nachverfolgen/,recht,/anbieter/ard-zdf-live/,anbieter,Livestreams von ARD und ZDF,cross cluster
+/recht/iptv-nachverfolgen/,recht,/recht/iptv-strafe/,recht,IPTV-Strafe,same cluster
+/recht/iptv-nachverfolgen/,recht,/recht/iptv-vpn/,recht,VPN für IPTV,same cluster
+/recht/iptv-nachverfolgen/,recht,/recht/illegales-iptv-risiken/,recht,Illegales IPTV: Risiken und erste Schritte,same cluster
+/recht/iptv-nachverfolgen/,recht,/recht/ist-iptv-legal/,recht,Ist IPTV legal?,same cluster
+/recht/iptv-strafe/,recht,/recht/iptv-nachverfolgen/,recht,Kann IPTV nachverfolgt werden?,same cluster
+/recht/iptv-strafe/,recht,/recht/illegales-iptv-risiken/,recht,Illegales IPTV: Risiken und erste Schritte,same cluster
+/recht/iptv-strafe/,recht,/recht/serioese-iptv-anbieter-erkennen/,recht,Checkliste,same cluster
+/recht/iptv-strafe/,recht,/recht/ist-iptv-legal/,recht,Ist IPTV legal?,same cluster
+/recht/iptv-vpn/,recht,/hilfe/zattoo-funktioniert-nicht/,hilfe,Zattoo funktioniert nicht,cross cluster
+/recht/iptv-vpn/,recht,/recht/streaming-eu-ausland-recht/,recht,Streaming im EU-Ausland,same cluster
+/recht/iptv-vpn/,recht,/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,Deutsches Fernsehen im Ausland,cross cluster
+/recht/iptv-vpn/,recht,/recht/ist-iptv-legal/,recht,Ist IPTV legal?,same cluster
+/recht/iptv-vpn/,recht,/hilfe/iptv-ruckelt/,hilfe,Schritte gegen Ruckeln,cross cluster
+/recht/ist-iptv-legal/,recht,/ratgeber/was-ist-iptv/,ratgeber,IPTV,cross cluster
+/recht/ist-iptv-legal/,recht,/recht/iptv-strafe/,recht,IPTV-Strafe,same cluster
+/recht/ist-iptv-legal/,recht,/recht/serioese-iptv-anbieter-erkennen/,recht,Prüfliste für Anbieter,same cluster
+/recht/ist-iptv-legal/,recht,/recht/iptv-vpn/,recht,VPN für IPTV,same cluster
+/recht/ist-iptv-legal/,recht,/geraete/iptv-box/,geraete,IPTV-Box,cross cluster
+/recht/ist-iptv-legal/,recht,/iptv-anbieter-vergleich/,anbieter,Anbietervergleich,cross cluster
+/recht/rundfunkbeitrag-internet-tv/,recht,/anbieter/ard-zdf-live/,anbieter,ARD und ZDF live,cross cluster
+/recht/rundfunkbeitrag-internet-tv/,recht,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,Kostenlos über das Internet fernsehen,cross cluster
+/recht/rundfunkbeitrag-internet-tv/,recht,/ratgeber/iptv-kosten/,ratgeber,Kostenrechner,cross cluster
+/recht/rundfunkbeitrag-internet-tv/,recht,/fernsehen-ohne-kabel/,fernsehen-ohne-kabel,Fernsehen ohne Kabelanschluss,cross cluster
+/recht/serioese-iptv-anbieter-erkennen/,recht,/technik/m3u-oder-xtream-codes/,technik,"Serveradresse, Benutzername und Passwort",cross cluster
+/recht/serioese-iptv-anbieter-erkennen/,recht,/iptv-anbieter-vergleich/,anbieter,Anbietervergleich,cross cluster
+/recht/serioese-iptv-anbieter-erkennen/,recht,/recht/illegales-iptv-risiken/,recht,Illegales IPTV: Risiken und erste Schritte,same cluster
+/recht/serioese-iptv-anbieter-erkennen/,recht,/geraete/iptv-box/,geraete,IPTV-Box,cross cluster
+/recht/streaming-eu-ausland-recht/,recht,/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,Deutsches Fernsehen im Ausland,cross cluster
+/recht/streaming-eu-ausland-recht/,recht,/recht/iptv-vpn/,recht,VPN für IPTV,same cluster
+/recht/streaming-eu-ausland-recht/,recht,/ratgeber/bundesliga-streamen/,ratgeber,Bundesliga streamen,cross cluster
+/recht/streaming-eu-ausland-recht/,recht,/anbieter/waipu-tv/,anbieter,Anbieterseite,cross cluster
+/sender/3sat-live/,sender,/sender/kika-live/,sender,KiKA,same cluster
+/sender/3sat-live/,sender,/sender/arte-live/,sender,ARTE,same cluster
+/sender/anixe-live/,sender,/anbieter/zattoo/,anbieter,Zattoo,cross cluster
+/sender/anixe-live/,sender,/sender/df1-live/,sender,DF1,same cluster
+/sender/anixe-live/,sender,/sender/tele-5-live/,sender,TELE 5,same cluster
+/sender/ard-alpha-live/,sender,/technik/iptv-bandbreite/,technik,Bandbreite für IPTV,cross cluster
+/sender/ard-alpha-live/,sender,/sender/br-live/,sender,BR Fernsehen,same cluster
+/sender/ard-alpha-live/,sender,/sender/3sat-live/,sender,3sat,same cluster
+/sender/arte-live/,sender,/ratgeber/iptv-untertitel/,ratgeber,Untertitel einstellen,cross cluster
+/sender/arte-live/,sender,/sender/3sat-live/,sender,3sat,same cluster
+/sender/arte-live/,sender,/sender/das-erste-live/,sender,Das Erste,same cluster
+/sender/bibel-tv-live/,sender,/sender/zdf-live/,sender,ZDF,same cluster
+/sender/bibel-tv-live/,sender,/ratgeber/internet-tv-senioren/,ratgeber,Internetfernsehen für ältere Menschen,cross cluster
+/sender/br-live/,sender,/sender/ard-alpha-live/,sender,ARD-alpha,same cluster
+/sender/br-live/,sender,/sender/swr-live/,sender,SWR,same cluster
+/sender/comedy-central-live/,sender,/sender/mtv-live/,sender,MTV,same cluster
+/sender/comedy-central-live/,sender,/sender/deluxe-music-live/,sender,DELUXE MUSIC,same cluster
+/sender/comedy-central-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/comedy-central-live/,sender,/sender/sixx-live/,sender,sixx,same cluster
+/sender/das-erste-live/,sender,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen mit Antenne,cross cluster
+/sender/das-erste-live/,sender,/anbieter/ard-zdf-live/,anbieter,ARD und ZDF live,cross cluster
+/sender/das-erste-live/,sender,/sender/tagesschau24-live/,sender,tagesschau24,same cluster
+/sender/das-erste-live/,sender,/sender/zdf-live/,sender,ZDF,same cluster
+/sender/deluxe-music-live/,sender,/anbieter/zattoo/,anbieter,Zattoo,cross cluster
+/sender/deluxe-music-live/,sender,/technik/iptv-4k/,technik,4K bei IPTV,cross cluster
+/sender/deluxe-music-live/,sender,/sender/mtv-live/,sender,MTV,same cluster
+/sender/df1-live/,sender,/sender/ric-live/,sender,RiC,same cluster
+/sender/df1-live/,sender,/sender/servus-tv-live/,sender,ServusTV,same cluster
+/sender/df1-live/,sender,/sender/sport1-live/,sender,SPORT1,same cluster
+/sender/disney-channel-live/,sender,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/sender/disney-channel-live/,sender,/sender/kika-live/,sender,KiKA,same cluster
+/sender/disney-channel-live/,sender,/sender/nickelodeon-live/,sender,Nickelodeon,same cluster
+/sender/dmax-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/dmax-live/,sender,/sender/motorvision-live/,sender,Motorvision,same cluster
+/sender/dmax-live/,sender,/sender/tlc-live/,sender,TLC,same cluster
+/sender/dmax-live/,sender,/sender/tele-5-live/,sender,TELE 5,same cluster
+/sender/dokusat-live/,sender,/sender/zdfinfo-live/,sender,ZDFinfo,same cluster
+/sender/dokusat-live/,sender,/sender/n24-doku-live/,sender,N24 Doku,same cluster
+/sender/dokusat-live/,sender,/sender/welt-der-wunder-live/,sender,Welt der Wunder,same cluster
+/sender/dokusat-live/,sender,/anbieter/zattoo/,anbieter,Zattoo,cross cluster
+/sender/euronews-live/,sender,/anbieter/zattoo/,anbieter,Zattoo,cross cluster
+/sender/euronews-live/,sender,/sender/tagesschau24-live/,sender,tagesschau24,same cluster
+/sender/euronews-live/,sender,/vergleich/internationale-sender-legal/,vergleich,Internationale Sender legal sehen,cross cluster
+/sender/eurosport-1-live/,sender,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/sender/eurosport-1-live/,sender,/sender/motorvision-live/,sender,Motorvision,same cluster
+/sender/eurosport-1-live/,sender,/sender/sport1-live/,sender,SPORT1,same cluster
+/sender/hgtv-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/hgtv-live/,sender,/sender/tlc-live/,sender,TLC,same cluster
+/sender/hgtv-live/,sender,/sender/dmax-live/,sender,DMAX,same cluster
+/sender/hr-live/,sender,/technik/iptv-bandbreite/,technik,Bandbreite für IPTV,cross cluster
+/sender/hr-live/,sender,/sender/swr-live/,sender,SWR,same cluster
+/sender/hr-live/,sender,/sender/mdr-live/,sender,MDR,same cluster
+/sender/hse-live/,sender,/sender/qvc-live/,sender,QVC,same cluster
+/sender/hse-live/,sender,/sender/anixe-live/,sender,ANIXE,same cluster
+/sender/kabel-eins-doku-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/kabel-eins-doku-live/,sender,/sender/zdfinfo-live/,sender,ZDFinfo,same cluster
+/sender/kabel-eins-doku-live/,sender,/sender/n24-doku-live/,sender,N24 Doku,same cluster
+/sender/kabel-eins-doku-live/,sender,/sender/kabel-eins-live/,sender,Kabel Eins,same cluster
+/sender/kabel-eins-live/,sender,/vergleich/iptv-oder-satellit/,vergleich,IPTV oder Satellit,cross cluster
+/sender/kabel-eins-live/,sender,/sender/kabel-eins-doku-live/,sender,Kabel Eins Doku,same cluster
+/sender/kabel-eins-live/,sender,/anbieter/joyn/,anbieter,Joyn+,cross cluster
+/sender/kabel-eins-live/,sender,/sender/prosieben-live/,sender,ProSieben,same cluster
+/sender/kabel-eins-live/,sender,/sender/sixx-live/,sender,sixx,same cluster
+/sender/kabel-eins-live/,sender,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/sender/kika-live/,sender,/geraete/samsung-tv-plus/,geraete,Samsung TV Plus,cross cluster
+/sender/kika-live/,sender,/ratgeber/iptv-jugendschutz-pin/,ratgeber,Jugendschutz und PIN,cross cluster
+/sender/kika-live/,sender,/sender/super-rtl-live/,sender,Super RTL,same cluster
+/sender/kika-live/,sender,/sender/toggo-plus-live/,sender,Toggo plus,same cluster
+/sender/kika-live/,sender,/sender/zdf-live/,sender,ZDF,same cluster
+/sender/mdr-live/,sender,/sender/hr-live/,sender,hr-fernsehen,same cluster
+/sender/mdr-live/,sender,/sender/rbb-live/,sender,rbb,same cluster
+/sender/motorvision-live/,sender,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/sender/motorvision-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/motorvision-live/,sender,/sender/sport1-live/,sender,SPORT1,same cluster
+/sender/motorvision-live/,sender,/sender/eurosport-1-live/,sender,Eurosport 1,same cluster
+/sender/motorvision-live/,sender,/sender/dmax-live/,sender,DMAX,same cluster
+/sender/mtv-live/,sender,/sender/comedy-central-live/,sender,Comedy Central,same cluster
+/sender/mtv-live/,sender,/sender/nickelodeon-live/,sender,Nickelodeon,same cluster
+/sender/mtv-live/,sender,/sender/deluxe-music-live/,sender,DELUXE MUSIC,same cluster
+/sender/mtv-live/,sender,/anbieter/zattoo/,anbieter,Zattoo,cross cluster
+/sender/n24-doku-live/,sender,/sender/welt-live/,sender,WELT,same cluster
+/sender/n24-doku-live/,sender,/sender/kabel-eins-doku-live/,sender,Kabel Eins Doku,same cluster
+/sender/n24-doku-live/,sender,/sender/dokusat-live/,sender,DOKUSAT,same cluster
+/sender/n24-doku-live/,sender,/sender/welt-der-wunder-live/,sender,Welt der Wunder,same cluster
+/sender/ndr-live/,sender,/sender/radio-bremen-live/,sender,Radio Bremen TV,same cluster
+/sender/ndr-live/,sender,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Antenne,cross cluster
+/sender/ndr-live/,sender,/sender/phoenix-live/,sender,phoenix,same cluster
+/sender/ndr-live/,sender,/sender/wdr-live/,sender,WDR,same cluster
+/sender/nickelodeon-live/,sender,/sender/kika-live/,sender,KiKA,same cluster
+/sender/nickelodeon-live/,sender,/sender/ric-live/,sender,RiC,same cluster
+/sender/nickelodeon-live/,sender,/ratgeber/iptv-jugendschutz-pin/,ratgeber,Jugendschutz und PIN,cross cluster
+/sender/nickelodeon-live/,sender,/sender/super-rtl-live/,sender,Super RTL,same cluster
+/sender/nitro-live/,sender,/sender/rtl-live/,sender,RTL,same cluster
+/sender/nitro-live/,sender,/ratgeber/bundesliga-streamen/,ratgeber,Bundesliga streamen,cross cluster
+/sender/nitro-live/,sender,/sender/prosieben-maxx-live/,sender,ProSieben MAXX,same cluster
+/sender/nitro-live/,sender,/sender/super-rtl-live/,sender,Super RTL,same cluster
+/sender/ntv-live/,sender,/sender/welt-live/,sender,WELT,same cluster
+/sender/ntv-live/,sender,/anbieter/rtl-plus/,anbieter,RTL+,cross cluster
+/sender/ntv-live/,sender,/sender/rtl-live/,sender,RTL,same cluster
+/sender/one-live/,sender,/sender/zdfneo-live/,sender,ZDFneo,same cluster
+/sender/one-live/,sender,/sender/tagesschau24-live/,sender,tagesschau24,same cluster
+/sender/phoenix-live/,sender,/sender/tagesschau24-live/,sender,tagesschau24,same cluster
+/sender/phoenix-live/,sender,/sender/br-live/,sender,BR Fernsehen,same cluster
+/sender/phoenix-live/,sender,/sender/zdfinfo-live/,sender,ZDFinfo,same cluster
+/sender/prosieben-live/,sender,/hilfe/joyn-funktioniert-nicht/,hilfe,Joyn funktioniert nicht,cross cluster
+/sender/prosieben-live/,sender,/sender/prosieben-maxx-live/,sender,ProSieben MAXX,same cluster
+/sender/prosieben-live/,sender,/sender/sat1-live/,sender,SAT.1,same cluster
+/sender/prosieben-live/,sender,/sender/kabel-eins-live/,sender,Kabel Eins,same cluster
+/sender/prosieben-maxx-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/prosieben-maxx-live/,sender,/sender/prosieben-live/,sender,ProSieben,same cluster
+/sender/prosieben-maxx-live/,sender,/sender/dmax-live/,sender,DMAX,same cluster
+/sender/qvc-live/,sender,/ratgeber/internet-tv-senioren/,ratgeber,Internetfernsehen für ältere Menschen,cross cluster
+/sender/qvc-live/,sender,/sender/hse-live/,sender,HSE,same cluster
+/sender/radio-bremen-live/,sender,/sender/ndr-live/,sender,NDR,same cluster
+/sender/radio-bremen-live/,sender,/technik/iptv-epg/,technik,EPG für IPTV,cross cluster
+/sender/rbb-live/,sender,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen mit Antenne,cross cluster
+/sender/rbb-live/,sender,/sender/mdr-live/,sender,MDR,same cluster
+/sender/rbb-live/,sender,/sender/phoenix-live/,sender,phoenix,same cluster
+/sender/ric-live/,sender,/sender/kika-live/,sender,KiKA,same cluster
+/sender/ric-live/,sender,/sender/nickelodeon-live/,sender,Nickelodeon,same cluster
+/sender/ric-live/,sender,/sender/toggo-plus-live/,sender,TOGGO plus,same cluster
+/sender/ric-live/,sender,/sender/disney-channel-live/,sender,Disney Channel,same cluster
+/sender/ric-live/,sender,/sender/df1-live/,sender,DF1,same cluster
+/sender/ric-live/,sender,/ratgeber/iptv-jugendschutz-pin/,ratgeber,Jugendschutz und PIN,cross cluster
+/sender/rtl-live/,sender,/anbieter/rtl-plus/,anbieter,RTL+,cross cluster
+/sender/rtl-live/,sender,/sender/ntv-live/,sender,ntv,same cluster
+/sender/rtl-live/,sender,/sender/nitro-live/,sender,NITRO,same cluster
+/sender/rtl-live/,sender,/sender/vox-live/,sender,VOX,same cluster
+/sender/rtl-live/,sender,/sender/super-rtl-live/,sender,Super RTL,same cluster
+/sender/rtl-live/,sender,/sender/rtlzwei-live/,sender,RTLZWEI,same cluster
+/sender/rtlup-live/,sender,/anbieter/rtl-plus/,anbieter,RTL+,cross cluster
+/sender/rtlup-live/,sender,/sender/rtl-live/,sender,RTL,same cluster
+/sender/rtlup-live/,sender,/sender/sat1-gold-live/,sender,SAT.1 Gold,same cluster
+/sender/rtlup-live/,sender,/sender/voxup-live/,sender,VOXup,same cluster
+/sender/rtlzwei-live/,sender,/anbieter/rtl-plus/,anbieter,RTL+,cross cluster
+/sender/rtlzwei-live/,sender,/sender/rtl-live/,sender,RTL,same cluster
+/sender/rtlzwei-live/,sender,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,cross cluster
+/sender/rtlzwei-live/,sender,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/sender/sat1-gold-live/,sender,/ratgeber/internet-tv-senioren/,ratgeber,Internetfernsehen für ältere Menschen,cross cluster
+/sender/sat1-gold-live/,sender,/sender/sat1-live/,sender,SAT.1,same cluster
+/sender/sat1-gold-live/,sender,/sender/rtlup-live/,sender,RTLup,same cluster
+/sender/sat1-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/sat1-live/,sender,/anbieter/hd-plus-ip-tv-stick/,anbieter,als Stick ohne Schüssel,cross cluster
+/sender/sat1-live/,sender,/sender/prosieben-live/,sender,ProSieben,same cluster
+/sender/servus-tv-live/,sender,/sender/df1-live/,sender,DF1,same cluster
+/sender/servus-tv-live/,sender,/recht/iptv-vpn/,recht,VPN für IPTV,cross cluster
+/sender/servus-tv-live/,sender,/vergleich/internationale-sender-legal/,vergleich,Internationale Sender legal sehen,cross cluster
+/sender/sixx-live/,sender,/sender/prosieben-live/,sender,ProSieben,same cluster
+/sender/sixx-live/,sender,/sender/tlc-live/,sender,TLC,same cluster
+/sender/sport1-live/,sender,/technik/iptv-verzoegerung/,technik,IPTV-Verzögerung,cross cluster
+/sender/sport1-live/,sender,/ratgeber/fussball-kostenlos-live/,ratgeber,Fußball kostenlos live,cross cluster
+/sender/sport1-live/,sender,/sender/eurosport-1-live/,sender,Eurosport 1,same cluster
+/sender/sr-live/,sender,/sender/swr-live/,sender,SWR,same cluster
+/sender/sr-live/,sender,/sender/arte-live/,sender,ARTE,same cluster
+/sender/super-rtl-live/,sender,/sender/toggo-plus-live/,sender,Toggo plus,same cluster
+/sender/super-rtl-live/,sender,/ratgeber/iptv-jugendschutz-pin/,ratgeber,Jugendschutz und PIN,cross cluster
+/sender/super-rtl-live/,sender,/sender/kika-live/,sender,KiKA,same cluster
+/sender/super-rtl-live/,sender,/sender/rtl-live/,sender,RTL,same cluster
+/sender/super-rtl-live/,sender,/sender/nitro-live/,sender,NITRO,same cluster
+/sender/super-rtl-live/,sender,/sender/nickelodeon-live/,sender,Nickelodeon,same cluster
+/sender/super-rtl-live/,sender,/sender/ric-live/,sender,RiC,same cluster
+/sender/swr-live/,sender,/sender/das-erste-live/,sender,Das Erste,same cluster
+/sender/swr-live/,sender,/sender/sr-live/,sender,SR Fernsehen,same cluster
+/sender/tagesschau24-live/,sender,/sender/phoenix-live/,sender,phoenix,same cluster
+/sender/tagesschau24-live/,sender,/sender/welt-live/,sender,WELT,same cluster
+/sender/tagesschau24-live/,sender,/sender/euronews-live/,sender,Euronews,same cluster
+/sender/tele-5-live/,sender,/geraete/tv-stick-ohne-vertrag/,geraete,Stick ohne Vertrag,cross cluster
+/sender/tele-5-live/,sender,/sender/dmax-live/,sender,DMAX,same cluster
+/sender/tele-5-live/,sender,/sender/anixe-live/,sender,ANIXE,same cluster
+/sender/tele-5-live/,sender,/sender/df1-live/,sender,DF1,same cluster
+/sender/tlc-live/,sender,/sender/dmax-live/,sender,DMAX,same cluster
+/sender/tlc-live/,sender,/sender/hgtv-live/,sender,HGTV,same cluster
+/sender/tlc-live/,sender,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,cross cluster
+/sender/toggo-plus-live/,sender,/sender/super-rtl-live/,sender,Super RTL,same cluster
+/sender/toggo-plus-live/,sender,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,cross cluster
+/sender/toggo-plus-live/,sender,/sender/kika-live/,sender,KiKA,same cluster
+/sender/vox-live/,sender,/anbieter/rtl-plus/,anbieter,RTL+,cross cluster
+/sender/vox-live/,sender,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen mit Antenne,cross cluster
+/sender/vox-live/,sender,/sender/voxup-live/,sender,VOXup,same cluster
+/sender/vox-live/,sender,/sender/rtl-live/,sender,RTL,same cluster
+/sender/voxup-live/,sender,/sender/eurosport-1-live/,sender,Eurosport 1,same cluster
+/sender/voxup-live/,sender,/sender/vox-live/,sender,VOX,same cluster
+/sender/voxup-live/,sender,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,cross cluster
+/sender/voxup-live/,sender,/sender/rtlup-live/,sender,RTLup,same cluster
+/sender/wdr-live/,sender,/anbieter/ard-zdf-live/,anbieter,ARD Mediathek,cross cluster
+/sender/wdr-live/,sender,/sender/ndr-live/,sender,NDR,same cluster
+/sender/welt-der-wunder-live/,sender,/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,Fernsehen über WLAN,cross cluster
+/sender/welt-der-wunder-live/,sender,/sender/dokusat-live/,sender,DOKUSAT,same cluster
+/sender/welt-der-wunder-live/,sender,/sender/n24-doku-live/,sender,N24 Doku,same cluster
+/sender/welt-der-wunder-live/,sender,/anbieter/zattoo/,anbieter,Zattoo Free,cross cluster
+/sender/welt-live/,sender,/sender/n24-doku-live/,sender,N24 Doku,same cluster
+/sender/welt-live/,sender,/sender/das-erste-live/,sender,Das Erste,same cluster
+/sender/welt-live/,sender,/sender/ntv-live/,sender,ntv,same cluster
+/sender/welt-live/,sender,/vergleich/zattoo-oder-joyn/,vergleich,Zattoo oder Joyn,cross cluster
+/sender/zdf-live/,sender,/fernsehen-ohne-kabel/deutsches-fernsehen-ausland/,fernsehen-ohne-kabel,welche Dienste auf Reisen funktionieren,cross cluster
+/sender/zdf-live/,sender,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/sender/zdf-live/,sender,/sender/3sat-live/,sender,3sat,same cluster
+/sender/zdf-live/,sender,/sender/bibel-tv-live/,sender,Bibel TV,same cluster
+/sender/zdf-live/,sender,/sender/das-erste-live/,sender,Das Erste,same cluster
+/sender/zdfinfo-live/,sender,/sender/3sat-live/,sender,3sat,same cluster
+/sender/zdfinfo-live/,sender,/sender/phoenix-live/,sender,phoenix,same cluster
+/sender/zdfinfo-live/,sender,/sender/n24-doku-live/,sender,N24 Doku,same cluster
+/sender/zdfinfo-live/,sender,/sender/dokusat-live/,sender,DOKUSAT,same cluster
+/sender/zdfneo-live/,sender,/sender/zdf-live/,sender,ZDF,same cluster
+/sender/zdfneo-live/,sender,/sender/zdfinfo-live/,sender,ZDFinfo,same cluster
+/sender/zdfneo-live/,sender,/sender/one-live/,sender,ONE,same cluster
+/technik/fritzbox-cable-tv-streaming/,technik,/technik/iptv-vlc/,technik,VLC,same cluster
+/technik/fritzbox-cable-tv-streaming/,technik,/hilfe/iptv-fritzbox-einstellungen/,hilfe,FRITZ!Box für IPTV einstellen,cross cluster
+/technik/fritzbox-cable-tv-streaming/,technik,/technik/sat-ip-server/,technik,SAT>IP-Server,same cluster
+/technik/fritzbox-cable-tv-streaming/,technik,/vergleich/iptv-oder-kabel/,vergleich,IPTV und Kabel,cross cluster
+/technik/igmp-snooping-switch/,technik,/hilfe/iptv-ruckelt/,hilfe,Diagnose bei ruckelndem Bild,cross cluster
+/technik/igmp-snooping-switch/,technik,/technik/powerline-lan-wlan/,technik,"LAN, WLAN oder Powerline",same cluster
+/technik/igmp-snooping-switch/,technik,/hilfe/iptv-fritzbox-einstellungen/,hilfe,FRITZ!Box für IPTV einstellen,cross cluster
+/technik/igmp-snooping-switch/,technik,/technik/sat-ip-server/,technik,SAT>IP,same cluster
+/technik/iptv-4k/,technik,/anbieter/pyur-tv/,anbieter,PŸUR TV HD,cross cluster
+/technik/iptv-4k/,technik,/technik/iptv-bandbreite/,technik,Bandbreite für IPTV,same cluster
+/technik/iptv-4k/,technik,/anbieter/magentatv-stick/,anbieter,MagentaTV Stick,cross cluster
+/technik/iptv-4k/,technik,/geraete/tv-stick-ohne-vertrag/,geraete,TV-Sticks ohne Vertrag,cross cluster
+/technik/iptv-4k/,technik,/vergleich/iptv-oder-satellit/,vergleich,IPTV oder Satellit,cross cluster
+/technik/iptv-aufnehmen/,technik,/anbieter/vodafone-gigatv/,anbieter,GigaTV Net,cross cluster
+/technik/iptv-aufnehmen/,technik,/technik/iptv-aufnehmen-pc/,technik,Freie IPTV-Streams am PC aufnehmen,same cluster
+/technik/iptv-aufnehmen/,technik,/geraete/iptv-receiver/,geraete,IPTV-Receiver,cross cluster
+/technik/iptv-aufnehmen/,technik,/technik/iptv-zurueckspulen/,technik,IPTV pausieren und zurückspulen,same cluster
+/technik/iptv-aufnehmen/,technik,/anbieter/waipu-tv/,anbieter,waipu.tv,cross cluster
+/technik/iptv-aufnehmen-pc/,technik,/technik/m3u-playlist-legal/,technik,Listen mit frei angebotenen Sendern,same cluster
+/technik/iptv-aufnehmen-pc/,technik,/technik/iptv-aufnehmen/,technik,IPTV aufnehmen,same cluster
+/technik/iptv-aufnehmen-pc/,technik,/geraete/iptv-player-windows/,geraete,IPTV-Player für Windows,cross cluster
+/technik/iptv-bandbreite/,technik,/technik/powerline-lan-wlan/,technik,"LAN, WLAN oder Powerline",same cluster
+/technik/iptv-bandbreite/,technik,/hilfe/iptv-ruckelt/,hilfe,Ursache für Bildaussetzer,cross cluster
+/technik/iptv-bandbreite/,technik,/technik/iptv-datenverbrauch/,technik,Datenverbrauch,same cluster
+/technik/iptv-datenverbrauch/,technik,/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,Internetfernsehen im Wohnmobil,cross cluster
+/technik/iptv-datenverbrauch/,technik,/geraete/iptv-app-android/,geraete,IPTV-Apps für Android,cross cluster
+/technik/iptv-datenverbrauch/,technik,/technik/iptv-bandbreite/,technik,Bandbreite für IPTV,same cluster
+/technik/iptv-datenverbrauch/,technik,/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,Fernsehen über WLAN,cross cluster
+/technik/iptv-epg/,technik,/technik/iptv-kodi-einrichten/,technik,IPTV in Kodi,same cluster
+/technik/iptv-epg/,technik,/geraete/tivimate/,geraete,TiviMate,cross cluster
+/technik/iptv-epg/,technik,/technik/m3u-playlist-erstellen/,technik,M3U-Playlist erstellen,same cluster
+/technik/iptv-epg/,technik,/geraete/iptv-receiver/,geraete,IPTV-Receiver,cross cluster
+/technik/iptv-kodi-einrichten/,technik,/technik/m3u-playlist-legal/,technik,M3U-Playlists mit deutschen Sendern,same cluster
+/technik/iptv-kodi-einrichten/,technik,/technik/iptv-epg/,technik,EPG für IPTV,same cluster
+/technik/iptv-kodi-einrichten/,technik,/technik/m3u-playlist-erstellen/,technik,schreibt die Liste selbst,same cluster
+/technik/iptv-kodi-einrichten/,technik,/technik/iptv-vlc/,technik,VLC,same cluster
+/technik/iptv-kodi-einrichten/,technik,/geraete/android-tv-google-tv/,geraete,Android TV und Google TV,cross cluster
+/technik/iptv-verzoegerung/,technik,/ratgeber/bundesliga-streamen/,ratgeber,Bundesliga streamen,cross cluster
+/technik/iptv-verzoegerung/,technik,/technik/iptv-bandbreite/,technik,Bandbreite für IPTV,same cluster
+/technik/iptv-verzoegerung/,technik,/vergleich/iptv-oder-satellit/,vergleich,IPTV oder Satellit,cross cluster
+/technik/iptv-verzoegerung/,technik,/technik/iptv-zurueckspulen/,technik,Pausieren und zurückspulen,same cluster
+/technik/iptv-vlc/,technik,/geraete/iptv-player-windows/,geraete,Player für Windows,cross cluster
+/technik/iptv-vlc/,technik,/hilfe/iptv-funktioniert-nicht/,hilfe,IPTV funktioniert nicht,cross cluster
+/technik/iptv-vlc/,technik,/geraete/iptv-app-apple-tv/,geraete,Apps für Apple TV,cross cluster
+/technik/iptv-vlc/,technik,/technik/iptv-aufnehmen-pc/,technik,Streams am PC aufnehmen,same cluster
+/technik/iptv-vlc/,technik,/technik/m3u-playlist-erstellen/,technik,bearbeiten Sie die Datei im Editor,same cluster
+/technik/iptv-zurueckspulen/,technik,/anbieter/1und1-tv/,anbieter,1&1 TV,cross cluster
+/technik/iptv-zurueckspulen/,technik,/anbieter/hd-plus-ip-tv-stick/,anbieter,HD+ IP TV-Stick,cross cluster
+/technik/iptv-zurueckspulen/,technik,/technik/iptv-aufnehmen/,technik,Aufnahme,same cluster
+/technik/iptv-zurueckspulen/,technik,/technik/iptv-verzoegerung/,technik,IPTV-Verzögerung,same cluster
+/technik/iptv-zurueckspulen/,technik,/anbieter/zattoo-kosten/,anbieter,Smart HD,cross cluster
+/technik/iptv-zurueckspulen/,technik,/iptv-anbieter-vergleich/,anbieter,Anbietervergleich,cross cluster
+/technik/m3u-oder-xtream-codes/,technik,/recht/serioese-iptv-anbieter-erkennen/,recht,Seriöse IPTV-Anbieter erkennen,cross cluster
+/technik/m3u-oder-xtream-codes/,technik,/technik/m3u-playlist-legal/,technik,fertige Playlists,same cluster
+/technik/m3u-oder-xtream-codes/,technik,/geraete/iptv-player/,geraete,IPTV-Player,cross cluster
+/technik/m3u-oder-xtream-codes/,technik,/geraete/iptv-smarters-pro/,geraete,IPTV Smarters Pro,cross cluster
+/technik/m3u-playlist-erstellen/,technik,/technik/m3u-playlist-legal/,technik,M3U-Playlists mit deutschen Sendern,same cluster
+/technik/m3u-playlist-erstellen/,technik,/technik/iptv-vlc/,technik,VLC,same cluster
+/technik/m3u-playlist-erstellen/,technik,/technik/iptv-epg/,technik,EPG für IPTV,same cluster
+/technik/m3u-playlist-erstellen/,technik,/technik/iptv-kodi-einrichten/,technik,IPTV in Kodi,same cluster
+/technik/m3u-playlist-legal/,technik,/recht/ist-iptv-legal/,recht,Ist IPTV legal?,cross cluster
+/technik/m3u-playlist-legal/,technik,/technik/iptv-vlc/,technik,VLC,same cluster
+/technik/m3u-playlist-legal/,technik,/technik/iptv-kodi-einrichten/,technik,Kodi,same cluster
+/technik/m3u-playlist-legal/,technik,/technik/iptv-epg/,technik,EPG-Adresse,same cluster
+/technik/m3u-playlist-legal/,technik,/technik/m3u-playlist-erstellen/,technik,eigene Playlist,same cluster
+/technik/m3u-playlist-legal/,technik,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/technik/powerline-lan-wlan/,technik,/fernsehen-ohne-kabel/smart-tv-ohne-antennenanschluss/,fernsehen-ohne-kabel,Smart-TV ohne Antennenanschluss,cross cluster
+/technik/powerline-lan-wlan/,technik,/hilfe/iptv-ruckelt/,hilfe,IPTV ruckelt,cross cluster
+/technik/powerline-lan-wlan/,technik,/hilfe/iptv-funktioniert-nicht-wlan/,hilfe,IPTV funktioniert im WLAN nicht,cross cluster
+/technik/powerline-lan-wlan/,technik,/fernsehen-ohne-kabel/fernsehen-ueber-wlan/,fernsehen-ohne-kabel,Fernsehen über WLAN,cross cluster
+/technik/sat-ip-server/,technik,/technik/fritzbox-cable-tv-streaming/,technik,eingebaute Streamingfunktion nutzen,same cluster
+/technik/sat-ip-server/,technik,/technik/igmp-snooping-switch/,technik,IGMP-Snooping,same cluster
+/technik/sat-ip-server/,technik,/geraete/iptv-receiver/,geraete,IPTV-Receiver,cross cluster
+/technik/sat-ip-server/,technik,/fernsehen-ohne-kabel/nebenkostenprivileg-eigentuemer/,fernsehen-ohne-kabel,Kabelfernsehen in der WEG,cross cluster
+/technik/sat-ip-server/,technik,/vergleich/iptv-oder-satellit/,vergleich,IPTV oder Satellit,cross cluster
+/vergleich/internationale-sender-legal/,vergleich,/vergleich/tuerkische-sender-legal/,vergleich,eigenen Seite,same cluster
+/vergleich/internationale-sender-legal/,vergleich,/recht/illegales-iptv-risiken/,recht,Illegales IPTV: Risiken und erste Schritte,cross cluster
+/vergleich/internationale-sender-legal/,vergleich,/recht/iptv-vpn/,recht,Nutzen und Grenzen eines VPN,cross cluster
+/vergleich/internationale-sender-legal/,vergleich,/sender/euronews-live/,sender,Euronews,cross cluster
+/vergleich/internationale-sender-legal/,vergleich,/sender/servus-tv-live/,sender,eigene Seite,cross cluster
+/vergleich/internationale-sender-legal/,vergleich,/recht/streaming-eu-ausland-recht/,recht,Streaming im EU-Ausland,cross cluster
+/vergleich/iptv-oder-kabel/,vergleich,/ratgeber/was-ist-iptv/,ratgeber,IPTV,cross cluster
+/vergleich/iptv-oder-kabel/,vergleich,/ratgeber/iptv-kosten/,ratgeber,Kostenrechner,cross cluster
+/vergleich/iptv-oder-kabel/,vergleich,/fernsehen-ohne-kabel/nebenkostenprivileg/,fernsehen-ohne-kabel,Nebenkostenprivileg,cross cluster
+/vergleich/iptv-oder-kabel/,vergleich,/fernsehen-ohne-kabel/kabelanschluss-kuendigen/,fernsehen-ohne-kabel,Kabelanschluss kündigen,cross cluster
+/vergleich/iptv-oder-kabel/,vergleich,/technik/fritzbox-cable-tv-streaming/,technik,Kabelfernsehen mit der FRITZ!Box streamen,cross cluster
+/vergleich/iptv-oder-satellit/,vergleich,/technik/sat-ip-server/,technik,SAT>IP,cross cluster
+/vergleich/iptv-oder-satellit/,vergleich,/ratgeber/kostenlos-fernsehen-internet/,ratgeber,Gratisangebote,cross cluster
+/vergleich/iptv-oder-satellit/,vergleich,/technik/iptv-4k/,technik,IPTV in 4K,cross cluster
+/vergleich/satellit-oder-antenne/,vergleich,/fernsehen-ohne-kabel/dvb-t2-antenne/,fernsehen-ohne-kabel,Fernsehen ohne Kabel und Internet,cross cluster
+/vergleich/satellit-oder-antenne/,vergleich,/fernsehen-ohne-kabel/wohnmobil/,fernsehen-ohne-kabel,Internetfernsehen im Wohnmobil,cross cluster
+/vergleich/tuerkische-sender-legal/,vergleich,/technik/iptv-zurueckspulen/,technik,Neustart,cross cluster
+/vergleich/tuerkische-sender-legal/,vergleich,/recht/serioese-iptv-anbieter-erkennen/,recht,Seriöse IPTV-Anbieter erkennen,cross cluster
+/vergleich/tuerkische-sender-legal/,vergleich,/recht/streaming-eu-ausland-recht/,recht,Streaming im EU-Ausland,cross cluster
+/vergleich/waipu-tv-oder-hd-plus/,vergleich,/technik/iptv-verzoegerung/,technik,IPTV-Verzögerung,cross cluster
+/vergleich/waipu-tv-oder-hd-plus/,vergleich,/vergleich/iptv-oder-satellit/,vergleich,IPTV oder Satellit,same cluster
+/vergleich/waipu-tv-oder-magentatv/,vergleich,/anbieter/magentatv-ohne-telekom/,anbieter,nicht erforderlich,cross cluster
+/vergleich/waipu-tv-oder-magentatv/,vergleich,/anbieter/zattoo-kosten/,anbieter,Zattoo Smart HD,cross cluster
+/vergleich/waipu-tv-oder-magentatv/,vergleich,/ratgeber/tv-streaming-mit-netflix/,ratgeber,TV-Streaming mit Netflix,cross cluster
+/vergleich/waipu-tv-oder-zattoo/,vergleich,/anbieter/zattoo/,anbieter,Zattoo Free,cross cluster
+/vergleich/waipu-tv-oder-zattoo/,vergleich,/anbieter/tv-abo-kuendigen/,anbieter,Kündigung,cross cluster
+/vergleich/waipu-tv-oder-zattoo/,vergleich,/vergleich/waipu-tv-oder-magentatv/,vergleich,waipu.tv oder MagentaTV,same cluster
+/vergleich/zattoo-oder-joyn/,vergleich,/anbieter/rtl-plus/,anbieter,bezahlten Paket,cross cluster
+/vergleich/zattoo-oder-joyn/,vergleich,/anbieter/zattoo-kosten/,anbieter,Was Zattoo kostet,cross cluster
+/vergleich/zattoo-oder-joyn/,vergleich,/anbieter/joyn/,anbieter,Joyn,cross cluster
+/vergleich/zattoo-oder-joyn/,vergleich,/anbieter/ard-zdf-live/,anbieter,Livestreams von ARD und ZDF,cross cluster

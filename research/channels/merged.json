@@ -1,0 +1,5241 @@
+[
+ {
+  "k": "comedycentral",
+  "name": "Comedy Central HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "dmax",
+  "name": "DMAX HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "eurosport1",
+  "name": "Eurosport 1 HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "kabeleins",
+  "name": "Kabel Eins Deutschland HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "mtv",
+  "name": "MTV Germany HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "nitro",
+  "name": "NITRO HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "ntv",
+  "name": "ntv HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "prosieben",
+  "name": "Pro7 Deutschland HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "prosiebenmaxx",
+  "name": "ProSieben MAXX HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "rtl",
+  "name": "RTL Deutschland HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlup",
+  "name": "RTLup HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlzwei",
+  "name": "RTLZWEI Deutschland HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1",
+  "name": "Sat.1 Deutschland HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1gold",
+  "name": "SAT.1 Gold HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "sixx",
+  "name": "Sixx HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "sport1",
+  "name": "Sport1 HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "tlc",
+  "name": "TLC HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "vox",
+  "name": "Vox Deutschland HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "voxup",
+  "name": "VOXup HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "welt",
+  "name": "WELT HD",
+  "n": 5,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "3sat",
+  "name": "3Sat HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "ardalpha",
+  "name": "ARD-alpha HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "bibeltv",
+  "name": "Bibel TV HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "daserste",
+  "name": "Das Erste HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "disneychannel",
+  "name": "Disney TV HD",
+  "n": 4,
+  "s": [
+   "waipu",
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "kabeleinsdoku",
+  "name": "Kabel Eins Doku HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "kika",
+  "name": "Kika HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "nick",
+  "name": "Nick/CC+1 HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "one",
+  "name": "ONE HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "phoenix",
+  "name": "Phoenix HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "qvc",
+  "name": "QVC HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "ric",
+  "name": "RiC HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "sonnenklartv",
+  "name": "Sonnenklar TV HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "superrtl",
+  "name": "Super RTL Deutschland HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "hdplus"
+  ]
+ },
+ {
+  "k": "tele5",
+  "name": "TELE 5 HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "zdf",
+  "name": "ZDF HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "zdfinfo",
+  "name": "ZDFinfo HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "zdfneo",
+  "name": "ZDFneo HD",
+  "n": 4,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "anixeserie",
+  "name": "ANIXE HD Serie",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "arte",
+  "name": "ARTE HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "deluxemusic",
+  "name": "Deluxe Music",
+  "n": 3,
+  "s": [
+   "dvbt2",
+   "hdplus",
+   "astra"
+  ]
+ },
+ {
+  "k": "df1",
+  "name": "DF1 HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "dokusat",
+  "name": "DOKUSAT HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "euronews",
+  "name": "Euronews [ger] HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "hgtv",
+  "name": "HGTV HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "hse",
+  "name": "HSE HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "ktv",
+  "name": "K-TV HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrsachsen",
+  "name": "MDR SACHSEN HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrsachsenanhalt",
+  "name": "MDR SACHSEN-ANHALT HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "motorvision",
+  "name": "Motorvision+ HD",
+  "n": 3,
+  "s": [
+   "waipu",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "n24doku",
+  "name": "N24 Doku HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "qvcstyle",
+  "name": "QVC STYLE HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "rbbberlin",
+  "name": "rbb Berlin HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "rbbbrandenburg",
+  "name": "rbb Brandenburg HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "schlagerdeluxe",
+  "name": "Schlager Deluxe",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "shoplc",
+  "name": "Shop LC HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "srfernsehen",
+  "name": "SR Fernsehen HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "tagesschau24",
+  "name": "tagesschau24 HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "toggoplus",
+  "name": "TOGGO plus HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "weltderwunder",
+  "name": "Welt der Wunder HD",
+  "n": 3,
+  "s": [
+   "zattoo",
+   "waipu",
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "13thstreet",
+  "name": "13th Street HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "aljazeeraenglish",
+  "name": "Al Jazeera English HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "anixe",
+  "name": "Anixe+ HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "ardpluszoo",
+  "name": "ARD Plus Zoo HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "atv",
+  "name": "a.tv HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "axnblack",
+  "name": "AXN Black HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "axnwhite",
+  "name": "AXN White HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "badentv",
+  "name": "Baden TV",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "bergblick",
+  "name": "Bergblick HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "crimeinvestigation",
+  "name": "Crime + Investigation HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "daznfast",
+  "name": "DAZN FAST HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "daznrise",
+  "name": "DAZN RISE HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "dfbtv",
+  "name": "DFB.TV HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "dmf",
+  "name": "DMF HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "esportsone",
+  "name": "eSportsOne HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "handystar",
+  "name": "Handystar",
+  "n": 2,
+  "s": [
+   "dvbt2",
+   "astra"
+  ]
+ },
+ {
+  "k": "handystartv",
+  "name": "Handystar TV HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "heimatkanal",
+  "name": "Heimatkanal HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "history",
+  "name": "HISTORY HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "hopetv",
+  "name": "Hope TV HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "hr",
+  "name": "HR HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "hrfernsehen",
+  "name": "HR Fernsehen HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "hseextra",
+  "name": "HSE Extra HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "hsetrend",
+  "name": "HSE Trend",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "jukebox",
+  "name": "Jukebox HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "juwelo",
+  "name": "Juwelo HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "lilotv",
+  "name": "Lilo.TV HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrthueringen",
+  "name": "MDR THÜRINGEN HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "melodietv",
+  "name": "Melodie TV SD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "morethansportstv",
+  "name": "More Than Sports TV HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "muenchentv",
+  "name": "München TV HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "naruto",
+  "name": "Naruto HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "nationalgeographic",
+  "name": "National Geographic HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "nationalgeographicwild",
+  "name": "National Geographic WILD HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrhamburg",
+  "name": "NDR Hamburg HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "ndrmecklenburgvorpommern",
+  "name": "NDR Mecklenburg-Vorpommern HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "ndrniedersachsen",
+  "name": "NDR Niedersachsen HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "ndrschleswigholstein",
+  "name": "NDR Schleswig-Holstein HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "nhkworldjapan",
+  "name": "NHK WORLD-JAPAN HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "nicktoons",
+  "name": "nicktoons HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2europe",
+  "name": "ORF 2 Europe HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "qvczwei",
+  "name": "QVC ZWEI HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "romancetv",
+  "name": "Romance TV HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlbayern",
+  "name": "RTL Bayern HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "sachseneins",
+  "name": "SachsenEins HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1bayern",
+  "name": "Sat.1 Bayern",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1nrw",
+  "name": "Sat.1 NRW",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1rheinlandpfalzhessen",
+  "name": "Sat.1 Rheinland-Pfalz / Hessen",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "skyscifi",
+  "name": "SKY Sci-Fi HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "sportdigital1",
+  "name": "Sportdigital1+ HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "sportdigitaledge",
+  "name": "Sportdigital EDGE HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "sportdigitalfussball",
+  "name": "Sportdigital FUSSBALL HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "stimmungsgartentv",
+  "name": "Stimmungsgarten TV",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "telegold",
+  "name": "Telegold HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "tennischannel",
+  "name": "Tennis Channel HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "topfilme",
+  "name": "Top Filme HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "topscifi",
+  "name": "Top Sci-Fi HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "toptruecrime",
+  "name": "Top True Crime HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "tvingolstadt",
+  "name": "TV Ingolstadt HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "universaltv",
+  "name": "Universal TV HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "volksmusiktv",
+  "name": "Volksmusik.TV HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "astra"
+  ]
+ },
+ {
+  "k": "warnertvcomedy",
+  "name": "Warner TV Comedy HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "warnertvfilm",
+  "name": "Warner TV Film HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "warnertvserie",
+  "name": "Warner TV Serie HD",
+  "n": 2,
+  "s": [
+   "waipu",
+   "astra"
+  ]
+ },
+ {
+  "k": "wdraachen",
+  "name": "WDR Aachen HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrbielefeld",
+  "name": "WDR Bielefeld HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrbonn",
+  "name": "WDR Bonn HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrdortmund",
+  "name": "WDR Dortmund HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrduesseldorf",
+  "name": "WDR Düsseldorf HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrduisburg",
+  "name": "WDR Duisburg HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdressen",
+  "name": "WDR Essen HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrkoeln",
+  "name": "WDR Köln HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrmuenster",
+  "name": "WDR Muenster HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrsiegen",
+  "name": "WDR Siegen HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wdrwuppertal",
+  "name": "WDR Wuppertal HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wedomovies",
+  "name": "wedo movies HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "wedosports",
+  "name": "wedo sports HD",
+  "n": 2,
+  "s": [
+   "zattoo",
+   "waipu"
+  ]
+ },
+ {
+  "k": "11",
+  "name": "1+1",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "123live",
+  "name": "123.live HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "123livetv",
+  "name": "123 Live TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "21jumpstreet",
+  "name": "21 Jump Street HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "360tunebox",
+  "name": "360 Tune Box HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "abschnitt40",
+  "name": "Abschnitt 40 HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "akibaanime",
+  "name": "Akiba Anime HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "alarabiya",
+  "name": "Al Arabiya",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "alarmfuercobra11balko",
+  "name": "Alarm für Cobra 11 / Balko SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "aljazeera",
+  "name": "Al Jazeera HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "allchristmas",
+  "name": "All Christmas HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "allesactionbyrakutentv",
+  "name": "Alles Action by Rakuten TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "alleswaszaehlt",
+  "name": "Alles was zählt SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "allgaeutv",
+  "name": "Allgäu TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "allromancebyrakutentv",
+  "name": "All Romance by Rakuten TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "amasia",
+  "name": "Amasia HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "andromeda",
+  "name": "Andromeda HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "animalplanet",
+  "name": "Animal Planet HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "antennebayern",
+  "name": "Antenne Bayern",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "antennebrandenburgpotsdam",
+  "name": "Antenne Brandenburg Potsdam",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ardmediathek",
+  "name": "ARD Mediathek",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "ardpluskrimi",
+  "name": "ARD Plus Krimi HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "ardpluskrimiklassiker",
+  "name": "ARD Plus Krimiklassiker HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "ardpluslindenstrasse",
+  "name": "ARD Plus Lindenstraße HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "arirangtv",
+  "name": "Arirang TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "aristotv",
+  "name": "Aristo TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "arneihrchatassistent",
+  "name": "Arne, Ihr Chat-Assistent",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "artedeutsch",
+  "name": "ARTE Deutsch",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "artemediathek",
+  "name": "Arte Mediathek",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "asharqnews",
+  "name": "Asharq News HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "atv2",
+  "name": "ATV 2",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "aufachse",
+  "name": "Auf Achse HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "automotorundsportchannel",
+  "name": "auto motor und sport channel HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "axnblackcatchup",
+  "name": "AXN Black Catch-Up HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "axnwhitecatchup",
+  "name": "AXN White Catch-Up HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "badentvsued",
+  "name": "Baden TV Süd HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bauersuchtfrau",
+  "name": "Bauer sucht Frau SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "bayerischesfernsehennord",
+  "name": "Bayerisches Fernsehen Nord",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bayerischesfernsehensued",
+  "name": "Bayerisches Fernsehen Süd",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bayern1oberbayern",
+  "name": "Bayern 1 Oberbayern",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bayern2",
+  "name": "Bayern 2",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bayern3",
+  "name": "Bayern 3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bbcearth",
+  "name": "BBC Earth HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bbchistory",
+  "name": "BBC History HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bbclifestyle",
+  "name": "BBC Lifestyle HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bbcnews",
+  "name": "BBC News HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bbcnewseurope",
+  "name": "BBC News, Europe HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "bbcseries",
+  "name": "BBC Series HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "beateuhsetv",
+  "name": "Beate Uhse TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "beverlyhills90210",
+  "name": "Beverly Hills 90210 HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bigbrotherclassics",
+  "name": "Big Brother Classics HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bloodymovies",
+  "name": "Bloody Movies HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "bloomberg",
+  "name": "Bloomberg",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "bloombergoriginals",
+  "name": "Bloomberg Originals HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "bloombergtv",
+  "name": "Bloomberg TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "br",
+  "name": "BR HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "br24",
+  "name": "BR 24",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bremeneins",
+  "name": "Bremen Eins",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bremennext",
+  "name": "Bremen Next",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bremenvier",
+  "name": "Bremen Vier",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "bremenzwei",
+  "name": "Bremen Zwei",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "brfernsehennord",
+  "name": "BR Fernsehen Nord HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "brfernsehensued",
+  "name": "BR Fernsehen Süd HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "brheimat",
+  "name": "BR Heimat",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "brklassik",
+  "name": "BR Klassik",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "brnord",
+  "name": "BR Nord HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "bronco",
+  "name": "Bronco HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "brsued",
+  "name": "BR Süd HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "canalaction",
+  "name": "Canal+ Action",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "canalactionb2b",
+  "name": "Canal+ Action B2B",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "canalgolfaustria",
+  "name": "Canal+ Golf Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "cartoonito",
+  "name": "Cartoonito Deutschland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "cartoonnetworknortherneurope",
+  "name": "Cartoon Network Northern Europe",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "chatbotheadercloseicon",
+  "name": "Chatbot Header Close Icon",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "chatbotinfocloseicon",
+  "name": "Chatbot Info Close Icon",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "chatmitarneoeffnen",
+  "name": "Chat mit Arne öffnen",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "cinemaofhearts",
+  "name": "Cinema of Hearts HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "cirkuskrimi",
+  "name": "Cirkus Krimi HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "clipmyhorsetv",
+  "name": "ClipMyHorse TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "cnbc",
+  "name": "CNBC HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "cnmaarthouse",
+  "name": "CNMA Arthouse HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "cnninternational",
+  "name": "CNN International HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "cnninternationaleurope",
+  "name": "CNN International Europe HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "comedycentral1",
+  "name": "Comedy Central Deutschland +1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "comedyshows",
+  "name": "Comedy & Shows HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "comedyshowspoweredbybanijay",
+  "name": "Comedy & Shows: Powered by Banijay HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "commissariomontalbano",
+  "name": "Commissario Montalbano HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "cosmo",
+  "name": "Cosmo",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "couchplay",
+  "name": "Couchplay",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "crimetime",
+  "name": "CRIME TIME HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "curiositychannelpoweredbyspiegel",
+  "name": "Curiosity Channel powered by SPIEGEL HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "curiositynow",
+  "name": "Curiosity Now HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "currenttimetv",
+  "name": "Current Time TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "dazn1",
+  "name": "DAZN 1 Deutschland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "dazn2",
+  "name": "DAZN 2 Deutschland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "defatv",
+  "name": "DEFA TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "deluxedancebykontor",
+  "name": "Deluxe Dance by Kontor HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "deluxemusictv",
+  "name": "DELUXE MUSIC TV HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "deluxerap",
+  "name": "Deluxe Rap HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "destination360",
+  "name": "Destination 360 HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "deutschesmusikfernsehen",
+  "name": "Deutsches Musik Fernsehen HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "deutschlandfunk",
+  "name": "Deutschlandfunk",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "deutschlandfunkkultur",
+  "name": "Deutschlandfunk Kultur",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "deutschlandfunknova",
+  "name": "Deutschlandfunk Nova",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "dfbtvfreepromo",
+  "name": "DFB TV Free promo",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "diegeissens",
+  "name": "Die Geissens HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "dieneuezeittv",
+  "name": "Die Neue Zeit TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "discoverychannel",
+  "name": "Discovery Channel HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "dlxdancebykontor",
+  "name": "DLX Dance by Kontor HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "dlxrap",
+  "name": "DLX Rap HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "dmaxaustria",
+  "name": "DMAX Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "docubox",
+  "name": "DocuBox HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "dokumenteunddebatten",
+  "name": "Dokumente und Debatten",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "donmatteo",
+  "name": "Don Matteo HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "dynsportmix",
+  "name": "Dyn Sport Mix HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "erotikatv",
+  "name": "Erotika TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "espresotv",
+  "name": "Espreso TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "euronewsdeutsch",
+  "name": "EuroNews Deutsch",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "euronewsen",
+  "name": "Euronews [en] HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "euronewsfr",
+  "name": "Euronews [fr] HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "euronewsit",
+  "name": "Euronews [it] HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "eurosport2",
+  "name": "Eurosport 2 HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "ewtnaufdeutsch",
+  "name": "EWTN auf Deutsch",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ewtntv",
+  "name": "EWTN.TV HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "fabella",
+  "name": "Fabella HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "familiedrkleist",
+  "name": "Familie Dr. Kleist HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "farmlandtv",
+  "name": "FarmLandTV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "fashionbox",
+  "name": "FashionBox HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "fashiontv",
+  "name": "Fashion TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "fashiontvsecrets",
+  "name": "Fashion TV Secrets HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "fastfunbox",
+  "name": "Fast & FunBox HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "fernsehenmitherz",
+  "name": "Fernsehen mit Herz HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "fight24",
+  "name": "Fight24 HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "fightbox",
+  "name": "FightBox HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "filmboxfestival",
+  "name": "Filmbox+ Festival HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "filmgold",
+  "name": "Filmgold HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "filmlegenden",
+  "name": "Filmlegenden HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "filmtastic",
+  "name": "FILMTASTIC HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "filmtotal",
+  "name": "Film Total HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "fixfoxi",
+  "name": "Fix & Foxi HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "folxtv",
+  "name": "Folx TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "france24",
+  "name": "France 24 (en) HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "france24en",
+  "name": "France 24 HD [en]",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "france24fr",
+  "name": "France 24 HD [fr]",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "frankenfernsehen",
+  "name": "Franken Fernsehen HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "frankenplus",
+  "name": "Franken Plus HD",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "freedom",
+  "name": "FREEDOM",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "gametoon",
+  "name": "Gametoon HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "geniustv",
+  "name": "Genius TV+",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "geo",
+  "name": "GEO HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "glueckauftv",
+  "name": "Glück Auf! TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "godtv",
+  "name": "GOD TV",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "goldstar",
+  "name": "Goldstar SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "gripdasmotormagazin",
+  "name": "GRIP - Das Motormagazin HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "grjngo",
+  "name": "Grjngo HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "gutelaunetv",
+  "name": "Gute Laune TV HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "h2ofriends",
+  "name": "H2O & Friends HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "handystar2",
+  "name": "Handystar 2",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "herzfrequenz",
+  "name": "Herzfrequenz HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "himmlischeskino",
+  "name": "Himmlisches Kino HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "hitradiooe3",
+  "name": "Hitradio Ö3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hoehenrausch",
+  "name": "Höhenrausch HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "homeofhorror",
+  "name": "Home of Horror HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "hopechannel",
+  "name": "Hope Channel",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "hopetvdeutsch",
+  "name": "Hope TV Deutsch",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hotbabestv",
+  "name": "Hot Babes TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hr1",
+  "name": "HR 1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hr2kultur",
+  "name": "HR 2 Kultur",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hr3",
+  "name": "HR 3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hr4",
+  "name": "HR 4",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hrdasding",
+  "name": "HR Dasding",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hrinfo",
+  "name": "HR Info",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hse24",
+  "name": "HSE 24 HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "ht1innviertel",
+  "name": "HT 1 Innviertel",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "hundkatzemaus",
+  "name": "Hundkatzemaus SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "justcooking",
+  "name": "JUST COOKING HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "justfishing",
+  "name": "Just.fishing HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "kabel1doku",
+  "name": "Kabel 1 Doku",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "kabeleinsaustria",
+  "name": "Kabel Eins Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "kabeleinsclassics",
+  "name": "Kabel Eins CLASSICS HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "kinowelttv",
+  "name": "Kinowelt TV HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "kinowelttvcatchup",
+  "name": "Kinowelt TV Catch-Up HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "klassikradio",
+  "name": "Klassik Radio",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "kronetv",
+  "name": "Krone TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "kultkrimi",
+  "name": "KultKrimi HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "ladykracher",
+  "name": "Ladykracher HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "landlust",
+  "name": "Landlust HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "landlusttv",
+  "name": "Landlust TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "lokaltv",
+  "name": "Lokal TV",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "lokaltvportal",
+  "name": "Lokal TV Portal",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "loveandpassion",
+  "name": "Love and Passion HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "lt1",
+  "name": "LT 1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "luckydog",
+  "name": "Lucky Dog HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "marcopolotv",
+  "name": "Marco Polo TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "mdr",
+  "name": "MDR HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "mdraktuell",
+  "name": "MDR Aktuell",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrfernsehensachsen",
+  "name": "MDR Fernsehen Sachsen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrfernsehensachsenanhalt",
+  "name": "MDR Fernsehen Sachsen-Anhalt",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrfernsehenthueringen",
+  "name": "MDR Fernsehen Thüringen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrjump",
+  "name": "MDR Jump",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrkultur",
+  "name": "MDR Kultur",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrsputnik",
+  "name": "MDR Sputnik",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "mdrthueringenmittewest",
+  "name": "MDR Thüringen Mitte/West",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "meineeinkaufswelt",
+  "name": "Meine Einkaufswelt",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "melodieexpress",
+  "name": "Melodie Express",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "metalrocks",
+  "name": "Metal Rocks HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "moviedome",
+  "name": "Moviedome HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "moviedomefamily",
+  "name": "Moviedome Family HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "muldentaltv",
+  "name": "Muldental.TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "musicbox00s",
+  "name": "Music Box 00s HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "musicbox80s",
+  "name": "Music Box 80s HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "musicbox90s",
+  "name": "Music Box 90s HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "musicboxclassic",
+  "name": "Music Box Classic HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "musicboxdance",
+  "name": "Music Box Dance HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "musicboxhits",
+  "name": "Music Box Hits HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "mytvplus",
+  "name": "MyTVplus HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "nahetv",
+  "name": "nahe TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "naturemoments",
+  "name": "Nature Moments HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "naturetime",
+  "name": "Nature Time HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "ndr",
+  "name": "NDR HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "ndr1niedersachsenhannover",
+  "name": "NDR 1 Niedersachsen Hannover",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndr1radiomvschwerin",
+  "name": "NDR 1 Radio MV Schwerin",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndr1wellenordkiel",
+  "name": "NDR 1 Welle Nord Kiel",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndr2",
+  "name": "NDR 2",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndr903",
+  "name": "NDR 90.3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrblue",
+  "name": "NDR Blue",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrfernsehenhamburg",
+  "name": "NDR Fernsehen Hamburg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrfernsehenmecklenburgvorpommern",
+  "name": "NDR Fernsehen Mecklenburg-Vorpommern",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrfernsehenniedersachsen",
+  "name": "NDR Fernsehen Niedersachsen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrfernsehenschleswigholstein",
+  "name": "NDR Fernsehen Schleswig-Holstein",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrinfoniedersachsen",
+  "name": "NDR Info Niedersachsen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrinfospezial",
+  "name": "NDR Info Spezial",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrkultur",
+  "name": "NDR Kultur",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ndrschlager",
+  "name": "NDR Schlager",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "netzkino",
+  "name": "Netzkino HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "nickjr",
+  "name": "Nick Jr. HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "nickjreurope",
+  "name": "Nick Jr Europe",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "niederbayerntv",
+  "name": "Niederbayern TV HD",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "niederbayerntvdeggendorfstraubing",
+  "name": "Niederbayern TV Deggendorf-Straubing HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "niederbayerntvlandshut",
+  "name": "Niederbayern TV Landshut HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "niederbayerntvpassau",
+  "name": "Niederbayern TV Passau HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "nitroaustria",
+  "name": "Nitro Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "njoy",
+  "name": "N-Joy",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "nrwision",
+  "name": "NRWision HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "ntvaustria",
+  "name": "N-TV Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "oberpfalztv",
+  "name": "Oberpfalz TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "obsessiontv",
+  "name": "ObsessionTV HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "oe1",
+  "name": "Ö1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "oe24tv",
+  "name": "Oe24 TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "ok4",
+  "name": "OK4 HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "ok54buergerrundfunktrier",
+  "name": "OK54 Bürgerrundfunk Trier HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "okkaiserslautern",
+  "name": "OK Kaiserslautern HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "oktvmainz",
+  "name": "OKTV Mainz HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "oktvsuedwestpfalz",
+  "name": "OKTV Südwestpfalz HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "okweinstrasse",
+  "name": "OK Weinstraße HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "oldieantenne",
+  "name": "Oldie Antenne",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "onemusictelevision",
+  "name": "One Music Television HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "oneterra",
+  "name": "One TERRA HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "orf1",
+  "name": "ORF 1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2",
+  "name": "ORF 2",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2burgenland",
+  "name": "ORF 2 Burgenland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2kaernten",
+  "name": "ORF 2 Kärnten",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2niederoesterreich",
+  "name": "ORF 2 Niederösterreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2oberoesterreich",
+  "name": "ORF 2 Oberösterreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2salzburg",
+  "name": "ORF 2 Salzburg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2steiermark",
+  "name": "ORF 2 Steiermark",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2tirol",
+  "name": "ORF 2 Tirol",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orf2vorarlberg",
+  "name": "ORF 2 Vorarlberg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orfiii",
+  "name": "ORF III",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "orfsport",
+  "name": "ORF Sport +",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "otva",
+  "name": "OTVA",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "pastewka",
+  "name": "Pastewka HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "pearltv",
+  "name": "Pearl TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "prosiebenaustria",
+  "name": "ProSieben Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "prosiebenfun",
+  "name": "ProSieben FUN HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "prosiebenmaxxaustria",
+  "name": "ProSieben Maxx Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "prosiebensat1",
+  "name": "ProSiebenSat. 1 UHD",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "puls24",
+  "name": "Puls 24",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "puls4",
+  "name": "Puls 4",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "qs24",
+  "name": "QS24 HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "qvc2",
+  "name": "QVC 2 HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "r9",
+  "name": "R9",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiobremen",
+  "name": "Radio Bremen HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "radiobremenfernsehen",
+  "name": "Radio Bremen Fernsehen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiobrementv",
+  "name": "Radio Bremen TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "radioburgenland",
+  "name": "Radio Burgenland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiofm4",
+  "name": "Radio FM 4",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiohbr",
+  "name": "Radio HBR",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiohcjb",
+  "name": "Radio HCJB Deutschland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiohoreb",
+  "name": "Radio Horeb",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiokaernten",
+  "name": "Radio Kärnten",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiomariaoesterreich",
+  "name": "Radio Maria Österreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radioniederoesterreich",
+  "name": "Radio Niederösterreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radionrw",
+  "name": "Radio NRW",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiooberoesterreich",
+  "name": "Radio Oberösterreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiopaloma",
+  "name": "Radio Paloma",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radioplayer",
+  "name": "Radioplayer",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "radiosalzburg",
+  "name": "Radio Salzburg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiosteiermark",
+  "name": "Radio Steiermark",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiotirol",
+  "name": "Radio Tirol",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiovorarlberg",
+  "name": "Radio Vorarlberg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "radiowien",
+  "name": "Radio Wien",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rallytvfast",
+  "name": "Rally.TV FAST+ HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rauchendecolts",
+  "name": "Rauchende Colts HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rb",
+  "name": "RB HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "rbb",
+  "name": "RBB HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "rbb24inforadio",
+  "name": "RBB 24 Inforadio",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rbb888",
+  "name": "RBB 88.8",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rbbfritz",
+  "name": "RBB Fritz",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rbbradio3",
+  "name": "RBB Radio 3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rbbradioeins",
+  "name": "RBB Radio Eins",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "redbulltv",
+  "name": "Red Bull TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "regiotvsatellit",
+  "name": "Regio TV Satellit",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "regiotvschwaben",
+  "name": "Regio TV Schwaben HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rfo",
+  "name": "rfo HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rheinlokal",
+  "name": "rheinlOKal HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rockantenne",
+  "name": "Rock Antenne",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rocketbeanstv",
+  "name": "Rocket Beans TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "romancetvcatchup",
+  "name": "Romance TV Catch-Up HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "royalworld",
+  "name": "Royalworld HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rtlaustria",
+  "name": "RTL Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlbremenniedersachsen",
+  "name": "RTL Bremen/Niedersachsen HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rtlcomedy",
+  "name": "RTL Comedy SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "rtlcrime",
+  "name": "RTL Crime HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "rtlhamburgschleswigholstein",
+  "name": "RTL Hamburg/Schleswig-Holstein HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rtlhausgarten",
+  "name": "RTL Haus & Garten SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "rtlhessen",
+  "name": "RTL Hessen HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rtlliving",
+  "name": "RTL Living HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "rtlnordhamburgschleswigholstein",
+  "name": "RTL Nord Hamburg & Schleswig-Holstein",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlnordniedersachsenbremen",
+  "name": "RTL Nord Niedersachsen & Bremen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlnrw",
+  "name": "RTL NRW HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rtlpassion",
+  "name": "RTL Passion HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "rtlradio",
+  "name": "RTL Radio",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlron",
+  "name": "RTL RON (Rhein-Odenwald-Neckar) HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "rtlshine",
+  "name": "RTL Shine SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "rtlsuper",
+  "name": "RTL Super Deutschland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlsuperaustria",
+  "name": "RTL Super Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlupoesterreich",
+  "name": "RTL Up Österreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlwest",
+  "name": "RTL West",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "rtlzweiaustria",
+  "name": "RTL Zwei Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "saarlandfernsehen1",
+  "name": "Saarland Fernsehen 1",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sachsenfernsehenchemnitz",
+  "name": "Sachsen Fernsehen Chemnitz HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sachsenfernsehendresden",
+  "name": "Sachsen Fernsehen Dresden HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sachsenfernsehenleipzig",
+  "name": "Sachsen Fernsehen Leipzig HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sat1emotions",
+  "name": "SAT.1 emotions HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "sat1goldoesterreich",
+  "name": "Sat. 1 Gold Österreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1hamburgschleswigholstein",
+  "name": "Sat.1 Hamburg / Schleswig-Holstein",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sat1hamburgundschleswigholstein",
+  "name": "Sat. 1 Hamburg und Schleswig-Holstein",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1niedersachsenbremen",
+  "name": "Sat.1 Niedersachsen / Bremen",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sat1niedersachsenundbremen",
+  "name": "Sat. 1 Niedersachsen und Bremen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "sat1oesterreich",
+  "name": "Sat. 1 Österreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "sat2promo",
+  "name": "Sat. 2 promo",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "scooore",
+  "name": "Scooore HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "senderneujerusalem",
+  "name": "Sender Neu Jerusalem",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "serien",
+  "name": "Serien+ HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "serienhits",
+  "name": "Serienhits HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "servustv",
+  "name": "Servus TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "sesdemo",
+  "name": "SES Demo",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "shoppingqueen",
+  "name": "Shopping Queen SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "silverline",
+  "name": "Silverline HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "silverlinecatchup",
+  "name": "Silverline Catch Up HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "sixxaustria",
+  "name": "Sixx Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skyatlantic",
+  "name": "Sky Atlantic",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skycinemaaction",
+  "name": "Sky Cinema Action",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skycinemablockbuster",
+  "name": "Sky Cinema Blockbuster",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skycinemaclassics",
+  "name": "Sky Cinema Classics",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skycinemafeelgood",
+  "name": "Sky Cinema Feelgood",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skycinemapremiere",
+  "name": "Sky Cinema Premiere",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skycrime",
+  "name": "Sky Crime",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skydocs",
+  "name": "Sky Docs",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skykrimi",
+  "name": "Sky Krimi",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skynature",
+  "name": "Sky Nature",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skyone",
+  "name": "Sky One",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skyshowcase",
+  "name": "Sky Showcase",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysport1",
+  "name": "Sky Sport 1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysport9",
+  "name": "Sky Sport 9",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportaustria1",
+  "name": "Sky Sport Austria 1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga",
+  "name": "Sky Sport Bundesliga",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga1",
+  "name": "Sky Sport Bundesliga 1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga10",
+  "name": "Sky Sport Bundesliga 10",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga2",
+  "name": "Sky Sport Bundesliga 2",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga3",
+  "name": "Sky Sport Bundesliga 3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga4",
+  "name": "Sky Sport Bundesliga 4",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga5",
+  "name": "Sky Sport Bundesliga 5",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga6",
+  "name": "Sky Sport Bundesliga 6",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga7",
+  "name": "Sky Sport Bundesliga 7",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga8",
+  "name": "Sky Sport Bundesliga 8",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportbundesliga9",
+  "name": "Sky Sport Bundesliga 9",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportf1",
+  "name": "Sky Sport F1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportgolf",
+  "name": "Sky Sport Golf",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportmix",
+  "name": "Sky Sport Mix",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportnews",
+  "name": "Sky Sport News",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysportpremierleague",
+  "name": "Sky Sport Premier League",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysporttennis",
+  "name": "Sky Sport Tennis",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "skysporttopevent",
+  "name": "Sky Sport Top Event",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "sonlife",
+  "name": "SONLife",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sooner",
+  "name": "Sooner HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "spiegelgeschichte",
+  "name": "Spiegel Geschichte HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "spiegelgeschichtecatchup",
+  "name": "SPIEGEL Geschichte Catch-Up HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "spiegeltv",
+  "name": "Spiegel TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "spiegeltvactioncrime",
+  "name": "Spiegel TV action+crime HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "spiegeltvkonflikte",
+  "name": "Spiegel TV Konflikte HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "spirittv",
+  "name": "Spirit TV",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "spooks",
+  "name": "Spooks HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sr",
+  "name": "SR HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "sr1",
+  "name": "SR 1",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "sr3saarlandwelle",
+  "name": "SR 3 Saarlandwelle",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "srfinfo",
+  "name": "SRF info HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "srkultur",
+  "name": "SR Kultur",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "standupcomedy",
+  "name": "Stand-Up Comedy HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "steiermarktv",
+  "name": "Steiermark TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "streamstertv",
+  "name": "Streamster TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "stromberg",
+  "name": "Stromberg HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sunshinelive",
+  "name": "Sunshine Live",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swr",
+  "name": "SWR HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "swr1badenwuerttemberg",
+  "name": "SWR 1 Baden-Württemberg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swr1rheinlandpfalz",
+  "name": "SWR 1 Rheinland-Pfalz",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swr3",
+  "name": "SWR 3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swr4mainz",
+  "name": "SWR 4 Mainz",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swr4stuttgart",
+  "name": "SWR 4 Stuttgart",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swraktuell",
+  "name": "SWR Aktuell",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swrbadenwuerttemberg",
+  "name": "SWR Baden-Württemberg HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "swrbw",
+  "name": "SWR BW HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "swrdasding",
+  "name": "SWR Dasding",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swrfernsehenbadenwuerttemberg",
+  "name": "SWR Fernsehen Baden-Württemberg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swrfernsehenrheinlandpfalz",
+  "name": "SWR Fernsehen Rheinland-Pfalz",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swrkultur",
+  "name": "SWR Kultur",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "swrrheinlandpfalz",
+  "name": "SWR Rheinland-Pfalz HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "swrrp",
+  "name": "SWR RP HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "sylt1",
+  "name": "Sylt1 HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "talknow",
+  "name": "Talk? Now! HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "telenovelazdf",
+  "name": "Telenovela ZDF HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "temporatv",
+  "name": "Tempora TV HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "terramaterwild",
+  "name": "Terra Mater Wild HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "time2rlx",
+  "name": "time2Rlx HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "tlcaustria",
+  "name": "TLC Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "toggo",
+  "name": "Toggo Deutschland",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "toggoaustria",
+  "name": "Toggo Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "toggoradio",
+  "name": "Toggo Radio",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "topgear",
+  "name": "Top Gear HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "topserien",
+  "name": "Top Serien HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "travelxp",
+  "name": "Travelxp HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "tv1oberoesterreich",
+  "name": "TV 1 Oberösterreich",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "tvaostbayern",
+  "name": "TVA Ostbayern HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "tvmainfranken",
+  "name": "TV Mainfranken HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "tvoberfranken",
+  "name": "TV Oberfranken HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "voxaustria",
+  "name": "Vox Austria",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "waidwerk",
+  "name": "Waidwerk",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdr",
+  "name": "WDR HD",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "wdr1live",
+  "name": "WDR 1 Live",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdr1livediggi",
+  "name": "WDR 1 Live Diggi",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdr2rheinundruhr",
+  "name": "WDR 2 Rhein und Ruhr",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdr3",
+  "name": "WDR 3",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdr4",
+  "name": "WDR 4",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdr5",
+  "name": "WDR 5",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrdiemaus",
+  "name": "WDR Die Maus",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrevent",
+  "name": "WDR Event",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrfernsehenkoeln",
+  "name": "WDR Fernsehen Köln",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudioaachen",
+  "name": "WDR Studio Aachen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudiobielefeld",
+  "name": "WDR Studio Bielefeld",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudiobonn",
+  "name": "WDR Studio Bonn",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudiodortmund",
+  "name": "WDR Studio Dortmund",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudioduesseldorf",
+  "name": "WDR Studio Düsseldorf",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudioduisburg",
+  "name": "WDR Studio Duisburg",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudioessen",
+  "name": "WDR Studio Essen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudiomuenster",
+  "name": "WDR Studio Münster",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudiosiegen",
+  "name": "WDR Studio Siegen",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wdrstudiowuppertal",
+  "name": "WDR Studio Wuppertal",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "wedoamor",
+  "name": "wedo Amor HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "wedobigstories",
+  "name": "wedo big stories HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "wedotruestories",
+  "name": "wedo true stories HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "wedotvcars",
+  "name": "wedotv Cars HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "wedotvmovies",
+  "name": "WedoTV Movies",
+  "n": 1,
+  "s": [
+   "astra"
+  ]
+ },
+ {
+  "k": "weihnachtskino",
+  "name": "Weihnachtskino HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "wetter",
+  "name": "Wetter",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "wettercom",
+  "name": "wetter.com SD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "wheelssteel",
+  "name": "Wheels & Steel HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "wir24tvderhaushaltschannel",
+  "name": "Wir24 TV Der Haushaltschannel HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "xitehits",
+  "name": "xite hits HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "xiterb",
+  "name": "xite R&B HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "xplore",
+  "name": "XPLORE HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "zdfkocht",
+  "name": "ZDF kocht! HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "zdfkrimi",
+  "name": "ZDF Krimi HD",
+  "n": 1,
+  "s": [
+   "waipu"
+  ]
+ },
+ {
+  "k": "zdfmediathek",
+  "name": "ZDF Mediathek",
+  "n": 1,
+  "s": [
+   "dvbt2"
+  ]
+ },
+ {
+  "k": "zdfzuhause",
+  "name": "ZDF zu Hause HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ },
+ {
+  "k": "zweimusictelevision",
+  "name": "Zwei Music Television HD",
+  "n": 1,
+  "s": [
+   "zattoo"
+  ]
+ }
+]

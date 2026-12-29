@@ -1,0 +1,5298 @@
+{
+ "stand": "2026-12-25",
+ "sender": [
+  {
+   "key": "comedycentral",
+   "names": [
+    "Comedy Central HD",
+    "Comedy Central / VIVA HD",
+    "Comedy Central",
+    "Comedy Central Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Comedy Central Deutschland",
+     "mhz": "11973",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Comedy Central Deutschland",
+     "mhz": "11973",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Comedy Central Deutschland",
+     "mhz": "11973",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "dmax",
+   "names": [
+    "DMAX HD",
+    "DMAX Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "DMAX Deutschland",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "DMAX Deutschland",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "DMAX Deutschland",
+     "mhz": "12480",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    },
+    {
+     "name": "DMAX Deutschland",
+     "mhz": "12574",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "DMAX Deutschland",
+     "mhz": "12574",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "eurosport1",
+   "names": [
+    "Eurosport 1 HD",
+    "Eurosport 1 Germany"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Eurosport 1 Germany",
+     "mhz": "11112",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Eurosport 1 Germany",
+     "mhz": "11112",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Eurosport 1 Germany",
+     "mhz": "12226",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Eurosport 1 Germany",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Eurosport 1 Germany",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "kabeleins",
+   "names": [
+    "Kabel Eins Deutschland HD",
+    "kabel eins HD",
+    "Kabel 1 HD",
+    "Kabel Eins HD",
+    "Kabel Eins Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "Kabel Eins Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Kabel Eins Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Kabel Eins Deutschland",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "mtv",
+   "names": [
+    "MTV Germany HD",
+    "MTV HD",
+    "MTV",
+    "MTV Germany"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "MTV Germany",
+     "mhz": "11973",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "MTV Germany",
+     "mhz": "11973",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "MTV Germany",
+     "mhz": "11973",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "nitro",
+   "names": [
+    "NITRO HD",
+    "RTL Nitro HD",
+    "Nitro Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Nitro Deutschland",
+     "mhz": "11082",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Nitro Deutschland",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "ntv",
+   "names": [
+    "ntv HD",
+    "n-tv HD",
+    "N-TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "N-TV",
+     "mhz": "10832",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "N-TV",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "prosieben",
+   "names": [
+    "Pro7 Deutschland HD",
+    "ProSieben HD",
+    "Pro7 HD",
+    "ProSieben Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "ProSieben Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "ProSieben Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "ProSieben Deutschland",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "prosiebenmaxx",
+   "names": [
+    "ProSieben MAXX HD",
+    "7MAXX HD",
+    "ProSieben Maxx Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "ProSieben Maxx Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "ProSieben Maxx Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "ProSieben Maxx Deutschland",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "rtl",
+   "names": [
+    "RTL Deutschland HD",
+    "RTL HD",
+    "RTL Deutschland",
+    "RTL UHD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "RTL Deutschland",
+     "mhz": "10832",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "RTL Deutschland",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    },
+    {
+     "name": "RTL UHD",
+     "mhz": "10994",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-2",
+     "frei": false
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "rtlup",
+   "names": [
+    "RTLup HD",
+    "RTL up",
+    "RTL Up"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "RTL Up",
+     "mhz": "10832",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "RTL Up",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "rtlzwei",
+   "names": [
+    "RTLZWEI Deutschland HD",
+    "RTLZWEI HD",
+    "RTL Zwei HD",
+    "RTL ZWEI HD",
+    "RTL Zwei Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "RTL Zwei Deutschland",
+     "mhz": "10832",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "RTL Zwei Deutschland",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "sat1",
+   "names": [
+    "Sat.1 Deutschland HD",
+    "SAT.1 HD",
+    "Sat1 HD",
+    "Sat. 1 Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "Sat. 1 Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Sat. 1 Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Sat. 1 Deutschland",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "sat1gold",
+   "names": [
+    "SAT.1 Gold HD",
+    "Sat1 Gold HD",
+    "SAT.1 GOLD HD",
+    "Sat. 1 Gold Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "Sat. 1 Gold Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Sat. 1 Gold Deutschland",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "sixx",
+   "names": [
+    "Sixx HD",
+    "SIXX HD",
+    "sixx HD",
+    "Sixx Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "Sixx Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Sixx Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Sixx Deutschland",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "sport1",
+   "names": [
+    "Sport1 HD",
+    "SPORT1 HD",
+    "Sports 1 HD",
+    "Sport 1"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Sport 1",
+     "mhz": "10803",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Sport 1",
+     "mhz": "12480",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "superrtl",
+   "names": [
+    "Super RTL Deutschland HD",
+    "SUPER RTL HD",
+    "Super RTL HD",
+    "RTL Super Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "RTL Super Deutschland",
+     "mhz": "11082",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "RTL Super Deutschland",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "tlc",
+   "names": [
+    "TLC HD",
+    "TLC",
+    "TLC Germany"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "TLC Germany",
+     "mhz": "10964",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "TLC Germany",
+     "mhz": "10964",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "TLC Germany",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "TLC Germany",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "TLC Germany",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "vox",
+   "names": [
+    "Vox Deutschland HD",
+    "VOX HD",
+    "Vox Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Vox Deutschland",
+     "mhz": "10832",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Vox Deutschland",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "voxup",
+   "names": [
+    "VOXup HD",
+    "Voxup"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Voxup",
+     "mhz": "10832",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Voxup",
+     "mhz": "12226",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 5
+  },
+  {
+   "key": "welt",
+   "names": [
+    "WELT HD",
+    "Welt"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Welt",
+     "mhz": "10773",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Welt",
+     "mhz": "10773",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Welt",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 5
+  },
+  {
+   "key": "3sat",
+   "names": [
+    "3Sat HD",
+    "3sat HD",
+    "3sat"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "3sat",
+     "mhz": "11347",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "ardalpha",
+   "names": [
+    "ARD-alpha HD",
+    "ARD Alpha HD",
+    "ARD Alpha"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "ARD Alpha",
+     "mhz": "11053",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "arte",
+   "names": [
+    "ARTE HD",
+    "Arte HD",
+    "ARTE Deutsch"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "ARTE Deutsch",
+     "mhz": "11494",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "bibeltv",
+   "names": [
+    "Bibel TV HD",
+    "Bibel HD",
+    "Bibel TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "Bibel TV",
+     "mhz": "11244",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Bibel TV",
+     "mhz": "12552",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "daserste",
+   "names": [
+    "Das Erste HD",
+    "Erste HD",
+    "Das Erste"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "Das Erste",
+     "mhz": "11494",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "disneychannel",
+   "names": [
+    "Disney TV HD",
+    "Disney TV"
+   ],
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Disney TV",
+     "mhz": "10803",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Disney TV",
+     "mhz": "10803",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Disney TV",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "euronews",
+   "names": [
+    "Euronews [ger] HD",
+    "EuroNews HD",
+    "Euronews",
+    "EuroNews Deutsch"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "EuroNews Deutsch",
+     "mhz": "11068",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    },
+    {
+     "name": "EuroNews Deutsch",
+     "mhz": "11377",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 4
+  },
+  {
+   "key": "gruppebr",
+   "names": [
+    "BR Fernsehen Nord HD",
+    "BR Nord HD",
+    "Bayerisches Fernsehen Nord",
+    "BR Fernsehen Süd HD",
+    "BR Süd HD",
+    "Bayerisches Fernsehen Süd"
+   ],
+   "fassungen": {
+    "zattoo": 2,
+    "waipu": 2
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "joyn": "hd",
+   "astra": [
+    {
+     "name": "Bayerisches Fernsehen Nord",
+     "mhz": "11582",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "gruppehr",
+   "names": [
+    "HR HD",
+    "HR Fernsehen HD",
+    "HR Fernsehen"
+   ],
+   "fassungen": {
+    "zattoo": 1,
+    "waipu": 1
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "joyn": "hd",
+   "astra": [
+    {
+     "name": "HR Fernsehen",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "gruppemdr",
+   "names": [
+    "MDR SACHSEN HD",
+    "MDR Sachsen HD",
+    "MDR Sachsen",
+    "MDR SACHSEN-ANHALT HD",
+    "MDR Sachsen-Anhalt HD",
+    "MDR Sachsen-Anhalt",
+    "MDR THÜRINGEN HD",
+    "MDR Thüringen HD",
+    "MDR Fernsehen Sachsen",
+    "MDR Fernsehen Sachsen-Anhalt",
+    "MDR Fernsehen Thüringen",
+    "MDR Thüringen Mitte/West"
+   ],
+   "fassungen": {
+    "zattoo": 3,
+    "waipu": 3
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "joyn": "hd",
+   "astra": [
+    {
+     "name": "MDR Sachsen",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "gruppendr",
+   "names": [
+    "NDR Niedersachsen HD",
+    "NDR Hamburg HD",
+    "NDR Schleswig-Holstein HD",
+    "NDR Mecklenburg-Vorpommern HD",
+    "NDR Fernsehen Hamburg",
+    "NDR Fernsehen Mecklenburg-Vorpommern",
+    "NDR Fernsehen Niedersachsen",
+    "NDR Fernsehen Schleswig-Holstein"
+   ],
+   "fassungen": {
+    "zattoo": 4,
+    "waipu": 4
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "NDR Fernsehen Hamburg",
+     "mhz": "11582",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 4
+  },
+  {
+   "key": "grupperadiobremen",
+   "names": [
+    "Radio Bremen TV HD",
+    "Radio Bremen HD",
+    "Radio Bremen Fernsehen"
+   ],
+   "fassungen": {
+    "zattoo": 1,
+    "waipu": 1
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "Radio Bremen Fernsehen",
+     "mhz": "11053",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 4
+  },
+  {
+   "key": "grupperbb",
+   "names": [
+    "rbb Berlin HD",
+    "RBB Berlin HD",
+    "RBB Berlin",
+    "rbb Brandenburg HD",
+    "RBB Brandenburg HD",
+    "RBB Brandenburg"
+   ],
+   "fassungen": {
+    "zattoo": 2,
+    "waipu": 2
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "RBB Berlin",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 4
+  },
+  {
+   "key": "gruppesrtv",
+   "names": [
+    "SR Fernsehen HD",
+    "SR Fernsehen"
+   ],
+   "fassungen": {
+    "zattoo": 1,
+    "waipu": 1
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "SR Fernsehen",
+     "mhz": "11053",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 4
+  },
+  {
+   "key": "gruppeswr",
+   "names": [
+    "SWR RP HD",
+    "SWR BW HD",
+    "SWR Baden-Württemberg HD",
+    "SWR Rheinland-Pfalz HD",
+    "SWR Fernsehen Baden-Württemberg",
+    "SWR Fernsehen Rheinland-Pfalz"
+   ],
+   "fassungen": {
+    "zattoo": 2,
+    "waipu": 2
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "joyn": "hd",
+   "astra": [
+    {
+     "name": "SWR Fernsehen Baden-Württemberg",
+     "mhz": "11494",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "gruppewdr",
+   "names": [
+    "WDR Köln HD",
+    "WDR Aachen HD",
+    "WDR Bielefeld HD",
+    "WDR Bonn HD",
+    "WDR Dortmund HD",
+    "WDR Düsseldorf HD",
+    "WDR Duisburg HD",
+    "WDR Muenster HD",
+    "WDR Münster HD",
+    "WDR Essen HD",
+    "WDR Wuppertal HD",
+    "WDR Siegen HD",
+    "WDR Fernsehen Köln",
+    "WDR Studio Aachen",
+    "WDR Studio Bielefeld",
+    "WDR Studio Bonn",
+    "WDR Studio Dortmund",
+    "WDR Studio Duisburg",
+    "WDR Studio Düsseldorf",
+    "WDR Studio Essen",
+    "WDR Studio Münster",
+    "WDR Studio Siegen",
+    "WDR Studio Wuppertal"
+   ],
+   "fassungen": {
+    "zattoo": 11,
+    "waipu": 11
+   },
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "joyn": "hd",
+   "astra": [
+    {
+     "name": "WDR Fernsehen Köln",
+     "mhz": "11523",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "hrfernsehen",
+   "names": [
+    "HR HD",
+    "HR Fernsehen HD",
+    "HR Fernsehen"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "HR Fernsehen",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "hse",
+   "names": [
+    "HSE HD",
+    "HSE 24 HD",
+    "HSE"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "HSE",
+     "mhz": "10773",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "HSE",
+     "mhz": "12480",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "kabeleinsdoku",
+   "names": [
+    "Kabel Eins Doku HD",
+    "Kabel eins Doku HD",
+    "Kabel Eins Doku Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "Kabel Eins Doku Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Kabel Eins Doku Deutschland",
+     "mhz": "11464",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "joyn": "sd",
+   "n": 4
+  },
+  {
+   "key": "kika",
+   "names": [
+    "Kika HD",
+    "KiKA HD",
+    "KiKa HD",
+    "Kika",
+    "KIKA"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "KIKA",
+     "mhz": "11347",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "nick",
+   "names": [
+    "Nick/CC+1 HD",
+    "nickelodeon HD",
+    "Nickelodeon Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "Nickelodeon Deutschland",
+     "mhz": "11973",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 4
+  },
+  {
+   "key": "one",
+   "names": [
+    "ONE HD",
+    "ONE (aka EINS Festival) HD",
+    "Einsfestival HD",
+    "One"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "One",
+     "mhz": "11053",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 4
+  },
+  {
+   "key": "phoenix",
+   "names": [
+    "Phoenix HD",
+    "PHOENIX HD",
+    "Phoenix"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "Phoenix",
+     "mhz": "11582",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "qvc",
+   "names": [
+    "QVC HD",
+    "QVC Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "QVC Deutschland",
+     "mhz": "10773",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "QVC Deutschland",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    },
+    {
+     "name": "QVC Deutschland",
+     "mhz": "12552",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "ric",
+   "names": [
+    "RiC HD",
+    "Ric HD",
+    "Ric",
+    "RiC"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "RiC",
+     "mhz": "11303",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 4
+  },
+  {
+   "key": "sonnenklartv",
+   "names": [
+    "Sonnenklar TV HD",
+    "Sonnenklar.tv",
+    "Sonnenklar TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "Sonnenklar TV",
+     "mhz": "12480",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    },
+    {
+     "name": "Sonnenklar TV",
+     "mhz": "12574",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 4
+  },
+  {
+   "key": "tele5",
+   "names": [
+    "TELE 5 HD",
+    "Tele 5 HD",
+    "Tele 5"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "hdplus": true,
+   "astra": [
+    {
+     "name": "Tele 5",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Tele 5",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Tele 5",
+     "mhz": "12480",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    },
+    {
+     "name": "Tele 5",
+     "mhz": "12574",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Tele 5",
+     "mhz": "12574",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "joyn": "sd",
+   "n": 4
+  },
+  {
+   "key": "zdf",
+   "names": [
+    "ZDF HD",
+    "ZDF"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "ZDF",
+     "mhz": "11362",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "zdfinfo",
+   "names": [
+    "ZDFinfo HD",
+    "ZDF Info HD",
+    "ZDF Info"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "ZDF Info",
+     "mhz": "11347",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "zdfneo",
+   "names": [
+    "ZDFneo HD",
+    "NEO HD",
+    "ZDF Neo"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "ZDF Neo",
+     "mhz": "11362",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 4
+  },
+  {
+   "key": "anixeserie",
+   "names": [
+    "ANIXE HD Serie",
+    "Anixe HD Serie"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "Anixe HD Serie",
+     "mhz": "10773",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "brfernsehennord",
+   "names": [
+    "BR Fernsehen Nord HD",
+    "BR Nord HD",
+    "Bayerisches Fernsehen Nord"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Bayerisches Fernsehen Nord",
+     "mhz": "11582",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "brfernsehensued",
+   "names": [
+    "BR Fernsehen Süd HD",
+    "BR Süd HD",
+    "Bayerisches Fernsehen Süd"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Bayerisches Fernsehen Süd",
+     "mhz": "11582",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "deluxemusic",
+   "names": [
+    "Deluxe Music",
+    "DELUXE MUSIC HD"
+   ],
+   "dvbt2": "freenet TV",
+   "hdplus": true,
+   "uhd": true,
+   "astra": [
+    {
+     "name": "Deluxe Music",
+     "mhz": "10803",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Deluxe Music",
+     "mhz": "10803",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    },
+    {
+     "name": "Deluxe Music",
+     "mhz": "12148",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 3
+  },
+  {
+   "key": "df1",
+   "names": [
+    "DF1 HD",
+    "DF1"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "DF1",
+     "mhz": "11303",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 3
+  },
+  {
+   "key": "dokusat",
+   "names": [
+    "DOKUSAT HD",
+    "Dokusat"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Dokusat",
+     "mhz": "11836",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Dokusat",
+     "mhz": "12663",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "hgtv",
+   "names": [
+    "HGTV HD",
+    "Home & Garden TV HD",
+    "HGTV Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "HGTV Deutschland",
+     "mhz": "10921",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    },
+    {
+     "name": "HGTV Deutschland",
+     "mhz": "12344",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "n": 3
+  },
+  {
+   "key": "ktv",
+   "names": [
+    "K-TV HD",
+    "K-TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "K-TV",
+     "mhz": "11112",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "mdrsachsen",
+   "names": [
+    "MDR SACHSEN HD",
+    "MDR Sachsen HD",
+    "MDR Sachsen"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "MDR Sachsen",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "mdrsachsenanhalt",
+   "names": [
+    "MDR SACHSEN-ANHALT HD",
+    "MDR Sachsen-Anhalt HD",
+    "MDR Sachsen-Anhalt"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "MDR Sachsen-Anhalt",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "motorvision",
+   "names": [
+    "Motorvision+ HD",
+    "Motorvision",
+    "Motorvision+"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "Motorvision+",
+     "mhz": "12382",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "joyn": "sd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 3
+  },
+  {
+   "key": "n24doku",
+   "names": [
+    "N24 Doku HD",
+    "N24 Doku"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "N24 Doku",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "joyn": "sd",
+   "joynQuelle": "netzwelt-sender",
+   "n": 3
+  },
+  {
+   "key": "qvcstyle",
+   "names": [
+    "QVC STYLE HD",
+    "Qvc Style",
+    "QVC Style Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "QVC Style Deutschland",
+     "mhz": "10964",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "rbbberlin",
+   "names": [
+    "rbb Berlin HD",
+    "RBB Berlin HD",
+    "RBB Berlin"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "RBB Berlin",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "rbbbrandenburg",
+   "names": [
+    "rbb Brandenburg HD",
+    "RBB Brandenburg HD",
+    "RBB Brandenburg"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "RBB Brandenburg",
+     "mhz": "10891",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "schlagerdeluxe",
+   "names": [
+    "Schlager Deluxe",
+    "Schlager Deluxe SD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": []
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": false
+   },
+   "astra": [
+    {
+     "name": "Schlager Deluxe",
+     "mhz": "10921",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "shoplc",
+   "names": [
+    "Shop LC HD",
+    "ShopLC",
+    "Shop LC Deutschland"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "Shop LC Deutschland",
+     "mhz": "10773",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Shop LC Deutschland",
+     "mhz": "12148",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Shop LC Deutschland",
+     "mhz": "12633",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Shop LC Deutschland",
+     "mhz": "12663",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "srfernsehen",
+   "names": [
+    "SR Fernsehen HD",
+    "SR Fernsehen"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "SR Fernsehen",
+     "mhz": "11053",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "tagesschau24",
+   "names": [
+    "tagesschau24 HD",
+    "Tagesschau HD",
+    "Tagesschau 24"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "dvbt2": "frei",
+   "astra": [
+    {
+     "name": "Tagesschau 24",
+     "mhz": "11053",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "joyn": "hd",
+   "n": 3
+  },
+  {
+   "key": "toggoplus",
+   "names": [
+    "TOGGO plus HD",
+    "Toggo Plus"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Toggo Plus",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 3
+  },
+  {
+   "key": "weltderwunder",
+   "names": [
+    "Welt der Wunder HD",
+    "Welt der Wunder"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "dvbt2": "freenet TV",
+   "n": 3
+  },
+  {
+   "key": "13thstreet",
+   "names": [
+    "13th Street HD",
+    "13th Street Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "13th Street Deutschland",
+     "mhz": "11992",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "aljazeeraenglish",
+   "names": [
+    "Al Jazeera English HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "anixe",
+   "names": [
+    "Anixe+ HD",
+    "Anixe +"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "Anixe +",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "ardpluszoo",
+   "names": [
+    "ARD Plus Zoo HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "atv",
+   "names": [
+    "a.tv HD",
+    "ATV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "a.tv HD",
+     "mhz": "11553",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "ATV",
+     "mhz": "11244",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "axnblack",
+   "names": [
+    "AXN Black HD",
+    "AXN Black Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "AXN Black Deutschland",
+     "mhz": "12304",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "axnwhite",
+   "names": [
+    "AXN White HD",
+    "AXN White Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "AXN White Deutschland",
+     "mhz": "12382",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "badentv",
+   "names": [
+    "Baden TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": []
+   },
+   "astra": [
+    {
+     "name": "Baden TV",
+     "mhz": "12480",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "bergblick",
+   "names": [
+    "Bergblick HD",
+    "Bergblick"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Bergblick",
+     "mhz": "12515",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "crimeinvestigation",
+   "names": [
+    "Crime + Investigation HD",
+    "Crime + Investigation Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Crime + Investigation Deutschland",
+     "mhz": "11758",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "daznfast",
+   "names": [
+    "DAZN FAST HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "daznrise",
+   "names": [
+    "DAZN RISE HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "dfbtv",
+   "names": [
+    "DFB.TV HD",
+    "DFB TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "Full HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "DFB TV",
+     "mhz": "11112",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "dmf",
+   "names": [
+    "DMF HD",
+    "DMF"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "DMF",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "esportsone",
+   "names": [
+    "eSportsOne HD",
+    "ESports One"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "ESports One",
+     "mhz": "11186",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "handystar",
+   "names": [
+    "Handystar"
+   ],
+   "dvbt2": "freenet TV",
+   "astra": [
+    {
+     "name": "Handystar",
+     "mhz": "10964",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Handystar",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "handystartv",
+   "names": [
+    "Handystar TV HD",
+    "Handystar.tv"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "heimatkanal",
+   "names": [
+    "Heimatkanal HD",
+    "Heimatkanal"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": false
+   },
+   "astra": [
+    {
+     "name": "Heimatkanal",
+     "mhz": "11758",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "history",
+   "names": [
+    "HISTORY HD",
+    "History HD Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "History HD Deutschland",
+     "mhz": "12382",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "hopetv",
+   "names": [
+    "Hope TV HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "hseextra",
+   "names": [
+    "HSE Extra HD",
+    "HSE Extra"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "HSE Extra",
+     "mhz": "10803",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "HSE Extra",
+     "mhz": "12226",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "hsetrend",
+   "names": [
+    "HSE Trend"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": []
+   },
+   "astra": [
+    {
+     "name": "HSE Trend",
+     "mhz": "10964",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "HSE Trend",
+     "mhz": "12480",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "jukebox",
+   "names": [
+    "Jukebox HD",
+    "Jukebox"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Jukebox",
+     "mhz": "12382",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "juwelo",
+   "names": [
+    "Juwelo HD",
+    "Juwelo"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "Juwelo",
+     "mhz": "12574",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "lilotv",
+   "names": [
+    "Lilo.TV HD",
+    "Lilo TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "Lilo TV",
+     "mhz": "11244",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "mdrthueringen",
+   "names": [
+    "MDR THÜRINGEN HD",
+    "MDR Thüringen HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "melodietv",
+   "names": [
+    "Melodie TV SD",
+    "Melodie TV"
+   ],
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": false
+   },
+   "astra": [
+    {
+     "name": "Melodie TV",
+     "mhz": "11273",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "morethansportstv",
+   "names": [
+    "More Than Sports TV HD",
+    "More Than Sports TV (eoTV) HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "muenchentv",
+   "names": [
+    "München TV HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "München TV HD",
+     "mhz": "11553",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "naruto",
+   "names": [
+    "Naruto HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "nationalgeographic",
+   "names": [
+    "National Geographic HD",
+    "National Geographic Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "National Geographic Deutschland",
+     "mhz": "11914",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "nationalgeographicwild",
+   "names": [
+    "National Geographic WILD HD",
+    "National Geographic Wild Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "National Geographic Wild Deutschland",
+     "mhz": "12032",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "ndrhamburg",
+   "names": [
+    "NDR Hamburg HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "ndrmecklenburgvorpommern",
+   "names": [
+    "NDR Mecklenburg-Vorpommern HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "ndrniedersachsen",
+   "names": [
+    "NDR Niedersachsen HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "ndrschleswigholstein",
+   "names": [
+    "NDR Schleswig-Holstein HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "nhkworldjapan",
+   "names": [
+    "NHK WORLD-JAPAN HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "nicktoons",
+   "names": [
+    "nicktoons HD",
+    "Nicktoons Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": false
+   },
+   "astra": [
+    {
+     "name": "Nicktoons Deutschland",
+     "mhz": "11992",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "orf2europe",
+   "names": [
+    "ORF 2 Europe HD",
+    "ORF 2 Europe"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "ORF 2 Europe",
+     "mhz": "11273",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "qvczwei",
+   "names": [
+    "QVC ZWEI HD",
+    "QVC Zwei"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "QVC Zwei",
+     "mhz": "10803",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "romancetv",
+   "names": [
+    "Romance TV HD",
+    "Romance TV Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Romance TV Deutschland",
+     "mhz": "11758",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "rtlbayern",
+   "names": [
+    "RTL Bayern HD",
+    "RTL Bayern"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "RTL Bayern",
+     "mhz": "12188",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "sachseneins",
+   "names": [
+    "SachsenEins HD",
+    "Sachsen Eins"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "Sachsen Eins",
+     "mhz": "11068",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "sat1bayern",
+   "names": [
+    "Sat.1 Bayern",
+    "Sat. 1 Bayern"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": []
+   },
+   "astra": [
+    {
+     "name": "Sat. 1 Bayern",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "sat1nrw",
+   "names": [
+    "Sat.1 NRW",
+    "Sat. 1 NRW"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": []
+   },
+   "astra": [
+    {
+     "name": "Sat. 1 NRW",
+     "mhz": "12545",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "sat1rheinlandpfalzhessen",
+   "names": [
+    "Sat.1 Rheinland-Pfalz / Hessen",
+    "Sat. 1 Rheinland-Pfalz/Hessen"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": []
+   },
+   "astra": [
+    {
+     "name": "Sat. 1 Rheinland-Pfalz/Hessen",
+     "mhz": "12051",
+     "pol": "V",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-2",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "skyscifi",
+   "names": [
+    "SKY Sci-Fi HD",
+    "Sky Sci-Fi"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Sky Sci-Fi",
+     "mhz": "12304",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "sportdigital1",
+   "names": [
+    "Sportdigital1+ HD",
+    "Sportdigital 1+"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Sportdigital 1+",
+     "mhz": "11186",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "sportdigitaledge",
+   "names": [
+    "Sportdigital EDGE HD",
+    "Sportdigital Edge"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Sportdigital Edge",
+     "mhz": "11186",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "sportdigitalfussball",
+   "names": [
+    "Sportdigital FUSSBALL HD",
+    "Sportdigital Fussball"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Sportdigital Fussball",
+     "mhz": "11186",
+     "pol": "V",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "stimmungsgartentv",
+   "names": [
+    "Stimmungsgarten TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": []
+   },
+   "astra": [
+    {
+     "name": "Stimmungsgarten TV",
+     "mhz": "11273",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "telegold",
+   "names": [
+    "Telegold HD",
+    "Telegold"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "Telegold",
+     "mhz": "12460",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    },
+    {
+     "name": "Telegold",
+     "mhz": "12633",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "tennischannel",
+   "names": [
+    "Tennis Channel HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "topfilme",
+   "names": [
+    "Top Filme HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "topscifi",
+   "names": [
+    "Top Sci-Fi HD",
+    "TOP SCI-FI"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "toptruecrime",
+   "names": [
+    "Top True Crime HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "tvingolstadt",
+   "names": [
+    "TV Ingolstadt HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "TV Ingolstadt HD",
+     "mhz": "11553",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "universaltv",
+   "names": [
+    "Universal TV HD",
+    "Universal TV Deutschland"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Universal TV Deutschland",
+     "mhz": "11798",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "volksmusiktv",
+   "names": [
+    "Volksmusik.TV HD",
+    "Volksmusik TV"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "astra": [
+    {
+     "name": "Volksmusik TV",
+     "mhz": "11836",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S",
+     "codec": "MPEG-4",
+     "frei": true
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "warnertvcomedy",
+   "names": [
+    "Warner TV Comedy HD",
+    "Warner TV Comedy"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Warner TV Comedy",
+     "mhz": "12382",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "warnertvfilm",
+   "names": [
+    "Warner TV Film HD",
+    "Warner TV Film"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Warner TV Film",
+     "mhz": "12032",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "warnertvserie",
+   "names": [
+    "Warner TV Serie HD",
+    "Warner TV Serie"
+   ],
+   "waipu": {
+    "gruppe": "Pay-TV",
+    "fullhd": true
+   },
+   "astra": [
+    {
+     "name": "Warner TV Serie",
+     "mhz": "11798",
+     "pol": "H",
+     "sr": "27500",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "n": 2
+  },
+  {
+   "key": "wdraachen",
+   "names": [
+    "WDR Aachen HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrbielefeld",
+   "names": [
+    "WDR Bielefeld HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrbonn",
+   "names": [
+    "WDR Bonn HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrdortmund",
+   "names": [
+    "WDR Dortmund HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrduesseldorf",
+   "names": [
+    "WDR Düsseldorf HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrduisburg",
+   "names": [
+    "WDR Duisburg HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdressen",
+   "names": [
+    "WDR Essen HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrkoeln",
+   "names": [
+    "WDR Köln HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrmuenster",
+   "names": [
+    "WDR Muenster HD",
+    "WDR Münster HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrsiegen",
+   "names": [
+    "WDR Siegen HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "Full HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wdrwuppertal",
+   "names": [
+    "WDR Wuppertal HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wedomovies",
+   "names": [
+    "wedo movies HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "wedosports",
+   "names": [
+    "wedo sports HD"
+   ],
+   "zattoo": {
+    "pakete": [
+     "Free",
+     "Smart HD",
+     "Premium",
+     "Ultimate"
+    ],
+    "qualitaet": [
+     "HD",
+     "HD",
+     "HD"
+    ]
+   },
+   "waipu": {
+    "gruppe": "Free-TV",
+    "fullhd": true
+   },
+   "n": 2
+  },
+  {
+   "key": "servustv",
+   "names": [
+    "Servus TV"
+   ],
+   "astra": [
+    {
+     "name": "Servus TV",
+     "mhz": "11303",
+     "pol": "H",
+     "sr": "22000",
+     "norm": "DVB-S2",
+     "codec": "MPEG-4",
+     "frei": false
+    }
+   ],
+   "joyn": "sd",
+   "n": 1
+  }
+ ]
+}

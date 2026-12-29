@@ -1,0 +1,2629 @@
+{
+ "zattoo": {
+  "daserste": {
+   "name": "Das Erste HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtl": {
+   "name": "RTL Deutschland HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "prosieben": {
+   "name": "Pro7 Deutschland HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "zdf": {
+   "name": "ZDF HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "eurosport1": {
+   "name": "Eurosport 1 HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sport1": {
+   "name": "Sport1 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sat1": {
+   "name": "Sat.1 Deutschland HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "vox": {
+   "name": "Vox Deutschland HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "kabeleins": {
+   "name": "Kabel Eins Deutschland HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlzwei": {
+   "name": "RTLZWEI Deutschland HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "superrtl": {
+   "name": "Super RTL Deutschland HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "dmax": {
+   "name": "DMAX HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sixx": {
+   "name": "Sixx HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "prosiebenmaxx": {
+   "name": "ProSieben MAXX HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "welt": {
+   "name": "WELT HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ntv": {
+   "name": "ntv HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "voxup": {
+   "name": "VOXup HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "n24doku": {
+   "name": "N24 Doku HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tlc": {
+   "name": "TLC HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "comedycentral": {
+   "name": "Comedy Central HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "3sat": {
+   "name": "3Sat HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "arte": {
+   "name": "ARTE HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "kabeleinsdoku": {
+   "name": "Kabel Eins Doku HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "hgtv": {
+   "name": "HGTV HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tele5": {
+   "name": "TELE 5 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "phoenix": {
+   "name": "Phoenix HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "zdfneo": {
+   "name": "ZDFneo HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ndrniedersachsen": {
+   "name": "NDR Niedersachsen HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrkoeln": {
+   "name": "WDR Köln HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "nickx2fcc+1": {
+   "name": "Nick&#x2F;CC+1 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "nitro": {
+   "name": "NITRO HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "mdrsachsen": {
+   "name": "MDR SACHSEN HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "mtv": {
+   "name": "MTV Germany HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "kika": {
+   "name": "Kika HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "hr": {
+   "name": "HR HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "brfernsehennord": {
+   "name": "BR Fernsehen Nord HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "zdfinfo": {
+   "name": "ZDFinfo HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "morethansportstv": {
+   "name": "More Than Sports TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rbbberlin": {
+   "name": "rbb Berlin HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "toggoplus": {
+   "name": "TOGGO plus HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "swrrp": {
+   "name": "SWR RP HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "one": {
+   "name": "ONE HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rocketbeanstv": {
+   "name": "Rocket Beans TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlup": {
+   "name": "RTLup HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sat1gold": {
+   "name": "SAT.1 Gold HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tagesschau24": {
+   "name": "tagesschau24 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "srfernsehen": {
+   "name": "SR Fernsehen HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "radiobrementv": {
+   "name": "Radio Bremen TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ardalpha": {
+   "name": "ARD-alpha HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "weltderwunder": {
+   "name": "Welt der Wunder HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "euronews": {
+   "name": "Euronews [ger] HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "brfernsehensued": {
+   "name": "BR Fernsehen Süd HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ric": {
+   "name": "RiC HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "swrbw": {
+   "name": "SWR BW HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sonnenklartv": {
+   "name": "Sonnenklar TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "qs24": {
+   "name": "QS24 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "fashiontv": {
+   "name": "Fashion TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "onemusictelevision": {
+   "name": "One Music Television HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "dmf": {
+   "name": "DMF HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "zweimusictelevision": {
+   "name": "Zwei Music Television HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "godtv": {
+   "name": "GOD TV",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "folxtv": {
+   "name": "Folx TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ndrhamburg": {
+   "name": "NDR Hamburg HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "mdrsachsenanhalt": {
+   "name": "MDR SACHSEN-ANHALT HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "hse": {
+   "name": "HSE HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rbbbrandenburg": {
+   "name": "rbb Brandenburg HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "hseextra": {
+   "name": "HSE Extra HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sonlife": {
+   "name": "SONLife",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "qvc": {
+   "name": "QVC HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "mdrthueringen": {
+   "name": "MDR THÜRINGEN HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bibeltv": {
+   "name": "Bibel TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "123live": {
+   "name": "123.live HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "qvczwei": {
+   "name": "QVC ZWEI HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "hsetrend": {
+   "name": "HSE Trend",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "qvcstyle": {
+   "name": "QVC STYLE HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "cnninternational": {
+   "name": "CNN International HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ndrschleswigholstein": {
+   "name": "NDR Schleswig-Holstein HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ndrmecklenburgvorpommern": {
+   "name": "NDR Mecklenburg-Vorpommern HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdraachen": {
+   "name": "WDR Aachen HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "shoplc": {
+   "name": "Shop LC HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "orf2europe": {
+   "name": "ORF 2 Europe HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "arirangtv": {
+   "name": "Arirang TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "srfinfo": {
+   "name": "SRF info HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "euronewsen": {
+   "name": "Euronews [en] HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrbielefeld": {
+   "name": "WDR Bielefeld HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bloombergtv": {
+   "name": "Bloomberg TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrbonn": {
+   "name": "WDR Bonn HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrdortmund": {
+   "name": "WDR Dortmund HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "aljazeeraenglish": {
+   "name": "Al Jazeera English HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrduesseldorf": {
+   "name": "WDR Düsseldorf HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "muenchentv": {
+   "name": "München TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bloombergoriginals": {
+   "name": "Bloomberg Originals HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "badentv": {
+   "name": "Baden TV",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "france24fr": {
+   "name": "France 24 HD [fr]",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "france24en": {
+   "name": "France 24 HD [en]",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "saarlandfernsehen1": {
+   "name": "Saarland Fernsehen 1",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "frankenfernsehen": {
+   "name": "Franken Fernsehen HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "atv": {
+   "name": "a.tv HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "allgaeutv": {
+   "name": "Allgäu TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "aljazeera": {
+   "name": "Al Jazeera HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "badentvsued": {
+   "name": "Baden TV Süd HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "nrwision": {
+   "name": "NRWision HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrduisburg": {
+   "name": "WDR Duisburg HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ok4": {
+   "name": "OK4 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrmuenster": {
+   "name": "WDR Muenster HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdressen": {
+   "name": "WDR Essen HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrwuppertal": {
+   "name": "WDR Wuppertal HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "okweinstrasse": {
+   "name": "OK Weinstraße HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wdrsiegen": {
+   "name": "WDR Siegen HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "nahetv": {
+   "name": "nahe TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "oberpfalztv": {
+   "name": "Oberpfalz TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ok54buergerrundfunktrier": {
+   "name": "OK54 Bürgerrundfunk Trier HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rheinlokal": {
+   "name": "rheinlOKal HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tvmainfranken": {
+   "name": "TV Mainfranken HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rfo": {
+   "name": "rfo HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tvoberfranken": {
+   "name": "TV Oberfranken HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "oktvsuedwestpfalz": {
+   "name": "OKTV Südwestpfalz HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "okkaiserslautern": {
+   "name": "OK Kaiserslautern HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "niederbayerntvlandshut": {
+   "name": "Niederbayern TV Landshut HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "oktvmainz": {
+   "name": "OKTV Mainz HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "regiotvschwaben": {
+   "name": "Regio TV Schwaben HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tvingolstadt": {
+   "name": "TV Ingolstadt HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tvaostbayern": {
+   "name": "TVA Ostbayern HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "niederbayerntvdeggendorfstraubing": {
+   "name": "Niederbayern TV Deggendorf-Straubing HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "niederbayerntvpassau": {
+   "name": "Niederbayern TV Passau HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bbcnews": {
+   "name": "BBC News HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "dokusat": {
+   "name": "DOKUSAT HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "df1": {
+   "name": "DF1 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "21jumpstreet": {
+   "name": "21 Jump Street HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "abschnitt40": {
+   "name": "Abschnitt 40 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "allchristmas": {
+   "name": "All Christmas HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "allromancebyrakutentv": {
+   "name": "All Romance by Rakuten TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "allesactionbyrakutentv": {
+   "name": "Alles Action by Rakuten TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "amasia": {
+   "name": "Amasia HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "andromeda": {
+   "name": "Andromeda HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ardpluskrimi": {
+   "name": "ARD Plus Krimi HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ardpluslindenstrasse": {
+   "name": "ARD Plus Lindenstraße HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "aufachse": {
+   "name": "Auf Achse HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bbcseries": {
+   "name": "BBC Series HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "beverlyhills90210": {
+   "name": "Beverly Hills 90210 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bigbrotherclassics": {
+   "name": "Big Brother Classics HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bronco": {
+   "name": "Bronco HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "comedyampshowspoweredbybanijay": {
+   "name": "Comedy &amp; Shows: Powered by Banijay HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "commissariomontalbano": {
+   "name": "Commissario Montalbano HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "crimetime": {
+   "name": "CRIME TIME HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "defatv": {
+   "name": "DEFA TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "diegeissens": {
+   "name": "Die Geissens HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "donmatteo": {
+   "name": "Don Matteo HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "fabella": {
+   "name": "Fabella HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "familiedrkleist": {
+   "name": "Familie Dr. Kleist HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "filmgold": {
+   "name": "Filmgold HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "gripdasmotormagazin": {
+   "name": "GRIP - Das Motormagazin HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "grjngo": {
+   "name": "Grjngo HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "h2oampfriends": {
+   "name": "H2O &amp; Friends HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "herzfrequenz": {
+   "name": "Herzfrequenz HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "himmlischeskino": {
+   "name": "Himmlisches Kino HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "kultkrimi": {
+   "name": "KultKrimi HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ladykracher": {
+   "name": "Ladykracher HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "moviedome": {
+   "name": "Moviedome HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "moviedomefamily": {
+   "name": "Moviedome Family HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "naruto": {
+   "name": "Naruto HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "netzkino": {
+   "name": "Netzkino HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "pastewka": {
+   "name": "Pastewka HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rauchendecolts": {
+   "name": "Rauchende Colts HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "serien+": {
+   "name": "Serien+ HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sooner": {
+   "name": "Sooner HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "spooks": {
+   "name": "Spooks HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "standupcomedy": {
+   "name": "Stand-Up Comedy HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "stromberg": {
+   "name": "Stromberg HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "talknow": {
+   "name": "Talk? Now! HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "telenovelazdf": {
+   "name": "Telenovela ZDF HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "topfilme": {
+   "name": "Top Filme HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "topgear": {
+   "name": "Top Gear HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "topscifi": {
+   "name": "Top Sci-Fi HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "topserien": {
+   "name": "Top Serien HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "toptruecrime": {
+   "name": "Top True Crime HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wedomovies": {
+   "name": "wedo movies HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wedotruestories": {
+   "name": "wedo true stories HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "weihnachtskino": {
+   "name": "Weihnachtskino HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "akibaanime": {
+   "name": "Akiba Anime HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ardpluszoo": {
+   "name": "ARD Plus Zoo HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bbcearth": {
+   "name": "BBC Earth HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bbchistory": {
+   "name": "BBC History HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "bbclifestyle": {
+   "name": "BBC Lifestyle HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "curiositynow": {
+   "name": "Curiosity Now HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "destination360": {
+   "name": "Destination 360 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "farmlandtv": {
+   "name": "FarmLandTV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "justcooking": {
+   "name": "JUST COOKING HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "justfishing": {
+   "name": "Just.fishing HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "landlusttv": {
+   "name": "Landlust TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "luckydog": {
+   "name": "Lucky Dog HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "marcopolotv": {
+   "name": "Marco Polo TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "naturemoments": {
+   "name": "Nature Moments HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "naturetime": {
+   "name": "Nature Time HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "oneterra": {
+   "name": "One TERRA HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "royalworld": {
+   "name": "Royalworld HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "spiegeltv": {
+   "name": "Spiegel TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "spiegeltvaction+crime": {
+   "name": "Spiegel TV action+crime HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "spiegeltvkonflikte": {
+   "name": "Spiegel TV Konflikte HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "temporatv": {
+   "name": "Tempora TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "terramaterwild": {
+   "name": "Terra Mater Wild HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "time2rlx": {
+   "name": "time2Rlx HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wedobigstories": {
+   "name": "wedo big stories HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wheelsampsteel": {
+   "name": "Wheels &amp; Steel HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "xplore": {
+   "name": "XPLORE HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "zdfkocht": {
+   "name": "ZDF kocht! HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "zdfzuhause": {
+   "name": "ZDF zu Hause HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "daznfast": {
+   "name": "DAZN FAST HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "daznrise": {
+   "name": "DAZN RISE HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "dfbtv": {
+   "name": "DFB.TV HD",
+   "pk": {
+    "Ultimate": "ja"
+   }
+  },
+  "dynsportmix": {
+   "name": "Dyn Sport Mix HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "hoehenrausch": {
+   "name": "Höhenrausch HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rallytvfast+": {
+   "name": "Rally.TV FAST+ HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "redbulltv": {
+   "name": "Red Bull TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "scooore": {
+   "name": "Scooore HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "streamstertv": {
+   "name": "Streamster TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "tennischannel": {
+   "name": "Tennis Channel HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wedosports": {
+   "name": "wedo sports HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wedotvcars": {
+   "name": "wedotv Cars HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "dlxdancebykontor": {
+   "name": "DLX Dance by Kontor HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "dlxrap": {
+   "name": "DLX Rap HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "schlagerdeluxe": {
+   "name": "Schlager Deluxe",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "stimmungsgartentv": {
+   "name": "Stimmungsgarten TV",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "telegold": {
+   "name": "Telegold HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "volksmusiktv": {
+   "name": "Volksmusik.TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "anixe+": {
+   "name": "Anixe+ HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "anixeserie": {
+   "name": "ANIXE HD Serie",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "fashiontvsecrets": {
+   "name": "Fashion TV Secrets HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "hopetv": {
+   "name": "Hope TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "ktv": {
+   "name": "K-TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "lilotv": {
+   "name": "Lilo.TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "handystartv": {
+   "name": "Handystar TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "juwelo": {
+   "name": "Juwelo HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "alarabiya": {
+   "name": "Al Arabiya",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "asharqnews": {
+   "name": "Asharq News HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "currenttimetv": {
+   "name": "Current Time TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "euronewsfr": {
+   "name": "Euronews [fr] HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "euronewsit": {
+   "name": "Euronews [it] HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "nhkworldjapan": {
+   "name": "NHK WORLD-JAPAN HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "wedoamor": {
+   "name": "wedo Amor HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "1+1": {
+   "name": "1+1",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "espresotv": {
+   "name": "Espreso TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "freedom": {
+   "name": "FREEDOM",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "glueckauftv": {
+   "name": "Glück Auf! TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "muldentaltv": {
+   "name": "Muldental.TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "mytvplus": {
+   "name": "MyTVplus HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlbayern": {
+   "name": "RTL Bayern HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlbremenx2fniedersachsen": {
+   "name": "RTL Bremen&#x2F;Niedersachsen HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlhamburgx2fschleswigholstein": {
+   "name": "RTL Hamburg&#x2F;Schleswig-Holstein HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlhessen": {
+   "name": "RTL Hessen HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlnrw": {
+   "name": "RTL NRW HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "rtlron": {
+   "name": "RTL RON (Rhein-Odenwald-Neckar) HD",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sachsenfernsehenchemnitz": {
+   "name": "Sachsen Fernsehen Chemnitz HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sachsenfernsehendresden": {
+   "name": "Sachsen Fernsehen Dresden HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sachsenfernsehenleipzig": {
+   "name": "Sachsen Fernsehen Leipzig HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sachseneins": {
+   "name": "SachsenEins HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sat1bayern": {
+   "name": "Sat.1 Bayern",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sat1hamburgx2fschleswigholstein": {
+   "name": "Sat.1 Hamburg &#x2F; Schleswig-Holstein",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sat1niedersachsenx2fbremen": {
+   "name": "Sat.1 Niedersachsen &#x2F; Bremen",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sat1nrw": {
+   "name": "Sat.1 NRW",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sat1rheinlandpfalzx2fhessen": {
+   "name": "Sat.1 Rheinland-Pfalz &#x2F; Hessen",
+   "pk": {
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "steiermarktv": {
+   "name": "Steiermark TV HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  },
+  "sylt1": {
+   "name": "Sylt1 HD",
+   "pk": {
+    "Free": "ja",
+    "Smart HD": "ja",
+    "Premium": "ja",
+    "Ultimate": "ja"
+   }
+  }
+ },
+ "waipu": {
+  "das-erste": {
+   "name": "Das Erste HD",
+   "n": 4,
+   "len": 39
+  },
+  "zdf": {
+   "name": "ZDF HD",
+   "n": 3,
+   "len": 44
+  },
+  "rtl": {
+   "name": "RTL HD",
+   "n": 4,
+   "len": 72
+  },
+  "prosieben": {
+   "name": "ProSieben HD",
+   "n": 4,
+   "len": 51
+  },
+  "sat1": {
+   "name": "SAT.1 HD",
+   "n": 4,
+   "len": 34
+  },
+  "vox": {
+   "name": "VOX HD",
+   "n": 3,
+   "len": 41
+  },
+  "rtlzwei": {
+   "name": "RTLZWEI HD",
+   "n": 3,
+   "len": 53
+  },
+  "kabel-eins": {
+   "name": "kabel eins HD",
+   "n": 3,
+   "len": 292
+  },
+  "filmtastic": {
+   "name": "FILMTASTIC HD",
+   "n": 3,
+   "len": 48
+  },
+  "nitro": {
+   "name": "NITRO HD",
+   "n": 3,
+   "len": 32
+  },
+  "dmax": {
+   "name": "DMAX HD",
+   "n": 3,
+   "len": 17
+  },
+  "axn-black": {
+   "name": "AXN Black HD",
+   "n": 3,
+   "len": 135
+  },
+  "axn-white": {
+   "name": "AXN White HD",
+   "n": 3,
+   "len": 93
+  },
+  "13th-street": {
+   "name": "13th Street HD",
+   "n": 3,
+   "len": 51
+  },
+  "sky-sci-fi": {
+   "name": "SKY Sci-Fi HD",
+   "n": 3,
+   "len": 98
+  },
+  "universal-tv": {
+   "name": "Universal TV HD",
+   "n": 3,
+   "len": 57
+  },
+  "warner-tv-serie": {
+   "name": "Warner TV Serie HD",
+   "n": 3,
+   "len": 54
+  },
+  "warner-tv": {
+   "name": "Warner TV Comedy HD",
+   "n": 6,
+   "len": 35
+  },
+  "disney-channel": {
+   "name": "Disney TV HD",
+   "n": 3,
+   "len": 246
+  },
+  "kinowelt-tv": {
+   "name": "Kinowelt TV HD",
+   "n": 3,
+   "len": 135
+  },
+  "silverline": {
+   "name": "Silverline HD",
+   "n": 3,
+   "len": 121
+  },
+  "zdfneo": {
+   "name": "ZDFneo HD",
+   "n": 4,
+   "len": 39
+  },
+  "ard-plus-krimiklassiker": {
+   "name": "ARD Plus Krimiklassiker HD",
+   "n": 3,
+   "len": 75
+  },
+  "national-geographic": {
+   "name": "National Geographic HD",
+   "n": 3,
+   "len": 325
+  },
+  "national-geographic-wild": {
+   "name": "National Geographic WILD HD",
+   "n": 3,
+   "len": 400
+  },
+  "animal-planet": {
+   "name": "Animal Planet HD",
+   "n": 3,
+   "len": 357
+  },
+  "geo-television": {
+   "name": "GEO HD",
+   "n": 3,
+   "len": 128
+  },
+  "discovery-channel": {
+   "name": "Discovery Channel HD",
+   "n": 3,
+   "len": 54
+  },
+  "cirkus-krimi": {
+   "name": "Cirkus Krimi HD",
+   "n": 3,
+   "len": 145
+  },
+  "sixx": {
+   "name": "SIXX HD",
+   "n": 3,
+   "len": 116
+  },
+  "romance-tv": {
+   "name": "Romance TV HD",
+   "n": 4,
+   "len": 226
+  },
+  "fernsehen-mit-herz": {
+   "name": "Fernsehen mit Herz HD",
+   "n": 3,
+   "len": 202
+  },
+  "stromberg": {
+   "name": "Stromberg HD",
+   "n": 2,
+   "len": 0
+  },
+  "heimatkanal": {
+   "name": "Heimatkanal HD",
+   "n": 2,
+   "len": 239
+  },
+  "nickelodeon": {
+   "name": "nickelodeon HD",
+   "n": 4,
+   "len": 224
+  },
+  "hoppipolla": {
+   "name": "HOPPIPOLLA HD",
+   "n": 3,
+   "len": 167
+  },
+  "myanimationkids": {
+   "name": "My Animation Kids HD",
+   "n": 3,
+   "len": 56
+  },
+  "storyzoo-and-friends": {
+   "name": "Storyzoo & Friends HD",
+   "n": 3,
+   "len": 405
+  },
+  "dazn-rise": {
+   "name": "DAZN RISE HD",
+   "n": 3,
+   "len": 0
+  },
+  "dazn-fast": {
+   "name": "DAZN FAST HD",
+   "n": 3,
+   "len": 222
+  },
+  "eurosport": {
+   "name": "Eurosport 1 HD",
+   "n": 7,
+   "len": 226
+  },
+  "sport1": {
+   "name": "SPORT1 HD",
+   "n": 4,
+   "len": 152
+  },
+  "sportdigital-fussball": {
+   "name": "Sportdigital FUSSBALL HD",
+   "n": 3,
+   "len": 41
+  },
+  "sportdigital1plus": {
+   "name": "Sportdigital1+ HD",
+   "n": 4,
+   "len": 133
+  },
+  "esportsone": {
+   "name": "eSportsOne HD",
+   "n": 4,
+   "len": 57
+  },
+  "adac-tv": {
+   "name": "ADAC TV HD",
+   "n": 3,
+   "len": 62
+  },
+  "motorvision-tv": {
+   "name": "Motorvision+ HD",
+   "n": 4,
+   "len": 211
+  },
+  "fight24": {
+   "name": "Fight24 HD",
+   "n": 3,
+   "len": 49
+  },
+  "gute-laune-tv": {
+   "name": "Gute Laune TV HD",
+   "n": 3,
+   "len": 23
+  },
+  "goldstar-tv": {
+   "name": "Goldstar SD",
+   "n": 3,
+   "len": 32
+  },
+  "spiegel-geschichte": {
+   "name": "Spiegel Geschichte HD",
+   "n": 4,
+   "len": 159
+  },
+  "df1": {
+   "name": "DF1 HD",
+   "n": 3,
+   "len": 251
+  },
+  "waidwerk": {
+   "name": "Waidwerk HD",
+   "n": 3,
+   "len": 44
+  },
+  "doku": {
+   "name": "DOKU HD",
+   "n": 2,
+   "len": 264
+  },
+  "watch-dokus": {
+   "name": "Watch Dokus HD",
+   "n": 3,
+   "len": 85
+  },
+  "watchmoviesnow": {
+   "name": "WatchMoviesNow HD",
+   "n": 3,
+   "len": 189
+  },
+  "kaminfeuer": {
+   "name": "Kaminfeuer HD",
+   "n": 3,
+   "len": 71
+  },
+  "rocketbeanstv": {
+   "name": "Rocket Beans TV HD",
+   "n": 3,
+   "len": 112
+  }
+ }
+}

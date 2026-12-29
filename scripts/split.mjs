@@ -1,0 +1,3 @@
+// Zerlegt eine Sammeldatei mit Trennzeilen "@@@ id" in einzelne Seiten. Aufruf: node scripts/split.mjs datei …
+import fs from 'node:fs';
+for (const f of process.argv.slice(2)) for (const part of fs.readFileSync(f, 'utf8').replace(/\r/g, '').split(/^@@@ /m).slice(1)) { const i = part.indexOf('\n'); const id = part.slice(0, i).trim(); fs.writeFileSync(`content/pages/${id}.md`, part.slice(i + 1).trim() + '\n'); console.log(id); }

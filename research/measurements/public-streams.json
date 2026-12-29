@@ -1,0 +1,420 @@
+[
+ {
+  "measuredAt": "2026-12-25T02:33:59.104Z",
+  "method": "Je Sender ein Abruf der HLS-Masterliste, danach die letzten sechs Segmente der höchsten Qualitätsstufe. Zeitabstand aus EXT-X-PROGRAM-DATE-TIME, soweit vorhanden.",
+  "results": [
+   {
+    "name": "Das Erste",
+    "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "ZDF",
+    "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "ZDFneo",
+    "url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "ZDFinfo",
+    "url": "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "3sat",
+    "url": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "phoenix",
+    "url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "ARTE",
+    "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "ONE",
+    "url": "https://mcdn-one.ard.de/ardone/hls/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "tagesschau24",
+    "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+    "variants": [
+     {
+      "peak": 4224000,
+      "avg": 3660800,
+      "res": "1280x720",
+      "fps": "50.000",
+      "codecs": "avc1.640020,mp4a.40.2"
+     },
+     {
+      "peak": 2182400,
+      "avg": 1900800,
+      "res": "960x540",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 1672000,
+      "avg": 1460800,
+      "res": "640x360",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 1034000,
+      "avg": 910800,
+      "res": "480x270",
+      "fps": "50.000",
+      "codecs": "avc1.4d401e,mp4a.40.2"
+     }
+    ],
+    "top": {
+     "res": "1280x720",
+     "fps": "50.000",
+     "peakMbit": 4.22,
+     "avgMbit": 3.66
+    },
+    "segmentSeconds": 4,
+    "targetDuration": 4,
+    "playlistSeconds": 7200,
+    "measuredMbit": 0.99,
+    "measuredSeconds": 24,
+    "liveEdgeDelaySeconds": 2.6
+   },
+   {
+    "name": "KiKA",
+    "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+    "error": "TimeoutError"
+   }
+  ]
+ },
+ {
+  "measuredAt": "2026-12-25T02:36:14.464Z",
+  "method": "Je Sender ein Abruf der HLS-Masterliste, danach die letzten sechs Segmente der höchsten Qualitätsstufe. Zeitabstand aus EXT-X-PROGRAM-DATE-TIME, soweit vorhanden.",
+  "results": [
+   {
+    "name": "Das Erste",
+    "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "ZDF",
+    "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "ZDFneo",
+    "url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "ZDFinfo",
+    "url": "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "3sat",
+    "url": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "phoenix",
+    "url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "ARTE",
+    "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "tagesschau24",
+    "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "KiKA",
+    "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "WDR",
+    "url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "NDR",
+    "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "BR Fernsehen",
+    "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "ARD-alpha",
+    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+    "variants": [
+     {
+      "peak": 8500800,
+      "avg": 5640800,
+      "res": "1920x1080",
+      "fps": "50.000",
+      "codecs": "avc1.64002a,mp4a.40.2"
+     },
+     {
+      "peak": 5491200,
+      "avg": 3660800,
+      "res": "1280x720",
+      "fps": "50.000",
+      "codecs": "avc1.640020,mp4a.40.2"
+     },
+     {
+      "peak": 2816000,
+      "avg": 1900800,
+      "res": "960x540",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 2147200,
+      "avg": 1460800,
+      "res": "640x360",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 1311200,
+      "avg": 910800,
+      "res": "480x270",
+      "fps": "50.000",
+      "codecs": "avc1.4d401e,mp4a.40.2"
+     }
+    ],
+    "top": {
+     "res": "1920x1080",
+     "fps": "50.000",
+     "peakMbit": 8.5,
+     "avgMbit": 5.64
+    },
+    "segmentSeconds": 2,
+    "targetDuration": 2,
+    "playlistSeconds": 7200,
+    "measuredMbit": 1.24,
+    "measuredSeconds": 12,
+    "liveEdgeDelaySeconds": 4.6
+   },
+   {
+    "name": "SWR",
+    "url": "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "hr-fernsehen",
+    "url": "https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "MDR Sachsen",
+    "url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "rbb Berlin",
+    "url": "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Radio Bremen TV",
+    "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8",
+    "error": "HTTP 403"
+   }
+  ]
+ },
+ {
+  "measuredAt": "2026-12-25T02:39:22.895Z",
+  "method": "Je Sender ein Abruf der HLS-Masterliste, danach die letzten sechs Segmente der höchsten Qualitätsstufe. Zeitabstand aus EXT-X-PROGRAM-DATE-TIME, soweit vorhanden.",
+  "results": [
+   {
+    "name": "Das Erste",
+    "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "tagesschau24",
+    "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "WDR",
+    "url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "KiKA",
+    "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "NDR",
+    "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "BR Fernsehen",
+    "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+    "error": "TimeoutError"
+   },
+   {
+    "name": "ARD-alpha",
+    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+    "variants": [
+     {
+      "peak": 8500800,
+      "avg": 5640800,
+      "res": "1920x1080",
+      "fps": "50.000",
+      "codecs": "avc1.64002a,mp4a.40.2"
+     },
+     {
+      "peak": 5491200,
+      "avg": 3660800,
+      "res": "1280x720",
+      "fps": "50.000",
+      "codecs": "avc1.640020,mp4a.40.2"
+     },
+     {
+      "peak": 2816000,
+      "avg": 1900800,
+      "res": "960x540",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 2147200,
+      "avg": 1460800,
+      "res": "640x360",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 1311200,
+      "avg": 910800,
+      "res": "480x270",
+      "fps": "50.000",
+      "codecs": "avc1.4d401e,mp4a.40.2"
+     }
+    ],
+    "top": {
+     "res": "1920x1080",
+     "fps": "50.000",
+     "peakMbit": 8.5,
+     "avgMbit": 5.64
+    },
+    "segmentSeconds": 2,
+    "targetDuration": 2,
+    "playlistSeconds": 7200,
+    "measuredMbit": 1.17,
+    "measuredSeconds": 12,
+    "liveEdgeDelaySeconds": 5.9
+   },
+   {
+    "name": "hr-fernsehen",
+    "url": "https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8",
+    "variants": [
+     {
+      "peak": 8500800,
+      "avg": 5640800,
+      "res": "1920x1080",
+      "fps": "50.000",
+      "codecs": "avc1.64002a,mp4a.40.2"
+     },
+     {
+      "peak": 8500800,
+      "avg": 5640800,
+      "res": "1920x1080",
+      "fps": "50.000",
+      "codecs": "avc1.64002a,mp4a.40.2"
+     },
+     {
+      "peak": 5491200,
+      "avg": 3660800,
+      "res": "1280x720",
+      "fps": "50.000",
+      "codecs": "avc1.640020,mp4a.40.2"
+     },
+     {
+      "peak": 5491200,
+      "avg": 3660800,
+      "res": "1280x720",
+      "fps": "50.000",
+      "codecs": "avc1.640020,mp4a.40.2"
+     },
+     {
+      "peak": 2816000,
+      "avg": 1900800,
+      "res": "960x540",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 2816000,
+      "avg": 1900800,
+      "res": "960x540",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 2147200,
+      "avg": 1460800,
+      "res": "640x360",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 2147200,
+      "avg": 1460800,
+      "res": "640x360",
+      "fps": "50.000",
+      "codecs": "avc1.4d401f,mp4a.40.2"
+     },
+     {
+      "peak": 1311200,
+      "avg": 910800,
+      "res": "480x270",
+      "fps": "50.000",
+      "codecs": "avc1.4d401e,mp4a.40.2"
+     },
+     {
+      "peak": 1311200,
+      "avg": 910800,
+      "res": "480x270",
+      "fps": "50.000",
+      "codecs": "avc1.4d401e,mp4a.40.2"
+     }
+    ],
+    "top": {
+     "res": "1920x1080",
+     "fps": "50.000",
+     "peakMbit": 8.5,
+     "avgMbit": 5.64
+    },
+    "segmentSeconds": 2,
+    "targetDuration": 4,
+    "playlistSeconds": 7200,
+    "measuredMbit": 4.11,
+    "measuredSeconds": 12,
+    "liveEdgeDelaySeconds": null
+   }
+  ]
+ }
+]

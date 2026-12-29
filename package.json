@@ -1,0 +1,26 @@
+{
+  "name": "iptv-lotse",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Statische Website iptv-lotse.de: Ratgeber und Vergleiche rund um Fernsehen über das Internet",
+  "scripts": {
+    "plan": "node scripts/plan.mjs",
+    "build": "node scripts/plan.mjs && node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "check:launch": "node scripts/check.mjs --launch",
+    "check:links": "node scripts/check-external.mjs",
+    "reports": "node scripts/reports.mjs",
+    "dev": "node scripts/serve.mjs",
+    "filme": "node scripts/filme.mjs",
+    "indexnow": "node scripts/index-now.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "marked": "^15.0.12",
+    "sharp": "^0.35.6"
+  }
+}
